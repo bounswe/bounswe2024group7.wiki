@@ -16,5 +16,4 @@
 | Team members  | Give feedback about the project  | Skype    | Mobile & web platform  | Every Sunday       | Team members   |
 | Team members  | Making plan, distributing tasks and evaluating status  | Meeting    | New Hall Çatı  | Every Tuesday       | Team members   |
 | Team members  | Submission of project materials  | GitHub    | Web platform  | Every necessary moment       | Team members   |
-| Team members and instructors | Evaluation of status and review the improvements  | Meeting    | Any available room in BM or instructor's office  | _Will be decided_     | Barış Can Esmer   |
 | Team members and customer  | Discuss the fundamental, necessary, and confusing part of project  | Meeting    | Any available room in BM or customer's office  | _Will be decided_     | Barış Can Esmer  | -->
