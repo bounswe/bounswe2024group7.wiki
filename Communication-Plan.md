@@ -1,12 +1,10 @@
 # Definitions
 
-- **Development team:** The set of people consisting of Abdussamet Koçak, Ahmet Çelimli, Baran Kılıç, Barış Can Esmer, Canberk Yıldırım, Elifnaz Utkan, Emin Vergili, Halil Çetiner, Kaan Özgen, Semih Basrık and Yaşar Alim Türkmen.
+- **Development team:** 
 - **Team members:** Every person in the project development team. 
 - **Any team member:** Any one person in the project development team.
-- **Customer:**  Ahmet Cihat Baktır. He is one of the assistants of Dr. Üsküdarlı responsible for this project. 
-_Meeting schedule will be decided._
-- **Instructors:** Dr. Suzan Üsküdarlı, Ahmet Cihat Baktır, Can Tunca, Meriç Baktır. Dr. Üsküdarlı is a faculty member at the department of Computer Engineering at Boğaziçi University. Other instructors are assistants of Dr. Üsküdarlı responsible for this project. They will follow the project regularly. 
-_Meeting schedule will be decided._
+- **Customer:**  
+- **Instructors:** 
 
 # The Plan
 
