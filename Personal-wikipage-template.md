@@ -1,0 +1,37 @@
+# Your Name
+
+## About Me
+Write a brief introduction about yourself.
+
+## Skills
+* List
+* Your
+* Skills
+
+## Hobbies
+Your hobbies or activities you enjoy outside of school and work.
+
+## Contact Information
+- [Email](mailto:youremail@example.com)
+- [GitHub](https://github.com/yourusername)
+- [LinkedIn](https://www.linkedin.com/in/yourusername/)
+
+## Contributions
+<details>
+  <summary>Week 1</summary>
+
+  | Task              | Effort |
+  | ----------------- | ------ |
+  | Explain the work you did | Medium |
+  | Explain the work you did | High |
+  | Explain the work you did | Low |
+</details>
+<details>
+  <summary>Week 2</summary>
+
+  | Task              | Effort |
+  | ----------------- | ------ |
+  | Explain the work you did | Medium |
+  | Explain the work you did | High |
+  | Explain the work you did | Low |
+</details>
