@@ -7,6 +7,7 @@ This is Mert, a Computer Engineering junior. I am a GIS enthusiast with an inter
 * Communication
 * Creativity
 * Trustworthiness
+* Limited experience in programming languages Python, Java, C++, C
 
 ## Hobbies
 With an archery background, I love discovering new places with my friends, and also I like reading classical books. 
