@@ -1,7 +1,7 @@
   * [Home](./)
   * Plan
     * [Communication Plan](./Communication-Plan)
-  * Beneficial
+  * Researches
     * [Git Tutorial](./Git-Tutorial)
   * Personal Pages
     * [Eren Pakelgil](./Eren-Pakelgil)
