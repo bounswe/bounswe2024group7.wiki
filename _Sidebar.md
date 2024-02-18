@@ -3,6 +3,7 @@
     * [Communication Plan](./Communication-Plan)
   * Researches
     * [Git Tutorial](./Git-Tutorial)
+    * [Our Favourite Repositories](./Our-Favourite-Repositories)
   * Personal Pages
     * [Eren Pakelgil](./Eren-Pakelgil)
     * [Hanaa Zaqout](./Hanaa-Zaqout)
