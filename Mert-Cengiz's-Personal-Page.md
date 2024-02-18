@@ -1,5 +1,3 @@
-# Mert Cengiz
-
 ## About Me
 This is Mert, a Computer Engineering junior. I am a GIS enthusiast with an interest in different programming paradigms.
 
