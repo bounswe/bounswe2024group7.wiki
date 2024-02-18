@@ -26,3 +26,13 @@ For 2 years I've been playing tennis. I love swimming too. But games, I play com
   | Explain the work you did | High |
   | Explain the work you did | Low |
 </details>
+
+<details>
+  <summary>Week 2</summary>
+
+  | Task              | Effort |
+  | ----------------- | ------ |
+  | Explain the work you did | Medium |
+  | Explain the work you did | High |
+  | Explain the work you did | Low |
+</details>
