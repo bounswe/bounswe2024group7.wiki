@@ -1,0 +1,27 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [
+      "Home.md"
+    ],
+    "order": [
+      "Plan:-Communication-Plan.md",
+      "Beneficial:-Git-Tutorial.md",
+      "Personal:-Eren-Pakelgil.md",
+      "Personal:-Hanaa-Zaqout.md",
+      "Personal:-Mert-Cengiz's-Personal-Page.md",
+      "Personal:-Mustafa-Ocak.md",
+      "Personal:-Oguz-Hekim.md",
+      "Personal:-Personal-Wikipage-Template.md"
+    ]
+  },
+  "separator": ":-",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
