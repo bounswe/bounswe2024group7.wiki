@@ -9,6 +9,7 @@
     * [Mustafa Ocak](./Mustafa-Ocak)
     * [Oguz Hekim](./Oguz-Hekim)
     * [Abdulsamet Alan](./Abdulsamet-Alan)
+    * [Asım Dağ](./Asım-Dağ)
   * Templates
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
 
