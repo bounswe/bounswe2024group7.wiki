@@ -6,7 +6,7 @@ Welcome to the Wiki for the Software Development of Software Engineering Group 7
 ## Team Members
 * [Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
 * Ahmet Ayberk Durak
-* [Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/Asim-Dag)
+* [Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/Asım-Dağ)
 * Dağlar Eren Tekşen
 * Deniz Bilge Akkoç
 * [Eren Pakelgil](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil)
