@@ -1,14 +1,14 @@
   * Plan
-    * [Communication Plan](./Plan%3A-Communication-Plan)
+    * [Communication Plan](./Communication-Plan)
   * Beneficial
-    * [Git Tutorial](./Beneficial%3A-Git-Tutorial)
+    * [Git Tutorial](./Git-Tutorial)
   * Personal Pages
-    * [Eren Pakelgil](./Personal%3A-Eren-Pakelgil)
-    * [Hanaa Zaqout](./Personal%3A-Hanaa-Zaqout)
-    * [Mert Cengiz](./Personal%3A-Mert-Cengiz's-Personal-Page)
-    * [Mustafa Ocak](./Personal%3A-Mustafa-Ocak)
-    * [Oguz Hekim](./Personal%3A-Oguz-Hekim)
+    * [Eren Pakelgil](./Eren-Pakelgil)
+    * [Hanaa Zaqout](./Hanaa-Zaqout)
+    * [Mert Cengiz](./Mert-Cengiz)
+    * [Mustafa Ocak](./Mustafa-Ocak)
+    * [Oguz Hekim](./Oguz-Hekim)
   * Templates
-    * [Personal Wikipage Template](./Personal%3A-Personal-Wikipage-Template)
+    * [Personal Wikipage Template](./Personal-Wikipage-Template)
 
 
