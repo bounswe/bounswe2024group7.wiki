@@ -8,6 +8,7 @@
     * [Mert Cengiz](./Mert-Cengiz)
     * [Mustafa Ocak](./Mustafa-Ocak)
     * [Oguz Hekim](./Oguz-Hekim)
+    * [Abdulsamet Alan](./Abdulsamet-Alan)
   * Templates
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
 
