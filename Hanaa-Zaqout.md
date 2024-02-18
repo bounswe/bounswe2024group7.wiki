@@ -1,5 +1,3 @@
-# Hanaa Zaqout
-
 ## About Me
 3rd year Computer engineering student, Bogazici university. I am interested in NLP, languages, math, and algorithms.
 
