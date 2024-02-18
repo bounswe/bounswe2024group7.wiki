@@ -4,11 +4,11 @@ Meeting notes of the Group 7 for the **Spring-2024**
 
 ## **CMPE 352 Meetings**
 * [16/02/2024 Meeting #1 Notes](./Meeting-Notes-1)
-* [Weekly - 18/02/2024 Meeting #2 Notes](./Meeting-Notes-2)
+* [18/02/2024 Meeting #2 Notes - Weekly](./Meeting-Notes-2)
  
 ## How to add new Meeting Notes
 1. Create a wiki page in the format `Meeting Notes #NUM`. For example: `Meeting Notes #1`
 2. Copy the contents of [Meeting Notes Template](./Meeting-Notes-Template) and paste it in the new page.
 3. Edit the necessary parts and include additional resources if needed.
 4. Add the Meeting Notes link to the sidebar in the format: `DD/MM/YYYY Meeting Notes #NUM`. For example: `16/02/2024 Meeting Notes #1`.
-5. If it is a planned meeting like weekly or a customer meeting, include it in the sidebar too. For example: `Weekly - 18/02/2024 Meeting Notes #2`
+5. If it is a planned meeting like weekly or a customer meeting, include it in the sidebar too. For example: `18/02/2024 Meeting Notes #2 - Weekly`
