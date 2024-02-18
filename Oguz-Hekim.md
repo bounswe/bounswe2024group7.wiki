@@ -7,7 +7,7 @@ Hi, I'm Oguz. I am a junior computer engineering student at Bogazici University.
 * C
 
 ## Hobbies
-I love skiing, watching football, playing video games and reading world classics.
+I love skiing, watching football, playing video games and reading novels.
 
 ## Contact Information
 - [Email](mailto:mustafaoguzhekim@gmail.com)
