@@ -9,7 +9,7 @@ Also I developed backend for many years and had experiences in first game indust
 * Leadership
 
 ## Hobbies
-For 2 years I play tennis. I love swimming too. But games, I play computer games since I was 4. I learned everything I know about computers from games until University. So add me if you play any fps games :)
+For 2 years I've been playing tennis. I love swimming too. But games, I play computer games since I was 4. I learned everything I know about computers from games until College. So add me if you play any fps games :)
 
 ## Contact Information
 - [Email](mailto:asim.dag@std.bogazici.edu.tr)
