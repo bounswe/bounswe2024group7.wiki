@@ -1,5 +1,3 @@
-# Oguz Hekim
-
 ## About Me
 Hi, I'm Oguz. I am a junior computer engineering student at Bogazici University. I also have a civil engineering degree from Yildiz Technical University.
 
