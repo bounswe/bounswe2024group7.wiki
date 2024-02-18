@@ -2,6 +2,7 @@
 Edit the label like `Meeting Notes #1`
 
 Date: `DD/MM/YYYY HH:MM`
+
 Location: `Teams | Discord | any other place`
 
 ### Participants
