@@ -23,4 +23,5 @@ I love skiing, watching football, playing video games and reading novels.
   | Created a template for personal wikipages | Medium |
   | Created my personal wikipage | Low |
   | Created new issue labels | High |
+  | Documented a repository I liked | Low |
 </details>
