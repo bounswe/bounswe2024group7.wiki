@@ -35,3 +35,28 @@ You can checkout the Jenkins repository from the link: [Jenkins](https://github.
 
 
 [Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
+
+
+
+
+
+
+## Pandas
+![Pandas](https://camo.githubusercontent.com/bb6250f39fee92a6e6fe12e9946717586ab267c9f08d4f07ed39c6ef7f798a5e/68747470733a2f2f70616e6461732e7079646174612e6f72672f7374617469632f696d672f70616e6461732e737667)
+
+### About
+
+Pandas is a Python library offering fast, flexible data structures for intuitive relational or labeled data handling, aiming to be a key tool for Python-based data analysis. Its ambition extends to becoming the leading open-source data manipulation tool across all languages. It's progressing rapidly towards this goal.
+
+### Why I love this repository
+
+  * Widely used in data manipulation and Machine Learning, making it a top Python library.
+
+  * Extensive community support with ~150 labels and numerous issues for collaboration.
+
+  * Clear, detailed README for straightforward guidance.
+
+Repo link: [Pandas](https://github.com/pandas-dev/pandas)
+
+
+[Mustafa Ocak](https://github.com/bounswe/bounswe2024group7/wiki/Mustafa-Ocak)
