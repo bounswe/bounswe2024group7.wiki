@@ -27,4 +27,4 @@ Jenkins is a highly influential automation server that helps developers to creat
 You can checkout the Jenkins repository from the link: [Jenkins](https://github.com/jenkinsci/jenkins?tab=readme-ov-file)
 
 
-
+[Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
