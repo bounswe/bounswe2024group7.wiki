@@ -10,8 +10,8 @@ Location: `Teams | Discord | any other place`
 * -[] All members
 
 ***
-### Objectives
-List the Objectives and 
+### Agenda
+List the Agenda and 
 * explain
 * briefly
 
