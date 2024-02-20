@@ -20,5 +20,5 @@ I like playing chess, watching crime fiction and football, listening to rock mus
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Created home wikipage | Low | 10 mins | 8 mins | [#2](),  |
+  | Created home wikipage | Low | 10 mins | 8 mins | [#2](./issues/2)  |
 </details>
