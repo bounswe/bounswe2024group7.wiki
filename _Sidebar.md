@@ -16,8 +16,8 @@
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
     * [Meeting Notes Template](./Meeting-Notes-Template)
   * [Meeting Notes](./Meeting-Notes)
-    * [16/02/2024 Meeting Notes #1](./Meeting-Notes-1)
     * [18/02/2024 Meeting Notes #2](./Meeting-Notes-2)
+    * [16/02/2024 Meeting Notes #1](./Meeting-Notes-1)
 
 
 
