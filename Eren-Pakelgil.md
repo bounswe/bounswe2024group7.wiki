@@ -18,18 +18,7 @@ I like playing chess, watching crime fiction and football, listening to rock mus
 <details>
   <summary>Week 1</summary>
 
-  | Task              | Effort |
-  | ----------------- | ------ |
-  | Explain the work you did | Medium |
-  | Explain the work you did | High |
-  | Explain the work you did | Low |
-</details>
-<details>
-  <summary>Week 2</summary>
-
-  | Task              | Effort |
-  | ----------------- | ------ |
-  | Explain the work you did | Medium |
-  | Explain the work you did | High |
-  | Explain the work you did | Low |
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Created home wikipage | Low | 10 mins | 8 mins | [#2](),  |
 </details>
