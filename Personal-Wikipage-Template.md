@@ -20,7 +20,7 @@ Your hobbies or activities you enjoy outside of school and work.
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Explain the work you did | Medium | Hours | Hours | [#IssueNumber]() |
+  | Explain the work you did | Medium | Hours | Hours | [#IssueNumber](), [#IssueNumber]() |
   | Explain the work you did | High | Days and Hours | Days and Hours | [#IssueNumber]() |
   | Explain the work you did | Low | Days | Days | - |
 </details>
@@ -29,7 +29,7 @@ Your hobbies or activities you enjoy outside of school and work.
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Explain the work you did | Medium | Hours | Hours | [#IssueNumber]() |
+  | Explain the work you did | Medium | Hours | Hours | [#IssueNumber](), [#IssueNumber]() |
   | Explain the work you did | High | Days and Hours | Days and Hours | [#IssueNumber]() |
   | Explain the work you did | Low | Days | Days | - |
 </details>
