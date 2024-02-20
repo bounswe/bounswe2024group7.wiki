@@ -18,18 +18,18 @@ Your hobbies or activities you enjoy outside of school and work.
 <details>
   <summary>Week 1</summary>
 
-  | Task              | Effort | Estimated Time |
-  | ----------------- | ------ | -------------- |
-  | Explain the work you did | Medium | Hours |
-  | Explain the work you did | High | Days and Hours |
-  | Explain the work you did | Low | Days |
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Explain the work you did | Medium | Hours | Hours | [#IssueNumber]() |
+  | Explain the work you did | High | Days and Hours | Days and Hours | [#IssueNumber]() |
+  | Explain the work you did | Low | Days | Days | - |
 </details>
 <details>
   <summary>Week 2</summary>
 
-  | Task              | Effort | Estimated Time |
-  | ----------------- | ------ | -------------- |
-  | Explain the work you did | Medium | Hours |
-  | Explain the work you did | High | Days and Hours |
-  | Explain the work you did | Low | Days |
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Explain the work you did | Medium | Hours | Hours | [#IssueNumber]() |
+  | Explain the work you did | High | Days and Hours | Days and Hours | [#IssueNumber]() |
+  | Explain the work you did | Low | Days | Days | - |
 </details>
