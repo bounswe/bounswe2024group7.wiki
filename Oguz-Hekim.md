@@ -18,10 +18,10 @@ I love skiing, watching football, playing video games and reading novels.
 <details>
   <summary>Week 1</summary>
 
-  | Task              | Effort |
-  | ----------------- | ------ |
-  | Created a template for personal wikipages | Medium |
-  | Created my personal wikipage | Low |
-  | Created new issue labels | High |
-  | Documented a repository I liked | Low |
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Created a template for personal wikipages | Medium | 30 minutes | 30 minutes | [#4](https://github.com/bounswe/bounswe2024group7/issues/4) |
+  | Created my personal wikipage | Low | 10 minutes | 10 minutes | [#5](https://github.com/bounswe/bounswe2024group7/issues/5) |
+  | Created new issue labels | High | 45 minutes | 1 hour | [#7](https://github.com/bounswe/bounswe2024group7/issues/7) |
+  | Documented a repository I liked | Low | 15 minutes | 20 minutes | [#9](https://github.com/bounswe/bounswe2024group7/issues/9)
 </details>
