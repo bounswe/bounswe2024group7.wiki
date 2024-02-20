@@ -16,8 +16,6 @@ List the Objectives and
 * briefly
 
 ***
-### Outcomes
-List the outcomes of 
-* Like
-* This 
-
+### Action Items
+* Write the action items by indicating who will do what and by when
+* Write the action items by indicating who will do what and by when
