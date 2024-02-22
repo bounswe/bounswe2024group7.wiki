@@ -12,6 +12,8 @@
     * [Oguz Hekim](./Oguz-Hekim)
     * [Abdulsamet Alan](./Abdulsamet-Alan)
     * [Asım Dağ](./Asım-Dağ)
+    * [Dağlar Eren Tekşen](./Daglar1500)
+
   * Templates
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
     * [Meeting Notes Template](./Meeting-Notes-Template)
