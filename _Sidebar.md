@@ -5,15 +5,15 @@
     * [Git Tutorial](./Git-Tutorial)
     * [Our Favourite Repositories](./Our-Favourite-Repositories)
   * Personal Pages
+    * [Abdulsamet Alan](./Abdulsamet-Alan)
+    * [Asım Dağ](./Asım-Dağ)    
+    * [Dağlar Eren Tekşen](./Daglar1500)
+    * [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
     * [Eren Pakelgil](./Eren-Pakelgil)
     * [Hanaa Zaqout](./Hanaa-Zaqout)
     * [Mert Cengiz](./Mert-Cengiz)
     * [Mustafa Ocak](./Mustafa-Ocak)
-    * [Oguz Hekim](./Oguz-Hekim)
-    * [Abdulsamet Alan](./Abdulsamet-Alan)
-    * [Asım Dağ](./Asım-Dağ)
-    * [Dağlar Eren Tekşen](./Daglar1500)
-    * [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
+    * [Oguz Hekim](./Oguz-Hekim)   
 
   * Templates
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
