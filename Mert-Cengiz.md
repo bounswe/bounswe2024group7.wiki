@@ -13,7 +13,7 @@ With an archery background, I love discovering new places with my friends, and a
 ## Contact Information
 - [Email](mailto:mert.cengiz@std.bogazici.edu.tr)
 - [GitHub](https://github.com/MertCengiz)
-- [LinkedIn](https://www.linkedin.com/in/yourusername/)
+- [LinkedIn](https://www.linkedin.com/in/mert-cengiz-2b0b41250/)
 
 ## Contributions
 <details>
