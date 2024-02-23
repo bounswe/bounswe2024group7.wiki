@@ -13,6 +13,7 @@
     * [Abdulsamet Alan](./Abdulsamet-Alan)
     * [Asım Dağ](./Asım-Dağ)
     * [Dağlar Eren Tekşen](./Daglar1500)
+    * [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
 
   * Templates
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
