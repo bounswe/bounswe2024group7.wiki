@@ -5,17 +5,28 @@ Date: `DD/MM/YYYY HH:MM`
 
 Location: `Teams | Discord | any other place`
 
-### Participants
+## Participants
+* -[x] Asım Dağ
+* -[x] Asım Dağ
+* -[x] Asım Dağ
+* -[x] Asım Dağ
+* -[x] Asım Dağ
+* -[x] Asım Dağ
 * -[x] Asım Dağ
 * -[] All members
 
 ***
-### Agenda
+## Agenda
 List the Agenda and 
 * explain
 * briefly
 
 ***
-### Action Items
+## Meeting Notes
+* Write down the results of the meeting
+* Write down the results of the meeting
+
+***
+## Action Items
 * Write the action items by indicating who will do what and by when
 * Write the action items by indicating who will do what and by when
