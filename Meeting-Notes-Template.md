@@ -6,14 +6,16 @@ Date: `DD/MM/YYYY HH:MM`
 Location: `Teams | Discord | any other place`
 
 ## Participants
+* -[x] Abdülsamet Alan
+* -[x] Ahmet Ayberk Durak
 * -[x] Asım Dağ
-* -[x] Asım Dağ
-* -[x] Asım Dağ
-* -[x] Asım Dağ
-* -[x] Asım Dağ
-* -[x] Asım Dağ
-* -[x] Asım Dağ
-* -[] All members
+* -[x] Dağlar Eren Tekşen
+* -[x] Deniz Bilge Akkoç
+* -[x] Eren Pakergil
+* -[x] Hanaa Zaqout
+* -[x] Mert Cengiz
+* -[x] Mustafa Ocak
+* -[x] Mustafa Oğuz Hekim
 
 ***
 ## Agenda
