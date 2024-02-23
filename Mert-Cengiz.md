@@ -19,16 +19,10 @@ With an archery background, I love discovering new places with my friends, and a
 <details>
   <summary>Week 1</summary>
 
-  | Task              | Effort |
-  | ----------------- | ------ |
-  | Writing a Git tutorial in our Wiki page | Medium |
-</details>
-<details>
-  <summary>Week 2</summary>
-
-  | Task              | Effort |
-  | ----------------- | ------ |
-  | Explain the work you did | Medium |
-  | Explain the work you did | High |
-  | Explain the work you did | Low |
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Writing a Git tutorial in our Wiki page  | Medium | 2.30 Hours | 3.30 Hours | [#3]() |
+  | Creating a Personal Wiki Page | Low | 1.00 Hours | 1.30 Hours | [#5]() |
+  | Adding the Favourite Repository | Low | 0.30 Hours | 0.30 Hours | [#9]() |
+  | Writing the Meeting Notes of This Week | Medium | 1.00 Hours | 2.00 Hours | [#8]() |
 </details>
