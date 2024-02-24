@@ -7,7 +7,7 @@ Welcome to the Wiki for the Software Development of Software Engineering Group 7
 * [Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
 * [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2024group7/wiki/Ahmet-Ayberk-Durak)
 * [Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/Asım-Dağ)
-* [Dağlar Eren Tekşen] (https://github.com/bounswe/bounswe2024group7/wiki/Daglar1500)
+* [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2024group7/wiki/Daglar1500)
 * [Deniz Bilge Akkoç](https://github.com/bounswe/bounswe2024group7/wiki/Deniz-Bilge-Akkoc)
 * [Eren Pakelgil](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil)
 * [Hanaa Zaqout](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
