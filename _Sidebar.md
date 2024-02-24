@@ -4,8 +4,9 @@
   * Researches
     * [Git Tutorial](./Git-Tutorial)
     * [Our Favourite Repositories](./Our-Favourite-Repositories)
-  * Personal Pages
+  * Personal Pages    
     * [Abdulsamet Alan](./Abdulsamet-Alan)
+    * [Ahmet Ayberk Durak](./Ahmet-Ayberk-Durak)
     * [Asım Dağ](./Asım-Dağ)    
     * [Dağlar Eren Tekşen](./Daglar1500)
     * [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
