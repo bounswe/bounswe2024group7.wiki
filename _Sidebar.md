@@ -1,10 +1,10 @@
-  * [Home](./)
-  * Plan
+  * [🏠 Home](./)
+  * 📝 Plan
     * [Communication Plan](./Communication-Plan)
-  * Researches
+  * 🔍 Researches
     * [Git Tutorial](./Git-Tutorial)
     * [Our Favourite Repositories](./Our-Favourite-Repositories)
-  * Personal Pages    
+  * ✨ Team Members
     * [Abdulsamet Alan](./Abdulsamet-Alan)
     * [Ahmet Ayberk Durak](./Ahmet-Ayberk-Durak)
     * [Asım Dağ](./Asım-Dağ)    
@@ -16,10 +16,10 @@
     * [Mustafa Ocak](./Mustafa-Ocak)
     * [Oguz Hekim](./Oguz-Hekim)   
 
-  * Templates
+  * 📋 Templates
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
     * [Meeting Notes Template](./Meeting-Notes-Template)
-  * [Meeting Notes](./Meeting-Notes)
+  * [📆 Meeting Notes](./Meeting-Notes)
     * [18/02/2024 Meeting Notes #2](./Meeting-Notes-2)
     * [16/02/2024 Meeting Notes #1](./Meeting-Notes-1)
 
