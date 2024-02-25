@@ -25,3 +25,11 @@ I love skiing, watching football, playing video games and reading novels.
   | Created new issue labels | High | 45 minutes | 1 hour | [#7](https://github.com/bounswe/bounswe2024group7/issues/7) |
   | Documented a repository I liked | Low | 15 minutes | 20 minutes | [#9](https://github.com/bounswe/bounswe2024group7/issues/9)
 </details>
+
+<details>
+  <summary>Week 2</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Created project for our repository | High | 1 hour | 1.30 hour | [#16](https://github.com/bounswe/bounswe2024group7/issues/16) |
+</details>
