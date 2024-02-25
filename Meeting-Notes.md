@@ -3,8 +3,8 @@
 Meeting notes of the Group 7 for the **Spring-2024**
 
 ## **CMPE 352 Meetings**
-* [16/02/2024 Meeting #1 Notes](./Meeting-Notes-1)
 * [18/02/2024 Meeting #2 Notes - Weekly](./Meeting-Notes-2)
+* [16/02/2024 Meeting #1 Notes](./Meeting-Notes-1)
  
 ## How to add new Meeting Notes
 1. Create a wiki page in the format `Meeting Notes #NUM`. For example: `Meeting Notes #1`
