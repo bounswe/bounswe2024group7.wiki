@@ -19,14 +19,6 @@ Sailing and Bodybuilding. Also learning bass guitar.
 <details>
   <summary>Week 1</summary>
 
-  | Task              | Effort |
-  | ----------------- | ------ |
-  | Created Communication Plan | Medium |
-  | Orchestration of Wiki Sidebar | High |
-</details>
-<details>
-  <summary>Week 1</summary>
-
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
   | Created Communication Plan  | Medium | 0.30 Hours | 0.30 Hours | [#1]() |
