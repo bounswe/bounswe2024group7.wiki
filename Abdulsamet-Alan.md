@@ -24,3 +24,15 @@ Sailing and Bodybuilding. Also learning bass guitar.
   | Created Communication Plan | Medium |
   | Orchestration of Wiki Sidebar | High |
 </details>
+<details>
+  <summary>Week 1</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Created Communication Plan  | Medium | 0.30 Hours | 0.30 Hours | [#1]() |
+  | Creating a Personal Wiki Page | Low | 1.00 Hours | 1.00 Hours | [#5]() |
+  | Documented Jenkins repository | Low | 1.00 Hours | 1.00 Hours | [#12]() |
+  | Orchestration of Wiki Sidebar | Low | 0.30 Hours | 0.30 Hours | [#6]() |
+  | Created issue templates | Medium | 1.00 Hours | 1.00 Hours | [#13]() and [#14]() |
+  | Created Github Pages | Low | 0.20 Hours | 0.20 Hours | [#17]() |
+</details>
