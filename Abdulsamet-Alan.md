@@ -26,7 +26,6 @@ Sailing and Bodybuilding. Also learning bass guitar.
   | Documented Jenkins repository | Low | 1.00 Hours | 1.00 Hours | [#12](https://github.com/bounswe/bounswe2024group7/issues/12) |
   | Orchestration of Wiki Sidebar | Low | 0.30 Hours | 0.30 Hours | [#6](https://github.com/bounswe/bounswe2024group7/issues/6) |
   | Created issue templates | Medium | 1.00 Hours | 1.00 Hours | [#13](https://github.com/bounswe/bounswe2024group7/issues/13) and [#14](https://github.com/bounswe/bounswe2024group7/issues/14) |
-  | Created Github Pages | Low | 0.20 Hours | 0.20 Hours | [#17](https://github.com/bounswe/bounswe2024group7/issues/17) |
 </details>
 <details>
   <summary>Week 2</summary>
