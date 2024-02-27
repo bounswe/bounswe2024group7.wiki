@@ -21,10 +21,19 @@ Sailing and Bodybuilding. Also learning bass guitar.
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Created Communication Plan  | Medium | 0.30 Hours | 0.30 Hours | [#1]() |
-  | Creating a Personal Wiki Page | Low | 1.00 Hours | 1.00 Hours | [#5]() |
-  | Documented Jenkins repository | Low | 1.00 Hours | 1.00 Hours | [#12]() |
-  | Orchestration of Wiki Sidebar | Low | 0.30 Hours | 0.30 Hours | [#6]() |
-  | Created issue templates | Medium | 1.00 Hours | 1.00 Hours | [#13]() and [#14]() |
-  | Created Github Pages | Low | 0.20 Hours | 0.20 Hours | [#17]() |
+  | Created Communication Plan  | Medium | 0.30 Hours | 0.30 Hours | [#1](https://github.com/bounswe/bounswe2024group7/issues/1) |
+  | Creating a Personal Wiki Page | Low | 1.00 Hours | 1.00 Hours | [#5](https://github.com/bounswe/bounswe2024group7/issues/5) |
+  | Documented Jenkins repository | Low | 1.00 Hours | 1.00 Hours | [#12](https://github.com/bounswe/bounswe2024group7/issues/12) |
+  | Orchestration of Wiki Sidebar | Low | 0.30 Hours | 0.30 Hours | [#6](https://github.com/bounswe/bounswe2024group7/issues/6) |
+  | Created issue templates | Medium | 1.00 Hours | 1.00 Hours | [#13](https://github.com/bounswe/bounswe2024group7/issues/13) and [#14](https://github.com/bounswe/bounswe2024group7/issues/14) |
+  | Created Github Pages | Low | 0.20 Hours | 0.20 Hours | [#17](https://github.com/bounswe/bounswe2024group7/issues/17) |
+</details>
+<details>
+  <summary>Week 2</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Add estimated duration and actual duration to personal page  | Low | 0.30 Hours | 0.30 Hours | [#15](https://github.com/bounswe/bounswe2024group7/issues/15) |
+  | Created github pages website | Low | 0.30 Hours | 0.30 Hours | [#17](https://github.com/bounswe/bounswe2024group7/issues/17) |
+  | Edited repository description | Low | 0.30 Hours | 0.30 Hours | [#18](https://github.com/bounswe/bounswe2024group7/issues/18) |
 </details>
