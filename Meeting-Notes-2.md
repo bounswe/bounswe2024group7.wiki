@@ -5,9 +5,9 @@ Location: `Discord`
 
 ## Participants
 * -[x] Abdülsamet Alan
-* -[x] Ahmet Ayberk Durak
+* -[ ] Ahmet Ayberk Durak
 * -[x] Asım Dağ
-* -[x] Dağlar Eren Tekşen
+* -[ ] Dağlar Eren Tekşen
 * -[x] Deniz Bilge Akkoç
 * -[x] Eren Pakelgil
 * -[x] Hanaa Zaqout
