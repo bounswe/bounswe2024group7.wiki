@@ -1,6 +1,7 @@
   * [🏠 Home](./)
   * 📝 Plan
     * [Communication Plan](./Communication-Plan)
+    * [Issue Contribution Plan](./Issue-Completion-&-Contribution-Guidelines)
   * 🔍 Researches
     * [Git Tutorial](./Git-Tutorial)
     * [Our Favourite Repositories](./Our-Favourite-Repositories)
