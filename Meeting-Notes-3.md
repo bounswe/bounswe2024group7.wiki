@@ -32,8 +32,11 @@ Location: `Discord`
 
 ***
 ## Action Items
-* Creating issue templates will be done by Abdülsamet Alan by 19/03/2024
-* Research on SPARQL and semantic queries will be made by Oğuz Hekim and Mert Cengiz by 19/03/2024
-* Research on Linked Data will be make by Mustafa Ocak and Eren Pakelgil by 19/03/2024
-* Research on Wikidata and Wikidata APIs will be made by Hanaa Zaqout by 19/03/2024
-* Research on Application Programming Interface (API) use and development will be made by Asım Dağ by 19/03/2024
+| # | Person | Action | Deadline |
+| :---: | :---: | :---: | :--- |
+| 1 | Asım Dağ | Convert the Action Items into a table | 05.03.2024 |
+| 2 | Samet Alan | Create issue templates | 19.03.2024 |
+| 3 | Oğuz Hekim & Mert Cengiz | Make research on SPARQL and semantic queries | 19.03.2024 |
+| 4 | Mustafa Ocak & Eren Pakelgil | Make research on Linked Data | 19.03.2024 |
+| 5 | Hanaa Zaqout | Make research on Wikidata and Wikidata APIs | 19.03.2024 |
+| 6 | Asım Dağ | Make research on API (Application Programming Interface) use and development | 19.03.2024 |
