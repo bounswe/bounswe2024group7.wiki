@@ -30,5 +30,7 @@ List the Agenda and
 
 ***
 ## Action Items
-* Write the action items by indicating who will do what and by when
-* Write the action items by indicating who will do what and by when
+| # | Person | Action | Deadline |
+| :---: | :---: | :---: | :--- |
+| 1 | Anyone | Any Action description | Any Deadline |
+| 2 | Asım & Hanaa | Convert action items to the tables in meeting notes template | 05.03.2024 |
