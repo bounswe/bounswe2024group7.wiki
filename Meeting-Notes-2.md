@@ -31,9 +31,9 @@ Location: `Discord`
 ## Action Items
 | # | Person | Action | Deadline |
 | :---: | :---: | :---: | :--- |
-| 1 | People who haven't created a personal wikipage | Create personal wiki page | 20.02.2024 09.00 |
-| 2 | People who haven't added their favorite repository | Add a favorite repository | 20.02.2024 09.00 |
-| 3 | People who finds an issue label | Add new issue labels into label pool | ASAP |
-| 4 | Deniz Bilge Akkoç | Edit the ReadMe file | 20.02.2024 09.00 |
+| 1 | Deniz Bilge Akkoç | Edit the ReadMe file | 20.02.2024 09.00 |
+| 2 | People who haven't created a personal wikipage | Create personal wiki page | 20.02.2024 09.00 |
+| 3 | People who haven't added their favorite repository | Add a favorite repository | 20.02.2024 09.00 |
+| 4 | People who finds an issue label | Add new issue labels into label pool | ASAP |
 | 5 | Mert Cengiz | Send a poll to decide on the weekly meeting time | ASAP |
 | 6 | Samet Alan | Propose a new coding issue template | ASAP |
