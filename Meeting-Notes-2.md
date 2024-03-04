@@ -29,9 +29,11 @@ Location: `Discord`
 
 ***
 ## Action Items
-* People who haven't created a personal wikipage yet will create them until Tuesday (20/02/2024) 09.00
-* People who haven't added their favourite repository yet will add them until Tuesday (20/02/2024) 09.00
-* People who finds an issue label will add them into our label pool as soon as possible
-* Deniz Bilge Akkoç will edit the ReadMe file until Tuesday (20/02/2024) 09.00
-* In order to decide on the weekly meeting day/time, Mert Cengiz will send a poll as soon as possible
-* Samet Alan will propose a new coding issue template as soon as possible
+| # | Person | Action | Deadline |
+| :---: | :---: | :---: | :--- |
+| 1 | People who haven't created a personal wikipage | Create personal wiki page | 20.02.2024 09.00 |
+| 2 | People who haven't added their favorite repository | Add a favorite repository | 20.02.2024 09.00 |
+| 3 | People who finds an issue label | Add new issue labels into label pool | ASAP |
+| 4 | Deniz Bilge Akkoç | Edit the ReadMe file | 20.02.2024 09.00 |
+| 5 | Mert Cengiz | Send a poll to decide on the weekly meeting time | ASAP |
+| 6 | Samet Alan | Propose a new coding issue template | ASAP |
