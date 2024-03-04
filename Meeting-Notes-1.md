@@ -30,13 +30,15 @@ Location: `Discord`
 
 ***
 ## Action Items
-* Everyone will create a personal wikipage until Tuesday (20/02/2024) 09.00.
-* Everyone will add their favourite repository until Tuesday (20/02/2024) 09.00
-* Eren Pakelgil will create an introductary Wiki page until Sunday (18/02/2024) 20.00
-* Oğuz Hekim and Samet Alan will create a tentative communication plan until Sunday (18/02/2024) 20.00
-* Oğuz Hekim and Hanaa Zaqout will find an add new issue labels until Sunday (18/02/2024) 20.00
-* Deniz Bilge Akkoç and Mert Cengiz will create a Git tutorial until Sunday (18/02/2024) 20.00
-* Samet Alan will update the sidebar in the Home Page until Sunday (18/02/2024) 20.00
-* Asım Dağ will design Meeting Notes template until Sunday (18/02/2024) 20.00
-* Oğuz Hekim will design Personal Wiki Page template until Sunday (18/02/2024) 20.00
-* Mustafa Ocak will create issue completion/contribution guideline until Tuesday (20/02/2024) 20.00
+| # | Person | Action | Deadline |
+| :---: | :---: | :---: | :--- |
+| 1 | Everyone | Create a personal wikipage | 20.02.2024 09.00 |
+| 2 | Everyone | Add a favorite repository | 20.02.2024 09.00 |
+| 3 | Eren Pakelgil | Create an introductary wiki page | 18.02.2024 20.00 |
+| 4 | Oğuz Hekim & Samet Alan | Create a tentative communication plan | 18.02.2024 20.00 |
+| 5 | Oğuz Hekim & Hanaa Zaqout | Find and add new issue labels | 18.02.2024 20.00 |
+| 6 | Deniz Bilge Akkoç & Mert Cengiz | Create a Git tutorial wiki page | 18.02.2024 20.00 |
+| 7 | Samet Alan | Update the sidebar in the Home Page | 18.02.2024 20.00 |
+| 8 | Asım Dağ | Design the Meeting Notes | 18.02.2024 20.00 |
+| 9 | Oğuz Hekim | Design Personal Wiki Page template | 18.02.2024 20.00 |
+| 10 | Mustafa Ocak | Create issue completion/contribution guideline | 20.02.2024 20.00 |
