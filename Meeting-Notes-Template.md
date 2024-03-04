@@ -30,7 +30,9 @@ List the Agenda and
 
 ***
 ## Action Items
+Just copy the table and add rows if necessary. Sort the items by closest deadlines
+
 | # | Person | Action | Deadline |
 | :---: | :---: | :---: | :--- |
-| 1 | Anyone | Any Action description | Any Deadline |
+| 1 | Anyone | Any Action description | Any Deadline before the next items deadline |
 | 2 | Asım | Convert action items to the tables in meeting notes template | 05.03.2024 |
