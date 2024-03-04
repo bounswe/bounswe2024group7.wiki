@@ -33,4 +33,4 @@ List the Agenda and
 | # | Person | Action | Deadline |
 | :---: | :---: | :---: | :--- |
 | 1 | Anyone | Any Action description | Any Deadline |
-| 2 | Asım & Hanaa | Convert action items to the tables in meeting notes template | 05.03.2024 |
+| 2 | Asım | Convert action items to the tables in meeting notes template | 05.03.2024 |
