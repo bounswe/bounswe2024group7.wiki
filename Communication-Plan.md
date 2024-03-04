@@ -12,6 +12,6 @@
 | Team members  | For urgent issues | WhatsApp    | Mobile & web platform  | Whenever necessary       | Team members   |
 | Any team member  | For urgent issues | Phone call    | Mobile  | Whenever necessary       | Any team member   |
 | Team members  | Discuss about the project  | Discord   | Mobile & web platform  | Every necessary moment       | Team members   |
-| Team members  | Weekly updates for the project  | Discord   | Mobile & web platform  | Weekly (on Sundays)      | Team members   |
+| Team members  | Weekly status meetings  | Discord   | Mobile & web platform  | Weekly (on Sundays)      | Team members   |
 | Team members  | Submission of project materials  | GitHub    | Web platform  | Every necessary moment       | Team members   |
 | Instructor and Assistants  | Urgent Questions regarding to the project  | Face-to-Face    | North Campus  | Every necessary moment  | The Communicator   |
