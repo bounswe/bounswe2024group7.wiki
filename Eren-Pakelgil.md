@@ -22,3 +22,9 @@ I like playing chess, watching crime fiction and football, listening to rock mus
   | ----------------- | ------ | -------------- | ----------- | ------------- |
   | Created home wikipage | Low | 10 mins | 8 mins | [#2](https://github.com/bounswe/bounswe2024group7/issues/2)  |
 </details>
+<details>
+  <summary>Week 2</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+</details>
