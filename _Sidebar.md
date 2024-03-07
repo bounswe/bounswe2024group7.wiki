@@ -5,6 +5,7 @@
   * 🔍 Researches
     * [Git Tutorial](./Git-Tutorial)
     * [Our Favourite Repositories](./Our-Favourite-Repositories)
+    * [SPARQL Semantic Queries Tutorial](./SPARQL-Semantic-Queries-Tutorial)
   * ✨ Team Members
     * [Abdulsamet Alan](./Abdulsamet-Alan)
     * [Ahmet Ayberk Durak](./Ahmet-Ayberk-Durak)
