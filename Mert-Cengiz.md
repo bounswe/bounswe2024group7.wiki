@@ -26,3 +26,13 @@ With an archery background, I love discovering new places with my friends, and a
   | Adding the Favourite Repository | Low | 0.30 Hours | 0.30 Hours | [#9]() |
   | Writing the Meeting Notes of This Week | Medium | 1.00 Hours | 2.00 Hours | [#8]() |
 </details>
+<details>
+  <summary>Week 3</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Writing the Meeting Notes of This Week | Medium | 1.00 Hours | 1.00 Hours | [#8]() |
+  | Creating a Wiki Page for SPARQL Tutorial | Low | 15.00 Minutes | 10.00 Minutes | - |
+  | Made a research on SPARQL Semantic Queries and Edited The Tutorial | Medium | 1.30 Hours | 3.00 Hours | [#19]() |
+  
+</details>
