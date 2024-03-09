@@ -66,6 +66,29 @@ SPARQL is basically a query language for RDF(Resource Description Framework), wh
    | "Johnny Lee Outlaw" | <mailto:jlow@example.com>     |
    | "Peter Goodguy"     | <mailto:peter@example.org>    |
 
+# A General View of a SPARQL Query
+***
+Keeping in mind that SPARQL is highly related to SQL, a SPARQL query is composed of one of four different forms: `SELECT`, `DESCRIBE`, `CONSTRUCT` or `ASK`; also, it uses a set of triple patterns: subject, predicate, and object, where any variable can be switched for a wild card to obtain a specific result. Consider the SPARQL query below: 
+
+```sparql
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+SELECT ?name
+FROM <http://example.com/dataset.rdf>
+WHERE {
+?x foaf:name ?name .
+}
+ORDER BY ?name
+``` 
+
+- **PREFIX:** This keyword describes prefix declarations for abbreviating URIs. Without a prefix, one has to use the whole URI in a SPARQL query. 
+- **SELECT:** This keyword has a similar function as in SQL, which is returning data matching some conditions
+- **FROM:**  This keyword defines the RDF dataset which is being queried. Optionally, the clause `FROM NAMED`, which is used when one wants to query a named graph.
+- **WHERE:**   This keyword specifies the query graph pattern to be matched. It is vital for a SPARQL query.
+- **ORDER BY:** This keyword is used to rearrange the query results (Other solution modifiers are `LIMIT` and `OFFSET`). \
+Instead of `SELECT`, there are three more return clauses that is available: `ASK`, `DESCRIBE`, and `CONSTRUCT`, where: 
+- **ASK:** It checks whether there is at least one result(either true or false) for a given query pattern.
+- **DESCRIBE:** It returns an RDF graph that describes a resource.
+- **CONSTRUCT:** It basically returns an RDF graph that is created from a template specified as part of the query itself.
 
 # Additional Resources and References
 ***
