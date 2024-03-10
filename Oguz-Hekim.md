@@ -33,3 +33,11 @@ I love skiing, watching football, playing video games and reading novels.
   | ----------------- | ------ | -------------- | ----------- | ------------- |
   | Created project for our repository | High | 1 hour | 1.30 hour | [#16](https://github.com/bounswe/bounswe2024group7/issues/16) |
 </details>
+
+<details>
+  <summary>Week 4</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Made research about SPARQL and documented it on wiki | Medium | 2 hour | 3 hour | [#19](https://github.com/bounswe/bounswe2024group7/issues/19) |
+</details>
