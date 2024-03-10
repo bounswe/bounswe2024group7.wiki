@@ -90,6 +90,13 @@ Instead of `SELECT`, there are three more return clauses that is available: `ASK
 - **DESCRIBE:** It returns an RDF graph that describes a resource.
 - **CONSTRUCT:** It basically returns an RDF graph that is created from a template specified as part of the query itself.
 
+# Wikidata with SPARQL
+
+Wikidata offers a wide range of general data about pretty much everything. It acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. The data is stored in RDF format, making it accessible via SPARQL endpoints. Users can write SPARQL queries to retrieve specific information from Wikidata, such as retrieving all cities in a particular country, finding notable people born in a specific year, or querying relationships between different entities.
+
+The Wikidata Query Service (WDQS) is Wikidata's own SPARQL endpoint. It returns the results of queries made in SPARQL. The service can be used both as an [interactive web interface](https://query.wikidata.org) or programmatically by submitting `GET` or `POST` requests to [https://query.wikidata.org/sparql](https://query.wikidata.org/sparql).  The interactive web interface includes many sample queries, making it suitable for beginners.
+
+
 # Additional Resources and References
 ***
 * https://www.w3.org/TR/sparql11-query/
@@ -97,3 +104,5 @@ Instead of `SELECT`, there are three more return clauses that is available: `ASK
 * https://www.researchgate.net/publication/342410815_Advantages_of_SPARQL_over_SQL
 * https://en.wikipedia.org/wiki/SPARQL
 * https://base22.com/blog/debunking-the-similarities-between-sparql-sql/
+* https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
+* https://www.wikidata.org/wiki/Wikidata:Data_access
