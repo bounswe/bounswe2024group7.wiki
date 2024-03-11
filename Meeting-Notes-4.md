@@ -33,6 +33,6 @@ Location: `Google Meet`
 | # | Person | Action | Deadline |
 | :---: | :---: | :---: | :--- |
 | 1 | Asım Dağ & Oğuz Hekim & Hanaa Zaqout & Mustafa Ocak | Identifying, specifying and documenting the requirements | 17.03.2024 |
-| 2 | Mert Cengiz & Eren Pakelgil (& Asım Dağ) | Identifying a list of questions to be clarified and documenting them | 17.03.2024 |
-| 3 | Deniz Bilge Akkoç & Abdülsamet Alan & Ahmet Ayberk Durak & Dağlar Eren Tekşen | Create scenarios and mock-ups and analyzing the domain | 17.03.2024 |
+| 2 | Mert Cengiz & Eren Pakelgil (& Asım Dağ) | Identifying a list of questions to be clarified, documenting them and analyzing the domain | 17.03.2024 |
+| 3 | Deniz Bilge Akkoç & Abdülsamet Alan & Ahmet Ayberk Durak & Dağlar Eren Tekşen | Create scenarios and mock-ups | 17.03.2024 |
 | 4 | Asım Dağ | Create milestone for the related deliverable | 17.03.2024 |
