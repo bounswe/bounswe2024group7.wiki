@@ -4,6 +4,7 @@
     * [Issue Contribution Plan](./Issue-Completion-&-Contribution-Guidelines)
   * 🔍 Researches
     * [Git Tutorial](./Git-Tutorial)
+    * [Analysis of Related Software Systems](./Analysis-of-Related-Software-Systems)
     * [Our Favourite Repositories](./Our-Favourite-Repositories)
     * [SPARQL Semantic Queries Tutorial](./SPARQL-Semantic-Queries-Tutorial)
     * [Linked Data Tutorial](./Linked-Data-Tutorial)
