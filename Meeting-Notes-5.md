@@ -30,5 +30,5 @@ Location: `Google Meet`
 ## Action Items
 | # | Person | Action | Deadline |
 | :---: | :---: | :---: | :--- |
-| 1 | Mert Cengiz | Documenting the analyze and comparison of 3 software systems | 17.03.2024 |
+| 1 | Mert Cengiz | Documenting the analysis and comparison of 3 software systems | 17.03.2024 |
 
