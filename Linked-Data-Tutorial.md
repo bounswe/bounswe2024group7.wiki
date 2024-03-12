@@ -81,6 +81,29 @@ The future of Linked Data is promising, with several emerging trends and areas o
 - **Natural Language Processing (NLP):** Integrating linked data with NLP to enrich text analysis and understanding.
 
 The ongoing development in these areas promises to address current challenges and open new opportunities for linked data, making it an even more valuable asset in the web's evolution.
+## Glossary
+
+This section provides definitions for key terms associated with Linked Data. Understanding these terms is essential for navigating the concepts and discussions surrounding Linked Data.
+
+- **Linked Data:** A method of publishing structured data so that it can be interlinked and become more useful. It extends the Web to facilitate data sharing and reuse across various applications.
+
+- **RDF (Resource Description Framework):** A standard model for data interchange on the Web. RDF extends the linking structure of the Web to use URIs to name the relationship between things as well as the two ends of the link (usually referred to as a triple).
+
+- **SPARQL (SPARQL Protocol and RDF Query Language):** An RDF query language—that is, a semantic query language for databases—able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.
+
+- **OWL (Web Ontology Language):** A family of knowledge representation languages for authoring ontologies. Ontologies are a formal way to describe taxonomies and classification networks, essentially defining the structure of knowledge for various domains.
+
+- **URI (Uniform Resource Identifier):** A string of characters used to identify a resource on the Internet. URIs enable users to deal with resources without needing to know how they are implemented at any moment.
+
+- **Semantic Web:** An extension of the World Wide Web through standards set by the World Wide Web Consortium (W3C). The goal of the Semantic Web is to make Internet data machine-readable.
+
+- **Knowledge Graph:** A knowledge base that uses a graph-structured data model or topology to integrate data. Knowledge graphs often serve as the backbone of linked data and semantic web applications.
+
+- **N-Triples:** A format for storing and transmitting data, part of the RDF Specification. It is a line-based, plain text format for encoding RDF graphs.
+
+- **SKOS (Simple Knowledge Organization System):** A common data model for sharing and linking knowledge organization systems via the Web.
+
+- **RDFa (Resource Description Framework in Attributes):** A W3C Recommendation that adds a set of attribute-level extensions to HTML, XHTML, and various XML-based document types for embedding rich metadata within Web documents.
 
 ## Where To Find More?
 ***
