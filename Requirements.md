@@ -10,15 +10,14 @@ Users shall be able to search for existing paintings.
 - Users shall be able to rate an existing painting
 - Users shall be able to bookmark an existing painting
 
-
 <details>
 <summary><strong>1.1.1. Registration/Login</strong></summary>
 <br>
 
--  x
-  -  y
-  -  y
-  - y
-- x
+- Item1
+  - Item1.subitem1
+  - Item1.subitem2
+- Item2
 
 </details>
+
