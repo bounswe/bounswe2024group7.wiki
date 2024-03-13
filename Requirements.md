@@ -9,3 +9,18 @@ Users shall be able to search for existing paintings.
 - Users shall be able to comment to existing painting
 - Users shall be able to rate an existing painting
 - Users shall be able to bookmark an existing painting
+
+
+<details>
+<summary><strong>1.1. User Requirements</strong></summary>
+<br>
+
+<details>
+<summary><strong>1.1.1. Registration/Login</strong></summary>
+<br>
+
+-  x
+  -  y
+  -  y
+  - y
+- x
