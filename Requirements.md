@@ -12,10 +12,6 @@ Users shall be able to search for existing paintings.
 
 
 <details>
-<summary><strong>1.1. User Requirements</strong></summary>
-<br>
-
-<details>
 <summary><strong>1.1.1. Registration/Login</strong></summary>
 <br>
 
@@ -24,3 +20,5 @@ Users shall be able to search for existing paintings.
   -  y
   - y
 - x
+
+</details>
