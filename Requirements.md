@@ -17,13 +17,13 @@
   - [2.3 Privacy](#23-privacy)
   - [2.4 UI/UX (usability)](#24-uiux-usability)
 - [3 System reqs](#3-non-functional-reqs)
-  - [3.1 Notification](#25-Notification)
-  - [3.2 Search](#26-Notification)
-  - [3.3 Recommendation System](#27-Notification)
-  - [3.4 Verification](#28-Notification)
-  - [3.5 Location](#29-Notification)
-  - [3.6 Annotation](#30-Notification)
-  - [3.7 Level/Ranking System](#31-Notification)
+  - [3.1 Notification](#31-notification)
+  - [3.2 Search](#32-search)
+  - [3.3 Recommendation System](#33-recommendation-system)
+  - [3.4 Verification](#34-verification)
+  - [3.5 Location](#35-location)
+  - [3.6 Annotation](#36-annotation)
+  - [3.7 Level/Ranking System](#37-level/ranking-system)
 
 ## Glossary
 - TBD
