@@ -33,7 +33,7 @@ Location: `Discord`
 | # | Person | Action | Deadline |
 | :---: | :---: | :---: | :--- |
 | 1 | Eren Pakelgil | Create an introductary wiki page | 18.02.2024 20.00 |
-| 2 | Oğuz Hekim & Samet Alan | Create a tentative communication plan | 18.02.2024 20.00 |
+| 2 | Samet Alan | Create a tentative communication plan | 18.02.2024 20.00 |
 | 3 | Oğuz Hekim & Hanaa Zaqout | Find and add new issue labels | 18.02.2024 20.00 |
 | 4 | Deniz Bilge Akkoç & Mert Cengiz | Create a Git tutorial wiki page | 18.02.2024 20.00 |
 | 5 | Samet Alan | Update the sidebar in the Home Page | 18.02.2024 20.00 |
