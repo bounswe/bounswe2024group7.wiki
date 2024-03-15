@@ -1,5 +1,6 @@
   * [🏠 Home](./)
   * 📝 Plan
+    * [Project Plan](./Project-Plan)
     * [Communication Plan](./Communication-Plan)
     * [Issue Contribution Plan](./Issue-Completion-&-Contribution-Guidelines)
   * 🔍 Researches
