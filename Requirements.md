@@ -4,6 +4,8 @@
 - [1 Functional Reqs](#1-functional-reqs)
   - [1.1 User Reqs](#11-user-reqs)
     - [1.1.1 Registration/Login](#111-registrationlogin)
+      - [1.1.1.1 Guest User Registration](#1111-guest-user-registration)
+      - [1.1.1.2 User Login](#1112-user-login)
     - [1.1.2 Guest User](#112-guest-user)
     - [1.1.3 Registered User](#113-registered-user)
     - [1.1.4 Administrator](#114-administrator)
@@ -11,19 +13,18 @@
     - [1.1.6 Personal Page](#116-personal-page)
     - [1.1.7 User’s Collections](#117-users-collections)
   - [1.2 System Reqs](#12-system-reqs)
+    - [1.2.1 Notification](#121-notification)
+    - [1.2.2 Search](#122-search)
+    - [1.2.3 Recommendation System](#123-recommendation-system)
+    - [1.2.4 Verification](#124-verification)
+    - [1.2.5 Location](#125-location)
+    - [1.2.6 Annotation](#126-annotation)
+    - [1.2.7 Level/Ranking System](#127-levelranking-system)
 - [2 Non-Functional reqs](#2-non-functional-reqs)
   - [2.1 Performance](#21-performance)
   - [2.2 Accessibility/Availability](#22-accessibilityavailability)
   - [2.3 Privacy](#23-privacy)
   - [2.4 UI/UX (usability)](#24-uiux-usability)
-- [3 System reqs](#3-non-functional-reqs)
-  - [3.1 Notification](#31-notification)
-  - [3.2 Search](#32-search)
-  - [3.3 Recommendation System](#33-recommendation-system)
-  - [3.4 Verification](#34-verification)
-  - [3.5 Location](#35-location)
-  - [3.6 Annotation](#36-annotation)
-  - [3.7 Level/Ranking System](#37-level/ranking-system)
 
 ## Glossary
 - TBD
@@ -50,6 +51,19 @@
 - TBD
 
 ### 1.2 System Reqs
+#### 1.2.1 Notification
+- TBD
+#### 1.2.2 Search
+- TBD
+#### 1.2.3 Recommendation System
+- TBD
+#### 1.2.4 Verification
+- TBD
+#### 1.2.5 Location
+- TBD
+#### 1.2.6 Annotation
+- TBD
+#### 1.2.7 Level/Ranking System
 - TBD
 
 ## 2 Non-Functional reqs
@@ -62,19 +76,4 @@
 ### 2.4 UI/UX (usability)
 - TBD
 
-## 3 System reqs
-### 3.1 Notification
-- TBD
-### 3.2 Search
-- TBD
-### 3.3 Recommendation System
-- TBD
-### 3.4 Verification
-- TBD
-### 3.5 Location
-- TBD
-### 3.6 Annotation
-- TBD
-### 3.7 Level/Ranking System
-- TBD
 
