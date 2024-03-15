@@ -16,6 +16,14 @@
   - [2.2 Accessibility/Availability](#22-accessibilityavailability)
   - [2.3 Privacy](#23-privacy)
   - [2.4 UI/UX (usability)](#24-uiux-usability)
+- [3 System reqs](#3-non-functional-reqs)
+  - [3.1 Notification](#25-Notification)
+  - [3.2 Search](#26-Notification)
+  - [3.3 Recommendation System](#27-Notification)
+  - [3.4 Verification](#28-Notification)
+  - [3.5 Location](#29-Notification)
+  - [3.6 Annotation](#30-Notification)
+  - [3.7 Level/Ranking System](#31-Notification)
 
 ## Glossary
 - TBD
@@ -54,4 +62,19 @@
 ### 2.4 UI/UX (usability)
 - TBD
 
+## 3 System reqs
+### 3.1 Notification
+- TBD
+### 3.2 Search
+- TBD
+### 3.3 Recommendation System
+- TBD
+### 3.4 Verification
+- TBD
+### 3.5 Location
+- TBD
+### 3.6 Annotation
+- TBD
+### 3.7 Level/Ranking System
+- TBD
 
