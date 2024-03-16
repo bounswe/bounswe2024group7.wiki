@@ -55,7 +55,11 @@
 * ##### 1.1.3.4 User shall be able to like the comments and posts.
 * ##### 1.1.3.5 Users shall be able to rate existing paintings available on search engine.
 #### 1.1.4 Administrator
-- TBD
+* ##### 1.1.4.1 Administrator shall have access to an admin panel managing users, posts, and other system settings.
+* ##### 1.1.4.1.1 Administrator shall be able to see registered emails of users through the admin panel.
+* ##### 1.1.4.1.2 Administrator shall be able to see number of users, posts, system uptime through admin panel.
+* ##### 1.1.4.1.3 Administrator shall be able to suspend users for any number of days or indefinitely through the admin panel.
+* ##### 1.1.4.1.4 Administrators shall be able to send system-wide notifications to users through the admin panel.
 #### 1.1.5 User Interactions
 - TBD
 #### 1.1.6 Personal Page
