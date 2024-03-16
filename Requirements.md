@@ -34,22 +34,9 @@
 #### 1.1.1 Registration/Login
 - TBD
   ##### 1.1.1.1 Guest User Registration: 
-- Guest user shall be able to register with a unique username, a strong password, and a unique email.
-  - Password must contain at least one number, symbol, uppercase and lowercase letter. Password must be at least 8 characters and at most 20 characters long.
-    - Password requirements:
-      - At least one number
-      - At least one symbol
-      - At least one uppercase letter
-      - At least one lowercase letter
-      - Minimum length: 8 characters
-      - Maximum length: 20 characters
-  - Username shall start with a letter and can contain uppercase, lowercase letters, numbers, underscores, and dashes. Username shall not end with an underscore or dash. Username shall be at least 4 characters long and at most 20 characters long.
-    - Username requirements:
-      - Must start with a letter
-      - Can contain uppercase and lowercase letters, numbers, underscores, and dashes
-      - Cannot end with an underscore or dash
-      - Minimum length: 4 characters
-      - Maximum length: 20 characters
+Guest user shall be able to register with an unique username, a hard password and an unique email.
+		###### 1.1.1.1.1 Password must contain at least one number, symbol, uppercase and lowercase letter. Password must be at least 8 characters and at most 20 characters long.
+		###### 1.1.1.1.2 Username shall start with a letter and can contain uppercase, lowercase letters, numbers and underscore and dash. Username shall not end with underscore or dash. Username shall be at least 4 characters long and at most 20 characters long.
 
 
   ##### 1.1.1.2 User Login
