@@ -40,9 +40,9 @@
 * ##### 1.1.1.6 User shall be able to change their email with another unique email.
 
 #### 1.1.2 Guest User
-* ##### 1.1.2.1 Guest user shall be able to see posts, comments on posts and number of likes for a given post.
-* ##### 1.1.2.2 Guest user shall be able to search with given functionalities in 1.2.2.
-* ##### 1.1.2.3 Guest user shall be able to see rating and comments on existing artworks on search engine.
+1.1.2.1. Guest user shall be able to see posts, comments on posts and number of likes for a given post.
+1.1.2.2. Guest user shall be able to search with given functionalities in 1.2.2.
+1.1.2.3. Guest user shall be able to see rating and comments on existing artworks on search engine.
 
 #### 1.1.3 Registered User
 - TBD
