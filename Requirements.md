@@ -23,8 +23,8 @@
   - [2.4 UI/UX (usability)](#24-uiux-usability)
 
 ## Glossary
-1.** User:** registered user.
-2. **Search engine:** searching space where users can enter any keywords or attributes related to artwork, and get search results about artworks.
+1. User: registered user.
+2. Search engine: searching space where users can enter any keywords or attributes related to artwork, and get search results about artworks.
 3. Labels: subset of wikidata attributes will be chosen by the admin.
 4. Wikidata cards: informative post prepared by system using data extracted from wikidata. 
 5. posts: posts created by registered users either about their museum visits or their own artwork.
