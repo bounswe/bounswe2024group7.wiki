@@ -13,11 +13,9 @@
   - [1.2 System Reqs](#12-system-reqs)
     - [1.2.1 Notification](#121-notification)
     - [1.2.2 Search](#122-search)
-    - [1.2.3 Recommendation System](#123-recommendation-system)
+    - [1.2.3 Labels](#123-labels)
     - [1.2.4 Verification](#124-verification)
     - [1.2.5 Location](#125-location)
-    - [1.2.6 Annotation](#126-annotation)
-    - [1.2.7 Level/Ranking System](#127-levelranking-system)
 - [2 Non-Functional reqs](#2-non-functional-reqs)
   - [2.1 Performance](#21-performance)
   - [2.2 Accessibility/Availability](#22-accessibilityavailability)
@@ -80,28 +78,51 @@
 
 ### 1.2 System Reqs
 #### 1.2.1 Notification
-- TBD
+* ##### 1.2.1.1 System shall send notifications to users when someone comments on or likes their posts.
+* ##### 1.2.1.2 System shall send notifications to users when a user starts to follow them.
+* ##### 1.2.1.3 System shall notify users for account verification steps and successful login from new devices.
+
 #### 1.2.2 Search
-- TBD
-#### 1.2.3 Recommendation System
-- TBD
+* ##### 1.2.2.1 System shall allow users to search for paintings.
+	* ###### 1.2.2.1.1 System shall allow searching by name of the painting. System shall display the page of the painting as a result of this search.
+	* ###### 1.2.2.1.2  System shall allow searching by name of the artist. System shall display the list of the paintings made by that artist as a result of this search.
+	* ###### 1.2.2.1.3  System shall allow searching by art movement . System shall display the list of the paintings belonging to that art movement as a result of this search.
+* ##### 1.2.2.2 System shall allow users to filter their search results.
+	* ###### 1.2.2.2.1 Filters shall include artist name, art movement, labels, annotation(art work made by user or made by others ) described in      1.2.3.1 and a year interval to filter the paintings that are made between those years.
+
+#### 1.2.3 Labels
+* ##### 1.2.3.1 System shall have labels for posts and existing artworks available in search engines for filtering operations on search.
+* ##### 1.2.3.1.1 Labels shall include materials the painting is made of, genre and depictions in the painting.
+* ##### 1.2.3.1.2 System shall include “own artwork” label for users posting their own artwork.
+
 #### 1.2.4 Verification
-- TBD
+* ##### 1.2.4.1 System shall send users an email with a link for verification. When the link is verified, operations shall succeed.
+	* ###### 1.2.4.1.1 System shall send an verification email to newly registered users to complete the registration process.
+	* ###### 1.2.4.1.2 System shall send an verification email when users change their username, password or registered email.
+
 #### 1.2.5 Location
-- TBD
-#### 1.2.6 Annotation
-- TBD
-#### 1.2.7 Level/Ranking System
-- TBD
+* ##### 1.2.5.1 Users can search for artworks based on their geographical origins or the locations where they are currently displayed.
+* ##### 1.2.5.2 Artwork uploads can include location tags, allowing users to associate their creations with specific places.
+* ##### 1.2.5.3 The platform will display location information for artworks, helping users explore art from different cultures and regions.
 
 ## 2 Non-Functional reqs
 ### 2.1 Performance
-- TBD
+* #### 2.1.1 The system shall respond to any kind of requests within 10 milliseconds. 
+* #### 2.1.2 The system shall support up to 1000 requests per second.
+* #### 2.1.3 The shall be running at least for a week without any downtime.
+
 ### 2.2 Accessibility/Availability
-- TBD
+* #### 2.2.1 The system shall be available as a website via any web browser.
+* #### 2.2.2 The system shall be a mobile application on mobile platforms
+
 ### 2.3 Privacy
-- TBD
+* #### 2.3.1 The restrictions imposed by KVKK shall be strictly followed.
+* #### 2.3.2 The copyright of artwork shall be protected if it exists.
+* #### 2.3.4 The information of any user shall be unavailable to anyone except the Admins.
+
 ### 2.4 UI/UX (usability)
-- TBD
+* #### 2.4.1 All content shall be seen in English
+* #### 2.4.2 Text-to-speech feature shall be available for disadvantaged people
+
 
 
