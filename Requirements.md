@@ -46,10 +46,10 @@
 
 #### 1.1.3 Registered User
 * ##### 1.1.3.1 User shall be able to create new posts with a title, textual content and photo.
-	* * ###### 1.1.3.1.1 User shall be able to post their own artwork with its photo. Users shall be able to add labels optionally (in 1.2.3) such as used materials or depictions to the post.
-	* * ###### 1.1.3.1.2 User shall be able to post a painting they saw in the museum or art gallery to write their feeling on that painting. 
-	* * ###### 1.1.3.1.3 User shall be able to edit their own posts.
-	* * ###### 1.1.3.1.4 User shall be able to delete their own posts.
+	* ###### 1.1.3.1.1 User shall be able to post their own artwork with its photo. Users shall be able to add labels optionally (in 1.2.3) such as used materials or depictions to the post.
+	* ###### 1.1.3.1.2 User shall be able to post a painting they saw in the museum or art gallery to write their feeling on that painting. 
+	* ###### 1.1.3.1.3 User shall be able to edit their own posts.
+	* ###### 1.1.3.1.4 User shall be able to delete their own posts.
 * ##### 1.1.3.2 User shall be able to comment on wikidata cards.
 * ##### 1.1.3.3 User shall be able to comment on posts.
 * ##### 1.1.3.4 User shall be able to like the comments and posts.
