@@ -30,14 +30,14 @@
 ## 1 Functional Reqs
 ### 1.1 User Reqs
 #### 1.1.1 Registration/Login:
-- ##### 1.1.1.1 Guest user shall be able to register with an unique username, a hard password and an unique email. 
-* * ###### 1.1.1.1.1 Password must contain at least one number, symbol, uppercase and lowercase letter. Password must be at least 8 characters and at most 20 characters long.
-* * ###### 1.1.1.1.2 Username shall start with a letter and can contain uppercase, lowercase letters, numbers and underscore and dash. Username shall not end with underscore or dash. Username shall be at least 4 characters long and at most 20 characters long.
-* ##### 1.1.1.2 User shall be able to login with their registered username and password.
-* ##### 1.1.1.3 Logged in users shall be able to logout.
-* ##### 1.1.1.4 User shall be able to change their password with another hard password with given details in 1.1.1.1.1.
-* ##### 1.1.1.5 User shall be able to change their username with another unique username with given details in 1.1.1.1.2.
-* ##### 1.1.1.6 User shall be able to change their email with another unique email.
+> ##### 1.1.1.1 Guest user shall be able to register with an unique username, a hard password and an unique email. 
+> > ###### 1.1.1.1.1 Password must contain at least one number, symbol, uppercase and lowercase letter. Password must be at least 8 characters and at most 20 characters long.
+> > ###### 1.1.1.1.2 Username shall start with a letter and can contain uppercase, lowercase letters, numbers and underscore and dash. Username shall not end with underscore or dash. Username shall be at least 4 characters long and at most 20 characters long.
+> ##### 1.1.1.2 User shall be able to login with their registered username and password.
+> ##### 1.1.1.3 Logged in users shall be able to logout.
+> ##### 1.1.1.4 User shall be able to change their password with another hard password with given details in 1.1.1.1.1.
+> ##### 1.1.1.5 User shall be able to change their username with another unique username with given details in 1.1.1.1.2.
+> ##### 1.1.1.6 User shall be able to change their email with another unique email.
 
 #### 1.1.2 Guest User
 - TBD
