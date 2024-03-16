@@ -27,6 +27,13 @@ With an archery background, I love discovering new places with my friends, and a
   | Writing the Meeting Notes of This Week | Medium | 1.00 Hours | 2.00 Hours | [#8]() |
 </details>
 <details>
+  <summary>Week 2</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Changing the Vision of the Favourite Repository | Low | 0.15 Hours | 0.10 Hours | [#9]() |
+</details>
+<details>
   <summary>Week 3</summary>
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
@@ -41,5 +48,7 @@ With an archery background, I love discovering new places with my friends, and a
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
   | Analyzing the Related Software to Our Domain and Write a Report about It | Medium | 2.30 Hours | 3.10 Hours |[#24]() |
-  | Creating a Clarification List with Related Subgoup Members | Medium |  |  | [#23]() |  
+  | Creating a Clarification List with Related Subgoup Members | Medium | 2.00 Hours | 1.45 Hours | [#23]() |  
+  | Determining the Non-Functional Requirements of the Application | Medium | 2.00 Hours | 3.30 Hours | [#25]() |
+  | Writing the Meeting Notes of This Week | Low | 0.30 Hours | 0.30 Hours | - |
 </details>
