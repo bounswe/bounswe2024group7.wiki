@@ -54,18 +54,29 @@
 * ##### 1.1.3.3 User shall be able to comment on posts.
 * ##### 1.1.3.4 User shall be able to like the comments and posts.
 * ##### 1.1.3.5 Users shall be able to rate existing paintings available on search engine.
+
 #### 1.1.4 Administrator
 * ##### 1.1.4.1 Administrator shall have access to an admin panel managing users, posts, and other system settings.
 * ##### 1.1.4.1.1 Administrator shall be able to see registered emails of users through the admin panel.
 * ##### 1.1.4.1.2 Administrator shall be able to see number of users, posts, system uptime through admin panel.
 * ##### 1.1.4.1.3 Administrator shall be able to suspend users for any number of days or indefinitely through the admin panel.
 * ##### 1.1.4.1.4 Administrators shall be able to send system-wide notifications to users through the admin panel.
+
 #### 1.1.5 User Interactions
-- TBD
+* ##### 1.1.5.1 Registered users shall be able to follow and unfollow other registered users. 
+* ##### 1.1.5.2 Users shall be able to block or report any disturbing user.
+* ##### 1.1.5.3 Users shall be able to set the visibility of their posts. 
+	* ###### 1.1.5.3.1 Users shall be able to make their posts visible to everyone, only followers or no one.
+	* ###### 1.1.5.3.2 Users shall be able to hide their posts from any user.
+
 #### 1.1.6 Personal Page
-- TBD
+* ##### 1.1.6.1 Users shall have a personal page that shows their posts, posts and wikidata cards the user liked, comments they have made on other posts and wikidata cards.
+
 #### 1.1.7 User’s Collections
-- TBD
+* ##### 1.1.7.1 Users shall be able to bookmark posts and existing artworks on search engine.
+* ##### 1.1.7.2 Users shall be able to create bookmark collections with other users.
+	* ###### 1.1.7.2.1 Members of the collection shall be able to bookmark any posts and add it to the collection.
+	* ###### 1.1.7.2.2 The bookmarked posts inside the bookmark collection shall be visible to all collection members.
 
 ### 1.2 System Reqs
 #### 1.2.1 Notification
