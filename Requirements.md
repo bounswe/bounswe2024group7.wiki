@@ -40,12 +40,20 @@
 * ##### 1.1.1.6 User shall be able to change their email with another unique email.
 
 #### 1.1.2 Guest User
-1.1.2.1. Guest user shall be able to see posts, comments on posts and number of likes for a given post.
-1.1.2.2. Guest user shall be able to search with given functionalities in 1.2.2.
-1.1.2.3. Guest user shall be able to see rating and comments on existing artworks on search engine.
+* ##### 1.1.2.1 Guest user shall be able to see posts, comments on posts and number of likes for a given post.
+* ##### 1.1.2.2 Guest user shall be able to search with given functionalities in 1.2.2.
+* ##### 1.1.2.3 Guest user shall be able to see rating and comments on existing artworks on search engine.
 
 #### 1.1.3 Registered User
-- TBD
+* ##### 1.1.3.1 User shall be able to create new posts with a title, textual content and photo.
+	* * ###### 1.1.3.1.1 User shall be able to post their own artwork with its photo. Users shall be able to add labels optionally (in 1.2.3) such as used materials or depictions to the post.
+	* * ###### 1.1.3.1.2 User shall be able to post a painting they saw in the museum or art gallery to write their feeling on that painting. 
+	* * ###### 1.1.3.1.3 User shall be able to edit their own posts.
+	* * ###### 1.1.3.1.4 User shall be able to delete their own posts.
+* ##### 1.1.3.2 User shall be able to comment on wikidata cards.
+* ##### 1.1.3.3 User shall be able to comment on posts.
+* ##### 1.1.3.4 User shall be able to like the comments and posts.
+* ##### 1.1.3.5 Users shall be able to rate existing paintings available on search engine.
 #### 1.1.4 Administrator
 - TBD
 #### 1.1.5 User Interactions
