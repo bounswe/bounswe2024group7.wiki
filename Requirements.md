@@ -4,11 +4,7 @@
 - [1 Functional Reqs](#1-functional-reqs)
   - [1.1 User Reqs](#11-user-reqs)
     - [1.1.1 Registration/Login](#111-registrationlogin)
-      - [1.1.1.1 Guest User Registration: Guest user shall be able to register with an unique username, a hard password and an unique email.](#1111-guest-user-registration)
-
-		- 1.1.1.1.1 Password must contain at least one number, symbol, uppercase and lowercase letter. Password must be at least 8 characters and at most 20 characters long.
-		- 1.1.1.1.2 Username shall start with a letter and can contain uppercase, lowercase letters, numbers and underscore and dash. Username shall not end with underscore or dash. Username shall be at least 4 characters long and at most 20 characters long.
-
+      - [1.1.1.1 Guest User Registration](#1111-guest-user-registration)
       - [1.1.1.2 User Login](#1112-user-login)
     - [1.1.2 Guest User](#112-guest-user)
     - [1.1.3 Registered User](#113-registered-user)
@@ -37,8 +33,10 @@
 ### 1.1 User Reqs
 #### 1.1.1 Registration/Login
 - TBD
-  ##### 1.1.1.1 Guest User Registration
-  - TBD
+  ##### 1.1.1.1 Guest User Registration: Guest user shall be able to register with an unique username, a hard password and an unique email.
+      - 1.1.1.1.1 Password must contain at least one number, symbol, uppercase and lowercase letter. Password must be at least 8 characters and at most 20 characters long.
+      - 1.1.1.1.2 Username shall start with a letter and can contain uppercase, lowercase letters, numbers and underscore and dash. Username shall not end with underscore or dash. Username shall be at least 4 characters long and at most 20 characters long.
+
   ##### 1.1.1.2 User Login
   - TBD
 #### 1.1.2 Guest User
