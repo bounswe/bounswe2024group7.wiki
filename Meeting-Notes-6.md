@@ -28,7 +28,6 @@ Location: `Discord`
 
 ***
 ## Action Items
-Just copy the table and add rows if necessary. Sort the items by closest deadlines
 
 | # | Person | Action | Deadline |
 | :---: | :---: | :---: | :--- |
