@@ -35,7 +35,7 @@ I like playing chess, watching crime fiction and football, listening to rock mus
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-| Made a research on Linked Data | Medium | 45 mins | 40 mins | #20 |
+| Made a research on Linked Data | Medium | 45 mins | 40 mins | [#20](https://github.com/bounswe/bounswe2024group7/issues/20) |
   | Documented Meeting Notes #5 | Medium | 15 mins | 16 mins |   |
   
 </details>
@@ -44,7 +44,7 @@ I like playing chess, watching crime fiction and football, listening to rock mus
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Created 5 different scenarios | High | 90 mins | 116 mins | #29 |
-  | Added Project section to sidebar | Low | 5 mins | 3 mins |  #6 |
-  | Created elicitation questions | Medium | 30 mins | 39 mins | #23 |
+  | Created 5 different scenarios | High | 90 mins | 116 mins | [#29](https://github.com/bounswe/bounswe2024group7/issues/29) |
+  | Added Project section to sidebar | Low | 5 mins | 3 mins |  [#6](https://github.com/bounswe/bounswe2024group7/issues/6) |
+  | Created elicitation questions | Medium | 30 mins | 39 mins | [#23](https://github.com/bounswe/bounswe2024group7/issues/23) |
 </details>
