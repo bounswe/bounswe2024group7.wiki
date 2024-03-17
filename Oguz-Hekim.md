@@ -50,5 +50,4 @@ I love skiing, watching football, playing video games and reading novels.
   | Prepared project plan and uploaded it to wiki | Medium | 2 hours | 2 hours | [#26](https://github.com/bounswe/bounswe2024group7/issues/26) |
   | Contributed to user requirements | High | 3 hours | 4 hours | [#25](https://github.com/bounswe/bounswe2024group7/issues/25) |
   | Arranged overall structure of requirements document | High | 1.30 hours | 2 hours | [#25](https://github.com/bounswe/bounswe2024group7/issues/25) |
-  | Prepared a project plan | High | 2 hours | 2 hours | [#26](https://github.com/bounswe/bounswe2024group7/issues/26) |
 </details>
