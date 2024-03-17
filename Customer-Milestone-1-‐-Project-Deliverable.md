@@ -1,0 +1,35 @@
+# Introduction
+This is the first milestone report of the Group 7 of bounswe2024. This group of CMPE352 Introduction to Software Engineering Course intends to build a software which semantically browses for any painting existing in exhibitions or museus as well as enabling users to create their own paintings and interact with each other with their art talent. The contributed members of this project are: 
+- [Asım Dağ](./Asım-Dağ)
+- [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
+- [Eren Pakelgil](./Eren-Pakelgil)
+- [Hanaa Zaqout](./Hanaa-Zaqout)
+- [Mert Cengiz](./Mert-Cengiz)
+- [Mustafa Ocak](./Mustafa-Ocak)
+- [Oğuz Hekim](./Oguz-Hekim)
+
+# 3. The Effort Table of Members
+| # | Person | Action |
+| :---: | :---: | :---: | 
+| 1 | Asım Dağ | Any Action description |
+| 2 | Deniz Bilge Akkoç | Any Action description |
+| 3 | Eren Pakelgil | Any Action description |
+| 4 | Hanaa Zaqout | Any Action description |
+| 5 | Mert Cengiz | Any Action description |
+| 6 | Mustafa Ocak | Any Action description |
+| 7 | Oğuz Hekim | Any Action description |
+
+# 4. Evaluation of Tools and Processes
+## 4.1 Tools
+### 4.1.1) Github
+Github is the platform that where every information regarding to our group and the project. All plans, researches, personal pages, templates, and the meeting notes are put on Github but nowhere else (Their draft might be stored on Discord). Responsibilities of the contributing group members are stored in Github Issues. Moreover, 
+### 4.1.2) Discord
+Discord is the main meeting platform of [Group 7](./). Apart from the General CMPE352 Discord server, a group-specific server is created in order to separate unrelated topics discussed alogside the group. During meetings, pages for suggestions, or any unavailability of speaking and hearing are written in their separate channels. Additionally, drafts of Agenda Items and Action Items are also stored on Discord.
+### 4.1.3) Whatsapp
+Whatsapp is the secondary platform used for urgent issues such as determining the meeting hours on Sundays and caaling for members to meetings. As Whatsapp is not suitable for long-term plans, it is not preferred that much.
+### 4.1.4) Google Meet
+In two meetings, Google Meet is used instead of Discord as some of the attending members do not have Discord on their mobile devices and they were unable to reach their personal computers. Although Google Meet has a one-hour-limit on meetings, its screen sharing feature are more fluent than Discord. Moreover, the button opening camera is more reachable in Google Meet.
+### 4.1.5) Project Libre
+This tool is used to make the [Project Plan](./Project-Plan) only as suggested by the Instructor (Suzan Üsküdarlı). Due to the fact that this tool is designed 
+### 4.1.6) when2meet
+Finding an avaliable slot for our weekly meetings was a huge problem for our communication. Therefore, we decided to create a poll on [when2meet](https://www.when2meet.com/) and set our weekly meetings on Sundays. This was the only usage of this platform.
