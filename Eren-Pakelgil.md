@@ -43,4 +43,5 @@ I like playing chess, watching crime fiction and football, listening to rock mus
   | ----------------- | ------ | -------------- | ----------- | ------------- |
   | Created 5 different scenarios | High | 90 mins | 116 mins |   |
   | Added Project section to sidebar | Low | 5 mins | 3 mins |   |
+  | Created elicitation questions | Medium | 30 mins | 39 mins |   |
 </details>
