@@ -8,6 +8,26 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 - [Mustafa Ocak](./Mustafa-Ocak)
 - [Oğuz Hekim](./Oguz-Hekim)
 
+# 1. Executive Summary
+## 1.1) Summary of project and overall status
+## 1.2) The status of deliverables
+| Deliverable | Progress | Link |
+| :---: | :---: | :---: | 
+| Communication Plan | Delivered and Completed | [Communication Plan](./Communication-Plan) |
+| Project Plan | Delivered and Completed  | [Project Plan](./Project-Plan) |
+| Requirements | Delivered and Completed  | [Requirements](./Requirements) |
+| Mock-ups and Scenarios | Delivered and Completed  | [Mock-ups](./Mock‐up-pages-for-scenarios) [Scenarios] |
+| Research | Delivered and Completed  | [Sample Research](./Our-Favourite-Repositories) |
+| Meeting Notes | Delivered and Completed  | [Meeting Notes](./Meeting-Notes) |
+| Milestone Report | Delivered and Completed  | [Milestone Report](./Customer-Milestone-1-‐-Project-Deliverable) |
+| Issues | Delivered and Completed  | [Issues](./[Customer-Milestone-1-‐-Project-Deliverable](https://github.com/bounswe/bounswe2024group7/issues)) |
+
+## 1.3) Decisions and Choices
+## 1.4) Challenges as a Group
+
+# 2. The Project Plan
+[The project Plan](./Project-Plan) is created in Project Libre software which demonstrates key tasks and milestones of our project. Project Libre software is used for this purpose. Obviously, this plan might be revised as needed in the future. All milestones and known or estimated tasks may be found in that Project Plan.
+
 # 3. The Effort Table of Members
 | # | Person | Action |
 | :---: | :---: | :---: | 
@@ -22,7 +42,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 # 4. Evaluation of Tools and Processes
 ## 4.1 Tools
 ### 4.1.1) Github
-Github is the platform that where every information regarding to our group and the project. All plans, researches, personal pages, templates, and the meeting notes are put on Github but nowhere else (Their draft might be stored on Discord). Responsibilities of the contributing group members are stored in Github Issues. Moreover, 
+Github is the platform that where every information regarding to our group and the project. All plans, researches, personal pages, templates, and the meeting notes are put on Github but nowhere else (Their draft might be stored on Discord). Responsibilities of the contributing group members are stored in Github Issues. Moreover, our [Project](./https://github.com/bounswe/bounswe2024group7/projects?query=is%3Aopen) is available for our Project.
 ### 4.1.2) Discord
 Discord is the main meeting platform of [Group 7](./). Apart from the General CMPE352 Discord server, a group-specific server is created in order to separate unrelated topics discussed alogside the group. During meetings, pages for suggestions, or any unavailability of speaking and hearing are written in their separate channels. Additionally, drafts of Agenda Items and Action Items are also stored on Discord.
 ### 4.1.3) Whatsapp
@@ -33,3 +53,6 @@ In two meetings, Google Meet is used instead of Discord as some of the attending
 This tool is used to make the [Project Plan](./Project-Plan) only as suggested by the Instructor (Suzan Üsküdarlı). Due to the fact that this tool is designed 
 ### 4.1.6) when2meet
 Finding an avaliable slot for our weekly meetings was a huge problem for our communication. Therefore, we decided to create a poll on [when2meet](https://www.when2meet.com/) and set our weekly meetings on Sundays. This was the only usage of this platform.
+## 4.2 Processes
+### 4.2.1) Team Meetings
+### 4.2.2) Separation of Responsibilities
