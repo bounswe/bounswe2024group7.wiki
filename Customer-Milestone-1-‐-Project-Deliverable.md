@@ -55,4 +55,14 @@ This tool is used to make the [Project Plan](./Project-Plan) only as suggested b
 Finding an avaliable slot for our weekly meetings was a huge problem for our communication. Therefore, we decided to create a poll on [when2meet](https://www.when2meet.com/) and set our weekly meetings on Sundays. This was the only usage of this platform.
 ## 4.2 Processes
 ### 4.2.1) Team Meetings
+All [meeting notes](./Meeting-Notes) are available in our Wiki. 
+Up until now, we held 2 types of meetings: 
+* Weekly meetings that's held on Sunday according to the outcome of the poll created on when2meet
+* Improvised meetings that's held dynamically and based on the specific need of a task
+
+Weekly meetings were held with the agenda of making a general evaluation of our repo, developing steps of the action plan if there is a weekly assignment given, discussing the latest informations gathered from the Instructor and assistants, dividing the tasks amongst group members and creating the issues related to these tasks. Even though the meeting day was fixed to Sunday, meeting hours were determined according to the outcome of polls held on our Whatsapp group in order to maximize participation. In [Weekly Meeting #3](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-4), we divided the group into 3 subgroups each assigned to tasks that belongs to Milestone 1 in order to speed up our progress. General decisions such as specifying domain and creating communication plan were made in these weekly meetings. All of the group members were expected to join weekly meetings.
+
+Improvised meetings on the other hand didn't require the participation of all group members but rather the members of the related subgroup. Direct progress and actions were part of these meetings and since it's subject to the completion of a subtask from beginning to the end, they generally lasted longer than weekly meetings. Some of the agendas of these meetings were domain analysis and examination of software systems related to our domain, specification of requirements, preparation and review of elicitation questions, generating scenarios and drawing mockup diagrams related to them.   
+Improvised meetings  
 ### 4.2.2) Separation of Responsibilities
+The total workload is separated amongst group members at weekly meetings and each task assigned to a member along with its deadline is noted in the action items of that specific meeting. We give huge importance to dividing the workload evenly. The assignee of that task is expected to open an issue related to the task after the meeting. We discuss the appropriate labels to be selected for each issue during the meeting. We also divide workload in subgroup meetings. The deadlines of these tasks are set to the deadline of the milestone if there is one, otherwise it's determined according to the estimated duration and effort.
