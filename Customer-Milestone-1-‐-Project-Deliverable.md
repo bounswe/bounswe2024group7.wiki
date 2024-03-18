@@ -26,7 +26,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 ## 1.4) Challenges as a Group
 
 # 2. The Project Plan
-[The project Plan](./Project-Plan) is created in Project Libre software which demonstrates key tasks and milestones of our project. Project Libre software is used for this purpose. Obviously, this plan might be revised as needed in the future. All milestones and known or estimated tasks may be found in that Project Plan.
+[The project plan](./Project-Plan) is created in Project Libre software which demonstrates key tasks and milestones of our project. Project Libre software is used for this purpose. Obviously, this plan might be revised as needed in the future. All milestones and known or estimated tasks may be found in that Project Plan.
 
 # 3. The Effort Table of Members
 | # | Person | Action |
