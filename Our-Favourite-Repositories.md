@@ -21,6 +21,13 @@
 ## Awesome Python
 With 198k stars and 24.7k forks, [Awesome Python](https://github.com/vinta/awesome-python) repository is one of the most popular and visited repos of GitHub. It gathers Python libraries, frameworks and resources for a wide range of fields such as cryptography, asynchronous programming, audio and image processing, geolocation and so on...
 
+### Why I Love This Repository
+* This repository contains links to large number of repositories of libraries and frameworks  
+* It categorizes the resources which provide a better research experience
+* In each of my visits, I discover new AI tools and libraries which contributes to my technical improvement
+
+[Eren Pakelgil](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil)
+
 ## Jenkins
 
 ![Jenkins](https://camo.githubusercontent.com/c6def8701725d77cd560f24ea2f46a67543a79adbddc33217181f9318c50d576/68747470733a2f2f7777772e6a656e6b696e732e696f2f696d616765732f6a656e6b696e732d6c6f676f2d7469746c652d6461726b2e737667)
