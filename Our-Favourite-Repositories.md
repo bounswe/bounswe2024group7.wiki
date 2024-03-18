@@ -19,6 +19,7 @@
 [Oguz Hekim](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim)
 
 ## Awesome Python
+### About
 With 198k stars and 24.7k forks, [Awesome Python](https://github.com/vinta/awesome-python) repository is one of the most popular and visited repos of GitHub. It gathers Python libraries, frameworks and resources for a wide range of fields such as cryptography, asynchronous programming, audio and image processing, geolocation and so on...
 
 ### Why I Love This Repository
