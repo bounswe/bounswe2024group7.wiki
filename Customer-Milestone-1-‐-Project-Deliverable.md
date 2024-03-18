@@ -32,7 +32,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 | # | Person | Action |
 | :---: | :---: | :---: | 
 | 1 | Asım Dağ | Any Action description |
-| 2 | Deniz Bilge Akkoç | Any Action description |
+| 2 | Deniz Bilge Akkoç | I attended all of the meetings and contributed to plannings. I edited the readme #11. In the planning part, found the domain idea and conducted a wikidata research with all of the team members in the meeting. Got the mockup page designing and scenario editing #27 with Abdulsamet Alan |
 | 3 | Eren Pakelgil | Any Action description |
 | 4 | Hanaa Zaqout | Any Action description |
 | 5 | Mert Cengiz | Conducted a Git Research with Deniz Bilge Akkoç and a SPARQL Research with Oğuz Hekim according to the issues [#3](https://github.com/bounswe/bounswe2024group7/issues/3) and [#19](https://github.com/bounswe/bounswe2024group7/issues/19), respectively, and made tutorials about them. Initiated, organized, and attended all meetings. Analyzed the related software to our domain and wrote a report about it with Asım Dağ and Eren Pakelgil according to the issue [#24](https://github.com/bounswe/bounswe2024group7/issues/24). Also, determined the non-functional requirements of the application and contributed to the creation of a clarification list with related subgoup members according to the issues [#25](https://github.com/bounswe/bounswe2024group7/issues/25) and [#23](https://github.com/bounswe/bounswe2024group7/issues/23) |
