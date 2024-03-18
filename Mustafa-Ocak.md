@@ -21,17 +21,40 @@ Basketball, Rhythm Games, Making Hamburgers
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Created my personal wikipage | Low | 10 minutes | 10 minutes | [#5](https://github.com/bounswe/bounswe2024group7/issues/5) |
-  | Created new issue labels | High | 10 minutes | 10 minutes | [#7](https://github.com/bounswe/bounswe2024group7/issues/7) |
-  | Documented a repository I liked | Low | 25 minutes | 25 minutes | [#9](https://github.com/bounswe/bounswe2024group7/issues/9)
+  | Created my personal wikipage | Low | 20 minutes | 20 minutes | [#5](https://github.com/bounswe/bounswe2024group7/issues/5) |
+  | Added new issue labels | Low | 30 minutes | 30 minutes | [#7](https://github.com/bounswe/bounswe2024group7/issues/7) |
+  | Documented a repository I liked | Low | 30 minutes | 30 minutes | [#9](https://github.com/bounswe/bounswe2024group7/issues/9)
 </details>
 
 <details>
   <summary>Week 2</summary>
 
-  | Task              | Effort |
-  | ----------------- | ------ |
-  | Explain the work you did | Medium |
-  | Explain the work you did | High |
-  | Explain the work you did | Low |
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Created Issue Contribution Guidline | Medium | 45 minutes | 45 minutes | [#10](https://github.com/bounswe/bounswe2024group7/issues/10) |
+</details>
+
+<details>
+  <summary>Week 3</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Creating a Wiki Page for Linked Data | Medium | 60 Minutes | 90 Minutes | [#20](https://github.com/bounswe/bounswe2024group7/issues/20) |
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Creating question list about content of our application | Medium | 60 Minutes | 60 Minutes | [#23]() |  
+  | Determining the System Requirements of the Application | Medium | 120 Minutes | 240 Minutes | [#25]() |
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Writing the Notes in the QA session with course assistant | Low | 60 Minutes | 60 Minutes | - |  
 </details>
