@@ -11,7 +11,6 @@
     * [Linked Data Tutorial](./Linked-Data-Tutorial)
   * 📝 Project
     * [Customer Milestone Report - 1](./Customer-Milestone-1-‐-Project-Deliverable)
-    * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group7/wiki/Customer-Milestone-1-%E2%80%90-Project-Deliverable)
     * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
     * [Elicitation Questions](https://github.com/bounswe/bounswe2024group7/wiki/Elicitation-Questions)
     * [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Scenarios)
