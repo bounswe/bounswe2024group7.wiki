@@ -16,7 +16,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 | Communication Plan | Delivered and Completed | [Communication Plan](./Communication-Plan) |
 | Project Plan | Delivered and Completed  | [Project Plan](./Project-Plan) |
 | Requirements | Delivered and Completed  | [Requirements](./Requirements) |
-| Mock-ups and Scenarios | Delivered and Completed  | [Mock-ups](./Mock‐up-pages-for-scenarios) [Scenarios] |
+| Mock-ups and Scenarios | Delivered and Completed  | [Mock-ups](./Mock‐up-pages-for-scenarios) [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Scenarios) |
 | Research | Delivered and Completed  | [Sample Research](./Our-Favourite-Repositories) |
 | Meeting Notes | Delivered and Completed  | [Meeting Notes](./Meeting-Notes) |
 | Milestone Report | Delivered and Completed  | [Milestone Report](./Customer-Milestone-1-‐-Project-Deliverable) |
@@ -24,6 +24,9 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 
 ## 1.3) Decisions and Choices
 ## 1.4) Challenges as a Group
+Our group has faced several challenges and difficulties since the beginning of the semester. The first difficulty was convincing some people to create their [personal Wiki pages](./Personal-Wikipage-Template), followed by finding an available time slot for weekly meetings for all members, which hasn't solved for a couple of weeks. In order to overcome the time slot problem, a poll in [when2meet](https://www.when2meet.com/) is created; as a result, Sunday evenings are chosen to be the weekly meeting day. \
+The most severe challenge was the lack of effort by the considerable amount of members in the group. Many contributing members had to work not only for their responsibilities determined on [Meetings](./Meeting-Notes), but also the responsiblities determined on [Meetings](./Meeting-Notes) of the lacking members, which approximately doubled their duties. \
+Although at first determining a domain seems difficult, our group selected it in a meeting within half-an-hour as **Painitngs**. Therefore, this was not a difficulty or a challenge for our group even though it was hard for many groups.
 
 # 2. The Project Plan
 [The project plan](./Project-Plan) is created in Project Libre software which demonstrates key tasks and milestones of our project. Project Libre software is used for this purpose. Obviously, this plan might be revised as needed in the future. All milestones and known or estimated tasks may be found in that Project Plan.
