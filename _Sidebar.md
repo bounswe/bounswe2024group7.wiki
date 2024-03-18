@@ -9,6 +9,7 @@
     * [Our Favourite Repositories](./Our-Favourite-Repositories)
     * [SPARQL Semantic Queries Tutorial](./SPARQL-Semantic-Queries-Tutorial)
     * [Linked Data Tutorial](./Linked-Data-Tutorial)
+    * [Wikidata](./Wikidata)
   * 📝 Project
     * [Customer Milestone Report - 1](./Customer-Milestone-1-‐-Project-Deliverable)
     * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
