@@ -66,3 +66,29 @@ Repo link: [Pandas](https://github.com/pandas-dev/pandas)
 
 
 [Mustafa Ocak](https://github.com/bounswe/bounswe2024group7/wiki/Mustafa-Ocak)
+
+
+
+## Generative AI for Beginners
+![generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners/raw/main/images/repo-thubmnail2.png?WT.mc_id=academic-105485-koreyst)
+
+### About
+
+This repo by Microsoft contains 18 Lessons teaching everything you need to know to start building Generative AI applications. Each lesson covers its own topic so start wherever you would like!
+
+Lessons are labeled either "Learn" lessons explaining a Generative AI concept or "Build" lessons that explain a concept and code examples in both Python and TypeScript when possible.
+
+Each lesson also includes a "Keep Learning" section with additional learning tools.
+
+### Why I love this repository
+
+  * Not only gives general informations but also lets you learn by doing.
+
+  * Covers all the steps of Software Development Lifecycle for developing Generative AI Applications.
+
+  * Clear, detailed README for understanding what to expect from the lessons.
+
+Repo link: [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)
+
+
+[Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/Asım-Dağ)
