@@ -60,7 +60,7 @@ b) Image pops up and comment bar appear. User clicks on add a comment bar.
 
 c) Users can type in their comments.
 
-![image](https://github.com/bounswe/bounswe2024group7/assets/93574f4b-4649-40bb-9985-5e5fe354f15d)
+![image](https://github.com/bounswe/bounswe2024group7/assets/72755120/93574f4b-4649-40bb-9985-5e5fe354f15d)
 
 
 # Scenario 6
