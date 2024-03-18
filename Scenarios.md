@@ -72,3 +72,28 @@ After validating her email address, she goes back to the main page and clicks Lo
 ## User Story
 Volkan is a 28-year-old industry worker who is currently a packaging and stacking personnel for a firm that manifactures packaged food. He is born in Malatya and lived there for 19 years until he couldn't find a job and moved to Kocaeli for getting employed. Working in an industrial site is not his preference since he is an admirer of nature and misses landscapes from his hometown. 
 He also likes paintings that depict landscape. He is also registered to our app and frequently searches landscape paintings with different tones. In one of his searches, he likes a landscape painting and clicks on it to see other users that commented on it. He there runs across his childhood friend, Ömer, who is also from Malatya. He clicks on the Add Comment tab and responds to his comment. 
+
+# Scenario 5
+
+## Persona
+
+* **Volkan Demirbağ**
+* 28 years old, male, lives in Kocaeli
+* Works In Gebze Organized Industry Site
+* Nature enthusiast
+
+## User Story
+Volkan is a 28-year-old industry worker who is currently a packaging and stacking personnel for a firm that manifactures packaged food. He is born in Malatya and lived there for 19 years until he couldn't find a job and moved to Kocaeli for getting employed. Working in an industrial site is not his preference since he is an admirer of nature and misses landscapes from his hometown. 
+He also likes paintings that depict landscape. He is also registered to our app and frequently searches landscape paintings with different tones. In one of his searches, he likes a landscape painting and clicks on it to see other users that commented on it. He there runs across his childhood friend, Ömer, who is also from Malatya. He clicks on the Add Comment tab and responds to his comment. 
+
+# Scenario 6
+
+## Persona
+
+* **Leyla Yılmaz**
+* 24 years old, female, lives in Ankara
+* Freelance Graphic Designer
+* Digital art enthusiast
+
+## User Story
+Leyla, a young and creative freelance graphic designer from Ankara, has a passion for digital art. On a quiet evening, she discovers a digital painting on the app that captures her imagination with its colors and style. Inspired by the artwork, Leyla decides to create her own post. She selects one of her recent digital art pieces, writes a brief caption expressing her inspiration from the original artwork, and shares it on her profile, hoping to engage with the community and exchange creative ideas.
