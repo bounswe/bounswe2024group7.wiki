@@ -1,5 +1,5 @@
 # Introduction
-This is the first milestone report of the Group 7 of bounswe2024. This group of CMPE352 Introduction to Software Engineering Course intends to build a software which semantically browses for any painting existing in exhibitions or museus as well as enabling users to create their own paintings and interact with each other with their art talent. The contributed members of this project are: 
+This is the first milestone report of the Group 7 of bounswe2024. This group of CMPE352 Introduction to Software Engineering Course intends to build a software which semantically browses for any painting existing in exhibitions or museums as well as enabling users to create their own paintings and interact with each other with their art talent. The contributed members of this project are: 
 - [Asım Dağ](./Asım-Dağ)
 - [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
 - [Eren Pakelgil](./Eren-Pakelgil)
