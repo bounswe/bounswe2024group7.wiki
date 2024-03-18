@@ -26,7 +26,7 @@
 1. **User**: registered user.
 2. **Search Engine**: searching space where users can enter any keywords or attributes related to artwork, and get search results about artworks.
 3. **Labels**: subset of wikidata attributes will be chosen by the admin.
-4. **Wikidata cards**: informative post prepared by system using data extracted from wikidata. 
+4. **Wikidata cards**: informative post prepared by system using data extracted from wikidata, shown as a result of the search.
 5. **Posts**: posts created by registered users either about their museum visits or their own artwork.
 6. **Search Result**:  list of wikidata cards and posts.
 7. **Filtering**: filter search result according to labels, year intervals
@@ -46,7 +46,7 @@
 #### 1.1.2 Guest User
 * ##### 1.1.2.1 Guest user shall be able to see posts, comments on posts and number of likes for a given post.
 * ##### 1.1.2.2 Guest user shall be able to search with given functionalities in 1.2.2.
-* ##### 1.1.2.3 Guest user shall be able to see rating and comments on existing artworks on search engine.
+* ##### 1.1.2.3 Guest user shall be able to see rating and comments made about wikidata cards.
 
 #### 1.1.3 Registered User
 * ##### 1.1.3.1 User shall be able to create new posts with a title, textual content and photo.
@@ -57,7 +57,7 @@
 * ##### 1.1.3.2 User shall be able to comment on wikidata cards.
 * ##### 1.1.3.3 User shall be able to comment on posts.
 * ##### 1.1.3.4 User shall be able to like the comments and posts.
-* ##### 1.1.3.5 Users shall be able to rate existing paintings available on search engine.
+* ##### 1.1.3.5 Users shall be able to rate wikidata cards.
 
 #### 1.1.4 Administrator
 * ##### 1.1.4.1 Administrator shall have access to an admin panel managing users, posts, and other system settings.
@@ -77,7 +77,7 @@
 * ##### 1.1.6.1 Users shall have a personal page that shows their posts, posts and wikidata cards the user liked, comments they have made on other posts and wikidata cards.
 
 #### 1.1.7 User’s Collections
-* ##### 1.1.7.1 Users shall be able to bookmark posts and existing artworks on search engine.
+* ##### 1.1.7.1 Users shall be able to bookmark posts and wikidata cards.
 * ##### 1.1.7.2 Users shall be able to create bookmark collections with other users.
 	* ###### 1.1.7.2.1 Members of the collection shall be able to bookmark any posts and add it to the collection.
 	* ###### 1.1.7.2.2 The bookmarked posts inside the bookmark collection shall be visible to all collection members.
@@ -97,7 +97,7 @@
 	* ###### 1.2.2.2.1 Filters shall include artist name, art movement, labels, annotation(art work made by user or made by others ) described in      1.2.3.1 and a year interval to filter the paintings that are made between those years.
 
 #### 1.2.3 Labels
-* ##### 1.2.3.1 System shall have labels for posts and existing artworks available in search engines for filtering operations on search.
+* ##### 1.2.3.1 System shall have labels for posts and wikidata cards available in search engines for filtering operations on search.
 * ##### 1.2.3.1.1 Labels shall include materials the painting is made of, genre and depictions in the painting.
 * ##### 1.2.3.1.2 System shall include “own artwork” label for users posting their own artwork.
 
