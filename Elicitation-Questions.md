@@ -18,3 +18,6 @@
 18. In which form should the location tags be? Cities, countries, art gallery, museum? 
 19. Will there be a separate page that only displays the posts from followed users?
 20. Should the average rating and the amount of users rated be visible in the artist's page?
+21. How should the user be notified of important updates or interactions (e.g., likes, comments, followers) within the app? Should there be an option to customize notification settings?
+22. How can the app facilitate easier navigation for new users, such as through onboarding tutorials or help sections?
+23. Should the app allow users to create and participate in groups or forums based on common interests or themes?
