@@ -24,9 +24,11 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 | Issues | Delivered and Completed  | [Issues](./[Customer-Milestone-1-‐-Project-Deliverable](https://github.com/bounswe/bounswe2024group7/issues)) |
 
 ## 1.3) Decisions and Choices
-Communication Environment: We decided a communication environment first. Whatsapp seemed to be an appropriate to communicate, but then we decide on Discord. We take our meetings on Discord (and occasionaly Google Meet). We continued using WhatsApp for practical aims like discuss the PS contents.
-Meeting Time and Period: By using https://www.when2meet.com/, we decide the regular meeting time as Sundays at 22.00 and period as per week.
-App:
+**Communication Environment:** We decided a communication environment first. Whatsapp seemed to be an appropriate to communicate, but then we decide on Discord. We take our meetings on Discord (and occasionaly Google Meet). We continued using WhatsApp for practical aims like discuss the PS contents.
+
+**Meeting Time and Period:** By using https://www.when2meet.com/, we decide the regular meeting time as Sundays at 22.00 and period as per week.
+
+**App:**
 * Topic: We brainstormed for the topic. At the meeting we decided that our app provides a platform to inform users with paintings from exhibitions and museums in detailed way. Besides, our platform is going to give opportunity for users sharing their paintings.
 * Name: We suggested few names for the app. By a poll sent from WhatsApp, we decided the name.
 
