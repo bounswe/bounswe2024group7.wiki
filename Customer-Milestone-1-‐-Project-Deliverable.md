@@ -17,7 +17,7 @@ One of the core values of the project is availability for everyone. The aim is t
 
 In order to achieve this, we will develop an app which is open to both guest users who are looking for any art piece that they saw in museums and registered users who wants to share their art. The app will allow users to semantically search and browse informations related to any art work by their names, genres, artists, even locations! The registered users also will be able to post their works with users and link them with related paintings.
 
-For us, some students who respect the effort put into any work of art, there should be better niche platforms to inspire people. Everyone should be able to search and see every painting that ever created and value the exertion. So here is Pictura!
+For us, some students who respect the effort put into any work of art, there should be better niche platforms to inspire people. Everyone should be able to search and see every painting that ever created and value the exertion. So here we are to solve this!
 
 ## 1.2) The status of deliverables
 | Deliverable | Progress | Link |
