@@ -7,6 +7,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 - [Mert Cengiz](./Mert-Cengiz)
 - [Mustafa Ocak](./Mustafa-Ocak)
 - [Oğuz Hekim](./Oguz-Hekim)
+- [Dağlar Eren Tekşen](./Daglar1500)
 
 # 1. Executive Summary
 ## 1.1) Summary of project and overall status
@@ -23,6 +24,13 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 | Issues | Delivered and Completed  | [Issues](./[Customer-Milestone-1-‐-Project-Deliverable](https://github.com/bounswe/bounswe2024group7/issues)) |
 
 ## 1.3) Decisions and Choices
+Communication Environment: We decided a communication environment first. Whatsapp seemed to be an appropriate to communicate, but then we decide on Discord. We take our meetings on Discord (and occasionaly Google Meet). We continued using WhatsApp for practical aims like discuss the PS contents.
+Meeting Time and Period: By using https://www.when2meet.com/, we decide the regular meeting time as Sundays at 22.00 and period as per week.
+App:
+* Topic: We brainstormed for the topic. At the meeting we decided that our app provides a platform to inform users with paintings from exhibitions and museums in detailed way. Besides, our platform is going to give opportunity for users sharing their paintings.
+* Name: We suggested few names for the app. By a poll sent from WhatsApp, we decided the name.
+
+
 ## 1.4) Challenges as a Group
 Our group has faced several challenges and difficulties since the beginning of the semester. The first difficulty was convincing some people to create their [personal Wiki pages](./Personal-Wikipage-Template), followed by finding an available time slot for weekly meetings for all members, which hasn't solved for a couple of weeks. In order to overcome the time slot problem, a poll in [when2meet](https://www.when2meet.com/) is created; as a result, Sunday evenings are chosen to be the weekly meeting day. \
 The most severe challenge was the lack of effort by the considerable amount of members in the group. Many contributing members had to work not only for their responsibilities determined on [Meetings](./Meeting-Notes), but also the responsiblities determined on [Meetings](./Meeting-Notes) of the lacking members, which approximately doubled their duties. \
@@ -42,6 +50,7 @@ Although at first determining a domain seems difficult, our group selected it in
 | 6 | Mustafa Ocak | Created my personal wikipage, added new issue labels, and documented a repository I liked according to issues [#5](https://github.com/bounswe/bounswe2024group7/issues/5), [#7](https://github.com/bounswe/bounswe2024group7/issues/7), and [#9](https://github.com/bounswe/bounswe2024group7/issues/9). Following that, I created an Issue Contribution Guideline as per issue [#10](https://github.com/bounswe/bounswe2024group7/issues/10). I also created a Wiki Page for Linked Data with Eren Pakelgil, [#20](https://github.com/bounswe/bounswe2024group7/issues/20).  Created requirements template , created/contributed to the question list about the content of our application and determined the System Requirements of the Application, in issues [#23](https://github.com/bounswe/bounswe2024group7/issues/23) and [#25](https://github.com/bounswe/bounswe2024group7/issues/25). I take the notes in the QA session with the course assistant.|
 | 7 | Oğuz Hekim | Created a template for personal wikipages ([#4](https://github.com/bounswe/bounswe2024group7/issues/4)). Created my own personal wikipage according to that template ([#5](https://github.com/bounswe/bounswe2024group7/issues/5)). Created new issue labels ([#7](https://github.com/bounswe/bounswe2024group7/issues/7)). Documented PublicAPIs repository for our favourite repositories section ([#9](https://github.com/bounswe/bounswe2024group7/issues/9)). Created tables and boards using Github's Project feature to organize our issues better ([#16](https://github.com/bounswe/bounswe2024group7/issues/16)). Made research about SPARQL and documented it on wiki ([#19](https://github.com/bounswe/bounswe2024group7/issues/19)). Prepared project plan and uploaded it to wiki ([#26](https://github.com/bounswe/bounswe2024group7/issues/26)). Contributed to user requirements, elaborated some of the requirements in the search section and contributed to arranging overall structure of the document ([#25](https://github.com/bounswe/bounswe2024group7/issues/25)). |
 | 8 | Abdulsamet Alan | Created my personal wikipage ([#5](https://github.com/bounswe/bounswe2024group7/issues/5)). Created communication plan for our group ([#1](https://github.com/bounswe/bounswe2024group7/issues/1)). Documented **Jenkins** repository for our favourite repositories section ([#12](https://github.com/bounswe/bounswe2024group7/issues/12)). Added estimated duration to **Contributions** part of the Personel Effort section ([#15](https://github.com/bounswe/bounswe2024group7/issues/15)). I have updated the repository description. Added labels, project description, and github pages link ([#18](https://github.com/bounswe/bounswe2024group7/issues/18)). Started to update the sidebar.md ([#6](https://github.com/bounswe/bounswe2024group7/issues/6)). Contributed to elicitations ([#23](https://github.com/bounswe/bounswe2024group7/issues/23)), scenarios ([#29](https://github.com/bounswe/bounswe2024group7/issues/29)) and mockups. ([#27](https://github.com/bounswe/bounswe2024group7/issues/27)). Still working on **Planning Issue Template** ([#13](https://github.com/bounswe/bounswe2024group7/issues/13)) and **Coding Issue Template** ([#14](https://github.com/bounswe/bounswe2024group7/issues/14)).|
+| 9 | Dağlar Eren Tekşen | Created my personal wiki page. Wrote some parts in the milestone report. |
 
 # 4. Evaluation of Tools and Processes
 ## 4.1 Tools
