@@ -26,6 +26,8 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 ## 1.3) Decisions and Choices
 **Communication Environment:** We decided a communication environment first. Whatsapp seemed to be an appropriate to communicate, but then we decide on Discord. We take our meetings on Discord (and occasionaly Google Meet). We continued using WhatsApp for practical aims like discuss the PS contents.
 
+**Project Planning:** By Suzan Hoca's suggestion, we used Project Libre for the project plan.
+
 **Meeting Time and Period:** By using https://www.when2meet.com/, we decide the regular meeting time as Sundays at 22.00 and period as per week.
 
 **App:**
