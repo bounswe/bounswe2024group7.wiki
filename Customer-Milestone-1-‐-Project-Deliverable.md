@@ -11,6 +11,14 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 
 # 1. Executive Summary
 ## 1.1) Summary of project and overall status
+This project is a social media platform that will make finding the paintings and sharing art works with others easier. It’s main domain is paintings and the project not only uses wikidata as main data source but also gives users a platform to share their paintings with each other. So main objective is connecting everyone with every painting.
+
+One of the core values of the project is availability for everyone. The aim is to make every painting findable and make the searching easier for art enthusiasts. So we decided to develop a social media platform that users can share their art works, which also includes all the paintings’ informations around the world. By doing so, we want to reveal the true value of seeing that anybody can paint and share their talents with others.
+
+In order to achieve this, we will develop an app which is open to both guest users who are looking for any art piece that they saw in museums and registered users who wants to share their art. The app will allow users to semantically search and browse informations related to any art work by their names, genres, artists, even locations! The registered users also will be able to post their works with users and link them with related paintings.
+
+For us, some students who respect the effort put into any work of art, there should be better niche platforms to inspire people. Everyone should be able to search and see every painting that ever created and value the exertion. So here is Pictura!
+
 ## 1.2) The status of deliverables
 | Deliverable | Progress | Link |
 | :---: | :---: | :---: | 
@@ -38,7 +46,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 ## 1.4) Challenges as a Group
 Our group has faced several challenges and difficulties since the beginning of the semester. The first difficulty was convincing some people to create their [personal Wiki pages](./Personal-Wikipage-Template), followed by finding an available time slot for weekly meetings for all members, which hasn't solved for a couple of weeks. In order to overcome the time slot problem, a poll in [when2meet](https://www.when2meet.com/) is created; as a result, Sunday evenings are chosen to be the weekly meeting day. \
 The most severe challenge was the lack of effort by the considerable amount of members in the group. Many contributing members had to work not only for their responsibilities determined on [Meetings](./Meeting-Notes), but also the responsiblities determined on [Meetings](./Meeting-Notes) of the lacking members, which approximately doubled their duties. \
-Although at first determining a domain seems difficult, our group selected it in a meeting within half-an-hour as **Painitngs**. Therefore, this was not a difficulty or a challenge for our group even though it was hard for many groups.
+Although at first determining a domain seems difficult, our group selected it in a meeting within half-an-hour as **Paintings**. Therefore, this was not a difficulty or a challenge for our group even though it was hard for many groups.
 
 # 2. The Project Plan
 [The project plan](./Project-Plan) is created in Project Libre software which demonstrates key tasks and milestones of our project. Project Libre software is used for this purpose. Obviously, this plan might be revised as needed in the future. All milestones and known or estimated tasks may be found in that Project Plan.
