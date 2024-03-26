@@ -54,9 +54,8 @@
 	* ###### 1.1.3.1.4 User shall be able to delete their own posts.
 * ##### 1.1.3.3 User shall be able to comment on posts.
 * ##### 1.1.3.4 User shall be able to like the comments and posts.
-* ##### 1.1.3.5 Users shall also be able to tag the .... .
-* ##### 1.1.3.6 Users shall be able to save user posts to their personal profiles.
-* ##### 1.1.3.7 Users shall be able to view user posts they saved earlier in their own personal pages.
+* ##### 1.1.3.5 Users shall be able to save user posts to their personal profiles.
+* ##### 1.1.3.6 Users shall be able to view user posts they saved earlier in their own personal pages.
 
 #### 1.1.4 Administrator
 * ##### 1.1.4.1 Administrator shall have access to an admin panel managing users, posts, and other system settings.
