@@ -52,3 +52,13 @@ With an archery background, I love discovering new places with my friends, and a
   | Determining the Non-Functional Requirements of the Application | Medium | 2.00 Hours | 3.30 Hours | [#25]() |
   | Writing the Meeting Notes of This Week | Low | 0.30 Hours | 0.30 Hours | - |
 </details>
+<details>
+  <summary>Week 6</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Contributed to the Sequence Diagrams of the Project | Medium | 2.30 Hours | 3.10 Hours |[#32]() |
+  | Contributed to the Use-Case Diagrams of the Project | Medium | 2.00 Hours | 3.30 Hours | [#31]() |  
+  | Contributed to the Class Diagrams of the Project | Medium | 2.00 Hours | 3.30 Hours | [#30]() |
+  | Writing the Meeting Notes of This Week | Low | 0.30 Hours | 0.20 Hours | - |
+</details>
