@@ -32,10 +32,10 @@
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
     * [Meeting Notes Template](./Meeting-Notes-Template)
   * [📆 Meeting Notes](./Meeting-Notes)
+    * [07/04/2024 Meeting Notes #8](./Meeting-Notes-%238)
     * [15/03/2024 Meeting Notes #7](./Meeting-Notes-7)
     * [13/03/2024 Meeting Notes #6](./Meeting-Notes-6)
     * [11/03/2024 Meeting Notes #5](./Meeting-Notes-5)
-    * [10/03/2024 Meeting Notes #4](./Meeting-Notes-4)
 
 
 
