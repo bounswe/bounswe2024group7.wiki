@@ -67,9 +67,6 @@
 #### 1.1.5 User Interactions
 * ##### 1.1.5.1 Registered users shall be able to follow and unfollow other registered users. 
 * ##### 1.1.5.2 Users shall be able to block or report any disturbing user.
-* ##### 1.1.5.3 Users shall be able to set the visibility of their posts.  ( silinebilir)
-	* ###### 1.1.5.3.1 Users shall be able to make their posts visible to everyone, only followers or no one.
-	* ###### 1.1.5.3.2 Users shall be able to hide their posts from any user.
 
 #### 1.1.6 Personal Page
 * ##### 1.1.6.1 Users shall have a personal page that shows their posts, comments they have made on other posts.
