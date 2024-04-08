@@ -11,6 +11,7 @@
     * [Linked Data Tutorial](./Linked-Data-Tutorial)
     * [Wikidata](./Wikidata)
   * 📝 Project
+    * [Class Diagram](https://github.com/bounswe/bounswe2024group7/blob/main/Class-Diagram.mmd)
     * [Customer Milestone Report - 1](./Customer-Milestone-1-‐-Project-Deliverable)
     * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
     * [Elicitation Questions](https://github.com/bounswe/bounswe2024group7/wiki/Elicitation-Questions)
