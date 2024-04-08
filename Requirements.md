@@ -40,8 +40,6 @@
 * ##### 1.1.1.2 User shall be able to login with their registered username and password.
 * ##### 1.1.1.3 Logged in users shall be able to logout.
 * ##### 1.1.1.4 User shall be able to change their password with another hard password with given details in 1.1.1.1.1.
-* ##### 1.1.1.5 User shall be able to change their username with another unique username with given details in 1.1.1.1.2.
-
 #### 1.1.2 Guest User
 * ##### 1.1.2.1 Guest user shall be able to see posts, comments on posts and number of likes for a given post.
 * ##### 1.1.2.2 Guest user shall be able to search with given functionalities in 1.2.2.
