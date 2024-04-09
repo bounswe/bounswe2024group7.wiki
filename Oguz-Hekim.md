@@ -51,3 +51,22 @@ I love skiing, watching football, playing video games and reading novels.
   | Contributed to user requirements | High | 3 hours | 4 hours | [#25](https://github.com/bounswe/bounswe2024group7/issues/25) |
   | Arranged overall structure of requirements document | High | 1.30 hours | 2 hours | [#25](https://github.com/bounswe/bounswe2024group7/issues/25) |
 </details>
+
+<details>
+  <summary>Week 8</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Prepared class diagram with other members online | High | 2 hours | 4 hours | [#30](https://github.com/bounswe/bounswe2024group7/issues/30) |
+</details>
+<details>
+  <summary>Week 9</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Made modifications on class diagram | Medium | 2 hours | 2 hours | [#30](https://github.com/bounswe/bounswe2024group7/issues/30#issuecomment-2043524327) |
+  | Prepared use case diagram with other members online | High | 2 hours | 2 hours | [#31](https://github.com/bounswe/bounswe2024group7/issues/31) |
+  | Prepared first sequence diagram with other members online | High | 1 hour | 1 hours | [#32](https://github.com/bounswe/bounswe2024group7/issues/32) |
+  | Prepared second sequence diagram with other members online | High | 1 hour | 45 minutes | [#33](https://github.com/bounswe/bounswe2024group7/issues/33) |
+  | Prepared third sequence diagram with other members online | High | 1 hour | 45 minutes | [#34](https://github.com/bounswe/bounswe2024group7/issues/34) |
+</details>
