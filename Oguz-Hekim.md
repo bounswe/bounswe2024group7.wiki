@@ -69,4 +69,5 @@ I love skiing, watching football, playing video games and reading novels.
   | Prepared first sequence diagram with other members online | High | 1 hour | 1 hours | [#32](https://github.com/bounswe/bounswe2024group7/issues/32) |
   | Prepared second sequence diagram with other members online | High | 1 hour | 45 minutes | [#33](https://github.com/bounswe/bounswe2024group7/issues/33) |
   | Prepared third sequence diagram with other members online | High | 1 hour | 45 minutes | [#34](https://github.com/bounswe/bounswe2024group7/issues/34) |
+  | Wrote meeting note #9 | Low | 10 minutes | 10 minutes | - |
 </details>
