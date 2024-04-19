@@ -1,6 +1,6 @@
 Date: `18/04/2024 10:00`
 
-Location: `CMPE Lobby Face-to-Face`
+Location: `CMPE Lobby, Face-to-Face`
 
 ## Participants
 * -[ ] Abdülsamet Alan
