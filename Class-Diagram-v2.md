@@ -112,6 +112,7 @@ classDiagram
     class Comment{
         -int commentId
         -Post post
+        -RegisteredUser user
         -String content
         +getComment(int commentId) Comment
         +getCommentsOfUser(RegisteredUser user) List~RegisteredUser~
