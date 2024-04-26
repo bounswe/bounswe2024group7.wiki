@@ -62,3 +62,21 @@ With an archery background, I love discovering new places with my friends, and a
   | Contributed to the Class Diagrams of the Project | Medium | 2.00 Hours | 3.30 Hours | [#30]() |
   | Writing the Meeting Notes of This Week | Low | 0.30 Hours | 0.20 Hours | - |
 </details>
+<details>
+  <summary>Week 8</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Reviewed the Sequence Diagrams of the Project | Low | 1.30 Hours | 1.00 Hours |[#32]() |
+  | Reviewed the Use-Case Diagrams of the Project | Low | 1.00 Hours | 1.30 Hours | [#31]() |  
+  | Reviewed the Class Diagrams of the Project | Low | 1.00 Hours | 1.30 Hours | [#30]() |
+</details>
+<details>
+  <summary>Week 9</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Designed a Sequence Diagrams of the Project | Medium | 1.00 Hours | 0.45 Hours |[#53]() |
+  | Designed a Sequence Diagrams of the Project | Medium | 1.00 Hours | 0.45 Hours | [#48]() |  
+  | Designed a Database Diagram to Connect Front-end and Back-end Easier | Medium | 2.00 Hours | 1.30 Hours | [#38]() |
+</details>
