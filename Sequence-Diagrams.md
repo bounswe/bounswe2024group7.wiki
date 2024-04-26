@@ -1,0 +1,80 @@
+# Login Sequence Diagram
+```mermaid
+sequenceDiagram
+    actor Susanne
+    Susanne->>Interface: << Enters login information >>
+    activate Interface
+    Interface->>System: login(username, password)
+    activate System   
+    System->>Database: verifyLoginInformation(username, password)
+    activate Database
+    Database-->>System: <status>
+    deactivate Database
+    alt status IS 200
+        System-->>Interface: successResponse << authorize user >>
+        Interface->>Susanne: << redirect to homepage >>
+    else
+        System-->>Interface: errorResponse << wrong login information >>
+        deactivate System
+        Interface->>Susanne: << display login error >>
+    end    
+    deactivate Interface
+ ```
+
+# Register Sequence Diagram
+```mermaid
+sequenceDiagram
+    actor Joseph
+    Joseph->>Interface: << enters registration information >>
+    activate Interface    
+    Interface->>System: register(username, email, password)
+    activate System
+    System->>Database: verifyRegistrationConditions(username, email, password)
+    activate Database
+    Database-->>System: <status1>
+    deactivate Database  
+        alt status1 IS SUCCESS            
+            System->>Database: createUser(username, email, password)
+            activate Database
+            Database-->>System: <status2>
+            deactivate Database
+                alt status2 IS 201
+                    System-->>Interface: successResponse << user created >>
+                    Interface-->>Joseph: << display success message and redirect to login page>>
+                else
+                    System-->>Interface: errorResponse << failure while creating user >>
+                    Interface-->>Joseph: << display registeration error >>
+                end
+        else
+            System-->>Interface: errorResponse << registration conditions not met >>
+            deactivate System
+            Interface-->>Joseph: << display registeration error >>
+        end
+    deactivate Interface
+ ```
+
+# Search Sequence Diagram
+```mermaid
+sequenceDiagram
+    actor Samuel Osayi
+    Samuel Osayi->>Interface: << search for a query >>
+    activate Interface
+    Interface->>System: search(query)
+    activate System
+    System->>Wikidata API: apiRequest(query)
+    activate Wikidata API
+    Wikidata API -->> System: <status, responseObject>
+    deactivate Wikidata API
+    alt status IS 2xx
+        activate System
+        System-->>System: buildWikidataResult(responseObject)
+        deactivate System
+        System-->>Interface: WikidataResult 
+        Interface-->>Samuel Osayi: << display search result>>   
+    else
+        System-->>Interface: errorResponse
+        Interface-->>Samuel Osayi: << display search error>>
+        deactivate System
+    end
+    deactivate Interface
+ ```
