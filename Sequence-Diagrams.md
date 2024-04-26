@@ -1,4 +1,4 @@
-# Login Sequence Diagram
+# 1 - Login Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor Susanne
@@ -21,7 +21,7 @@ sequenceDiagram
     deactivate Interface
  ```
 
-# Register Sequence Diagram
+# 2 - Register Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor Joseph
@@ -53,7 +53,7 @@ sequenceDiagram
     deactivate Interface
  ```
 
-# Search Sequence Diagram
+# 3 - Search Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor Samuel Osayi
@@ -78,3 +78,43 @@ sequenceDiagram
     end
     deactivate Interface
  ```
+# 6 - Send Notification as an Admin
+```mermaid
+sequenceDiagram
+    actor Frederick
+    Frederick->>Interface: << enters notification content >>
+    activate Interface    
+    Interface->>System: sendNotification(notification)
+    activate System
+    actor Users    
+    System-->>Interface: status
+        alt status IS SUCCESS  
+            System-->>Interface: << sends the notification >> 
+            deactivate System
+            Interface-->>Users: << display notification >>         
+            Interface-->>Frederick: << display success message >>
+        else
+            Interface-->>Frederick: << display error message >>
+        end
+    deactivate Interface
+```
+# 10 - Access the Admin Panel as an Admin
+```mermaid
+sequenceDiagram
+    actor Victor
+    Victor->>Interface: << attempts to open the admin panel >>
+    activate Interface    
+    Interface->>Database: << check for the relevant information >>
+    activate Database   
+    Database-->>Interface: status
+        alt status IS SUCCESS  
+            Database-->>Interface: successResponse << panel ready >>
+            Interface-->>Victor: << display the admin panel >>
+            
+        else
+            Database-->>Interface: errorResponse << panel conditions not met >>
+            deactivate Database
+            Interface-->>Victor: << display error message >>
+        end
+    deactivate Interface
+```
