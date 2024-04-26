@@ -71,3 +71,13 @@ I love skiing, watching football, playing video games and reading novels.
   | Prepared third sequence diagram with other members online | High | 1 hour | 45 minutes | [#34](https://github.com/bounswe/bounswe2024group7/issues/34) |
   | Wrote meeting note #9 | Low | 10 minutes | 10 minutes | - |
 </details>
+<details>
+  <summary>Week 11</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Initialized backend project and created login and register functionalities with other members in an online meeting | Medium | 2 hours | 2 hours | - |
+  | Made modifications on login sequence diagram according to the feedback from TA | Medium | 30 minutes | 30 minutes | [#32](https://github.com/bounswe/bounswe2024group7/issues/32#issuecomment-2079599913) |
+  | Made modifications on registration sequence diagram according to the feedback from TA | Medium | 30 minutes | 45 minutes | [#33](https://github.com/bounswe/bounswe2024group7/issues/33#issuecomment-2079608321) |
+  | Made modifications on search sequence diagram according to the feedback from TA | Medium | 30 minutes | 30 minutes | [#34](https://github.com/bounswe/bounswe2024group7/issues/34#issuecomment-2079618699) |
+</details>
