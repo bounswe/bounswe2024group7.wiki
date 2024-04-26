@@ -118,3 +118,26 @@ sequenceDiagram
         end
     deactivate Interface
 ```
+
+# 11 - Add Post to Collection
+```mermaid
+sequenceDiagram
+    actor Hwang
+    Hwang->>Interface: << attempts to add post to a collection >>
+    activate Interface
+    Interface->>System: addPostToCollection(post)
+    activate System   
+    System->>Database: insertPostToCollection(collectionId, post)
+    activate Database
+    Database-->>System: <status>
+    deactivate Database
+    alt status IS SUCCESS
+        System-->>Interface: successResponse << post added to collection >>
+        Interface-->>Hwang: << display success message >>
+    else
+        System-->>Interface: errorResponse
+        deactivate System
+        Interface-->>Hwang: << display error message>>
+    end    
+    deactivate Interface
+```
