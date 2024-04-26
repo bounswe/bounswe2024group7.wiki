@@ -98,6 +98,29 @@ sequenceDiagram
         end
     deactivate Interface
 ```
+
+# 8 - Add Comment To Post Sequence Diagram
+```mermaid
+sequenceDiagram
+    actor David
+    David->>Interface: << Enters comment to a user post >>
+    activate Interface
+    Interface->>System: createComment(content)
+    activate System   
+    System->>Database: createComment(post,user,content)
+    activate Database
+    Database-->>System: <status>
+    deactivate Database
+    alt status IS SUCCESS
+        System-->>Interface: successResponse << comment created >>
+        Interface-->>David: << display success message >>
+    else
+        System-->>Interface: errorResponse
+        deactivate System
+        Interface-->>David: << display comment creation error >>
+    end    
+    deactivate Interface
+```
 # 10 - Access the Admin Panel as an Admin
 ```mermaid
 sequenceDiagram
@@ -119,7 +142,7 @@ sequenceDiagram
     deactivate Interface
 ```
 
-# 11 - Add Post to Collection
+# 11 - Add Post to Collection Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor Hwang
