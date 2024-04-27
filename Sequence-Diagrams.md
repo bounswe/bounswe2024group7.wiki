@@ -195,6 +195,28 @@ sequenceDiagram
     deactivate Interface
 
 ```
+# 9 - Create New Collection Sequence Diagram 
+```mermaid
+sequenceDiagram
+    actor Farouq
+    Farouq->>Interface: << attempts to create a collection >>
+    activate Interface
+    Interface->>System: createCollection(name)
+    activate System   
+    System->>Database: createCollection(name, user)
+    activate Database
+    Database-->>System: <status>
+    deactivate Database
+    alt status IS SUCCESS
+        System-->>Interface: successResponse << collection created >>
+        Interface->>Farouq: << display success message >>
+    else
+        System-->>Interface: errorResponse
+        deactivate System
+        Interface->>Farouq: << display collection creation error >>
+    end    
+    deactivate Interface
+```
 # 10 - Access the Admin Panel as an Admin
 ```mermaid
 sequenceDiagram
