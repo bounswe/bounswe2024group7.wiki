@@ -123,7 +123,7 @@ sequenceDiagram
     deactivate Interface
 
  ```
-# 6 - Send Notification as an Admin
+# 6 - Send Notification as an Admin Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor Frederick
@@ -143,6 +143,8 @@ sequenceDiagram
         end
     deactivate Interface
 ```
+# 7 - Like a Post Sequence Diagram
+
 
 # 8 - Add Comment To Post Sequence Diagram
 ```mermaid
@@ -159,12 +161,15 @@ sequenceDiagram
     alt status IS SUCCESS
         System-->>Interface: successResponse << comment created >>
         Interface-->>David: << display success message >>
+        actor John
+        Interface-->>John: << display notification >>
     else
         System-->>Interface: errorResponse
         deactivate System
         Interface-->>David: << display comment creation error >>
     end    
     deactivate Interface
+
 ```
 # 10 - Access the Admin Panel as an Admin
 ```mermaid
