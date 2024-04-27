@@ -144,6 +144,30 @@ sequenceDiagram
     deactivate Interface
 ```
 # 7 - Like a Post Sequence Diagram
+```mermaid
+sequenceDiagram
+    actor David
+    David->>Interface: << Likes a post >>
+    activate Interface
+    Interface->>System: Like(content)
+    activate System   
+    System->>Database: incrementLike(post, username)
+    activate Database
+    Database-->>System: <status>
+    deactivate Database
+    alt status IS SUCCESS
+        System-->>Database: addToLikedCollection(username,post)
+        System-->>Interface: successResponse << post liked >>
+        Interface-->>David: << display success message >>
+        actor John
+        Interface-->>John: << display liked notification >>
+    else
+        System-->>Interface: errorResponse
+        deactivate System
+        Interface-->>David: << display like error >>
+    end    
+    deactivate Interface
+```
 
 
 # 8 - Add Comment To Post Sequence Diagram
