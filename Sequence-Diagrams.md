@@ -78,6 +78,51 @@ sequenceDiagram
     end
     deactivate Interface
  ```
+# 4 - Create Post Sequence Diagram 
+```mermaid
+sequenceDiagram
+    actor Emma
+    Emma->>Interface: <<creates a post >>
+    activate Interface    
+    Interface->>System: createNewPost(post)
+    activate System
+    System->>Database: createNewPost(image, label list, description,location)
+    activate Database
+    Database-->>System: <status1>
+    deactivate Database  
+    alt status1 IS SUCCESS
+        System-->>Interface: successResponse << comment created >>
+        Interface-->>Emma: << display success message >>
+        else
+            System-->>Interface: errorResponse
+            deactivate System
+            Interface-->>Emma: << display unable to create post error >>
+        end
+    deactivate Interface
+ ```
+# 5 - Viewing Own Profile Sequence Diagram
+```mermaid
+sequenceDiagram
+    actor John Doe
+    John Doe->>Interface: <<clicks on own profile image>>
+    activate Interface    
+    Interface->>System: view(profile_id)
+    activate System
+    System->>Database: search(profile_id)
+    activate Database
+    Database-->>System: <status1>, responseObj
+    deactivate Database  
+    alt status1 IS SUCCESS
+        System-->>Interface: responseObj <<database query results>>
+        Interface-->>John Doe: << display profile >>
+        else
+            System-->>Interface: errorResponse
+            deactivate System
+            Interface-->>John Doe: << display unable to view profile error >>
+        end
+    deactivate Interface
+
+ ```
 # 6 - Send Notification as an Admin
 ```mermaid
 sequenceDiagram
