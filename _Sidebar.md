@@ -14,7 +14,7 @@
     * [Class Diagram](https://github.com/bounswe/bounswe2024group7/blob/main/Class-Diagram.mmd)
     * [Class Diagram v2](./Class-Diagram-v2)
     * [Sequence Diagrams](./Sequence-Diagrams)
-    * [Use Case Diagram] (https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)
+    * [Use Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)
     * [Customer Milestone Report - 1](./Customer-Milestone-1-‐-Project-Deliverable)
     * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
     * [Elicitation Questions](https://github.com/bounswe/bounswe2024group7/wiki/Elicitation-Questions)
