@@ -3,6 +3,7 @@
     * [Project Plan](./Project-Plan)
     * [Communication Plan](./Communication-Plan)
     * [Issue Contribution Plan](./Issue-Completion-&-Contribution-Guidelines)
+    * [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM))
   * 🔍 Researches
     * [Git Tutorial](./Git-Tutorial)
     * [Analysis of Related Software Systems](./Analysis-of-Related-Software-Systems)
