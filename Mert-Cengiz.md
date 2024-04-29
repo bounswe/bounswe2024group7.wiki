@@ -79,4 +79,5 @@ With an archery background, I love discovering new places with my friends, and a
   | Designed a Sequence Diagrams of the Project | Medium | 1.00 Hours | 0.45 Hours |[#53]() |
   | Designed a Sequence Diagrams of the Project | Medium | 1.00 Hours | 0.45 Hours | [#48]() |  
   | Designed a Database Diagram to Connect Front-end and Back-end Easier | Medium | 2.00 Hours | 1.30 Hours | [#38]() |
+  | Added Wikidata Search Ability to the Back-end with SPARQL Queries| Hard | 3.00 Hours | 6.30 Hours | [#60]() |
 </details>
