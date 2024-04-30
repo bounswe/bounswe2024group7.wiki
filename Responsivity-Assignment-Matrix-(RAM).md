@@ -53,7 +53,7 @@
 | Make Use Case & Sequence Diagram Research |🟨||🟨||🟨||🟨|🟨|🟨|⬜|
 | Create class diagram |🟦||⬜||⬜||🟨|🟨|🟨|🟨|
 | Create use case diagram |🟨||⬜||⬜||🟨|🟨|🟨|🟨|
-| Create sequence diagrams |⬜||⬜||🟨||🟦|🟨|🟨|🟨|
+| Create sequence diagrams |⬜||⬜||🟥||🟦|🟨|🟨|🟨|
 | Decide Frontend libraries |🟥||🟨||⬜||🟨|⬜|⬜|⬜|
 | Create pull request template |🟥||⬜||⬜||⬜|⬜|⬜|⬜|
 | Create database models for backend |🟨||🟨||⬜||⬜|🟥|🟩|🟨|
