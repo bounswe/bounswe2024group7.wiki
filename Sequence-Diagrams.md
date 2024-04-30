@@ -84,9 +84,9 @@ sequenceDiagram
     actor Emma
     Emma->>Interface: <<creates a post >>
     activate Interface    
-    Interface->>System: createNewPost(post)
+    Interface->>System: createNewPost(image,label_list,description)
     activate System
-    System->>Database: createNewPost(image, label list, description,location)
+    System->>Database: createNewPost(user,image, label_list, description)
     activate Database
     Database-->>System: <status1>
     deactivate Database  
@@ -149,7 +149,7 @@ sequenceDiagram
     actor David
     David->>Interface: << Likes a post >>
     activate Interface
-    Interface->>System: Like(content)
+    Interface->>System: Like(post)
     activate System   
     System->>Database: incrementLike(post, username)
     activate Database
