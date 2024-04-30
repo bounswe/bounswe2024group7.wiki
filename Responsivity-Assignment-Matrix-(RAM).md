@@ -66,7 +66,7 @@
 | Create RAM |🟦|||||||🟩||⬜|
 | Extend API endpoints |🟨|||||||||🟨|
 | Connect frontend functions to backend |🟥|||||||||⬜|
-| Connect mobile app functions to backend |🟦|||||||||⬜|
+| Connect mobile app functions to backend |🟦||||||⬜|||⬜|
 | Improve semantic search feature |⬜|||||||||⬜|
 
 
