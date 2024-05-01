@@ -17,6 +17,7 @@
     * [Sequence Diagrams](./Sequence-Diagrams)
     * [Use Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)
     * [Customer Milestone Report - 1](./Customer-Milestone-1-‐-Project-Deliverable)
+    * [Customer Milestone Report - 2](./Customer-Milestone-2-%E2%80%90-Project-Deliverable)
     * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
     * [Elicitation Questions](https://github.com/bounswe/bounswe2024group7/wiki/Elicitation-Questions)
     * [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Scenarios)
