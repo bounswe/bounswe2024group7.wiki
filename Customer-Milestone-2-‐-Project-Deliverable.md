@@ -76,6 +76,11 @@ Git version management is preferred to control the versions and the branches in 
 ### 2.2.2) Challenges
 ## 2.3) Mert Cengiz
 ### 2.3.1) Contribution Descriptions
+| Number | Contribution Description | Link |
+| :---: | :---: | :---: |
+| 1 | | |
+| 1 | | |
+| 1 | | |
 1. Creating a [Table](https://github.com/bounswe/bounswe2024group7/issues/38) to Implement The Database Tables Easier 
 2. Adding the [Database Tables](https://github.com/bounswe/bounswe2024group7/issues/55) to the Backend Part
 3. Enabling the [Wikidata Search Feature](https://github.com/bounswe/bounswe2024group7/issues/60) by Implementing [SPARQL Queries](https://github.com/bounswe/bounswe2024group7/issues/79)
