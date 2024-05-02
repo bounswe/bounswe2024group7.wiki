@@ -29,7 +29,7 @@ TODO: URL to the deployed application using Docker. Instructions for building an
 | :---: | :---: | :---: | 
 | Responsibility Assignment Matrix | Delivered and Completed | [RAM](./Responsivity-Assignment-Matrix-(RAM)) |
 | Updated Project Plan | Delivered and Completed  | [Project Plan (Updated)](./Project-Plan) |
-| Class Diagram | Delivered and Completed  | [Class Diagram](./Class-Diagram-v2) |
+| Class Diagram | Delivered and Completed  | [Class Diagram](./Class-Diagram) |
 | Use-Case Diagram | Delivered and Completed  | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) |
 | Sequence Diagrams | Delivered and Completed  | [Sequence Diagrams](./Sequence-Diagrams) |
 | Customer Milestone Report | Delivered and Completed  | [Second Milestone Report](./Customer-Milestone-2-‐-Project-Deliverable) |
@@ -46,7 +46,7 @@ TODO: URL to the deployed application using Docker. Instructions for building an
 ## 1.5) Challenges as a Group
 As the organisational problems are mostly overcome until the [First Customer Milestone](./Customer-Milestone-1-‐-Project-Deliverable), the time between these two customer milestone, we have faced only one challenge in the implementation phase which is lack of information about the libraries and frameworks that we need to use. In order to progress, we have determined two ways: making specific researches followed by trying to run the code, and letting experienced members to guide the unexperienced ones. 
 
-Similarly, learning Mermaid Chart was a challenging issue as we had limited time for the designing phase according to our [Project plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan). The strategy for this situation was reading some example chart codes in Mermaid Chart to imitate for our cases. Moreover, our [diagrams](./Class-Diagram-v2) [had](./Sequence-Diagrams) [some](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) errors; after the meeting with the TA, we have fixed most of them.
+Similarly, learning Mermaid Chart was a challenging issue as we had limited time for the designing phase according to our [Project plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan). The strategy for this situation was reading some example chart codes in Mermaid Chart to imitate for our cases. Moreover, our [diagrams](./Class-Diagram) [had](./Sequence-Diagrams) [some](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) errors; after the meeting with the TA, we have fixed most of them.
 
 ## 1.6) Evaluation of Tools Used in the Project
 ### 1.6.1) Github
