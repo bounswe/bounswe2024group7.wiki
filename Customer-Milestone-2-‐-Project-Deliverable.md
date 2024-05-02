@@ -1,14 +1,15 @@
 # Introduction
 This is the second milestone report of the Group 7 of bounswe2024. This group of CMPE352 Introduction to Software Engineering Course intends to build a software called Artifact which semantically browses for any painting existing in exhibitions or museums as well as enabling users to create their own paintings and interact with each other with their art talent. The contributed members of this project are: 
-- [Asım Dağ](./Asım-Dağ)
-- [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
-- [Eren Pakelgil](./Eren-Pakelgil)
-- [Hanaa Zaqout](./Hanaa-Zaqout)
-- [Mert Cengiz](./Mert-Cengiz)
-- [Mustafa Ocak](./Mustafa-Ocak)
-- [Oğuz Hekim](./Oguz-Hekim)
-- [Dağlar Eren Tekşen](./Daglar1500)
-- [Abdulsamet Alan](./Abdulsamet-Alan)
+- [Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
+- [Deniz Bilge Akkoç](https://github.com/bounswe/bounswe2024group7/wiki/Deniz-Bilge-Akkoc)
+- [Mert Cengiz](https://github.com/bounswe/bounswe2024group7/wiki/Mert-Cengiz)
+- [Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/Asım-Dağ)
+- [Oğuz Hekim](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim)
+- [Eren Pakelgil](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil)
+- [Mustafa Ocak](https://github.com/bounswe/bounswe2024group7/wiki/Mustafa-Ocak)
+- [Hanaa Zaqout](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
+- [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2024group7/wiki/Daglar1500)
+
 
 # 1. Executive Summary
 ## 1.1) Summary of Project and Current Status
@@ -27,30 +28,30 @@ TODO: URL to the deployed application using Docker. Instructions for building an
 ## 1.3) The Status of Deliverables
 | Deliverable | Progress | Link |
 | :---: | :---: | :---: | 
-| Responsibility Assignment Matrix | Delivered and Completed | [RAM](./Responsivity-Assignment-Matrix-(RAM)) |
-| Updated Project Plan | Delivered and Completed  | [Project Plan (Updated)](./Project-Plan) |
-| Class Diagram | Delivered and Completed  | [Class Diagram](./Class-Diagram) |
+| Responsibility Assignment Matrix | Delivered and Completed | [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM)) |
+| Updated Project Plan | Delivered and Completed  | [Project Plan (Updated)](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan) |
+| Class Diagram | Delivered and Completed  | [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) |
 | Use-Case Diagram | Delivered and Completed  | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) |
-| Sequence Diagrams | Delivered and Completed  | [Sequence Diagrams](./Sequence-Diagrams) |
-| Customer Milestone Report | Delivered and Completed  | [Second Milestone Report](./Customer-Milestone-2-‐-Project-Deliverable) |
+| Sequence Diagrams | Delivered and Completed  | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams) |
+| Customer Milestone Report | Delivered and Completed  | [Second Milestone Report](https://github.com/bounswe/bounswe2024group7/wiki/Customer-Milestone-2-‐-Project-Deliverable) |
 
 ## 1.4) Meeting Notes Regarding to this Milestone
 | Meeting Number | Link |
 | :---: | :---: |
-| Meeting 8 | [Meeting Notes - 8](./Meeting-Notes-%238)|
-| Meeting 9 | [Meeting Notes - 9](./Meeting-Notes-%239) |
-| Meeting 10 | [Meeting Notes - 10](./Meeting-Notes-%2310) |
-| Meeting 11 | [Meeting Notes - 11](./Meeting-Notes-%2311) |
-| Meeting 12 | [Meeting Notes - 12](./Meeting-Notes-%2312) |
+| Meeting 8 | [Meeting Notes - 8](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%238)|
+| Meeting 9 | [Meeting Notes - 9](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%239) |
+| Meeting 10 | [Meeting Notes - 10](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%2310) |
+| Meeting 11 | [Meeting Notes - 11](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%2311) |
+| Meeting 12 | [Meeting Notes - 12](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%2312) |
 
 ## 1.5) Challenges as a Group
-As the organisational problems are mostly overcome until the [First Customer Milestone](./Customer-Milestone-1-‐-Project-Deliverable), the time between these two customer milestone, we have faced only one challenge in the implementation phase which is lack of information about the libraries and frameworks that we need to use. In order to progress, we have determined two ways: making specific researches followed by trying to run the code, and letting experienced members to guide the unexperienced ones. 
+As the organisational problems are mostly overcome until the [First Customer Milestone](https://github.com/bounswe/bounswe2024group7/wiki/Customer-Milestone-1-‐-Project-Deliverable), the time between these two customer milestone, we have faced only one challenge in the implementation phase which is lack of information about the libraries and frameworks that we need to use. In order to progress, we have determined two ways: making specific researches followed by trying to run the code, and letting experienced members to guide the unexperienced ones. 
 
-Similarly, learning Mermaid Chart was a challenging issue as we had limited time for the designing phase according to our [Project plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan). The strategy for this situation was reading some example chart codes in Mermaid Chart to imitate for our cases. Moreover, our [diagrams](./Class-Diagram) [had](./Sequence-Diagrams) [some](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) errors; after the meeting with the TA, we have fixed most of them.
+Similarly, learning Mermaid Chart was a challenging issue as we had limited time for the designing phase according to our [Project plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan). The strategy for this situation was reading some example chart codes in Mermaid Chart to imitate for our cases. Moreover, our [diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) [had](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams) [some](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) errors; after the meeting with the TA, we have fixed most of them.
 
 ## 1.6) Evaluation of Tools Used in the Project
 ### 1.6.1) Github
-Github is the platform that where every information regarding to our group and the project. All plans, researches, personal pages, templates, and the meeting notes are put on Github but nowhere else (Their draft might be stored on Discord). Responsibilities of the contributing group members are stored in Github Issues. Moreover, our [Project](https://github.com/bounswe/bounswe2024group7/wiki/https://github.com/bounswe/bounswe2024group7/projects?query=is%3Aopen) is available for our Project. Additionally, in the the implementation phase, brances and pull requests are learned and efficiently used to manage the code implemented different members of the group.
+Github is the platform that where every information regarding to our group and the project. All plans, researches, personal pages, templates, and the meeting notes are put on Github but nowhere else (Their draft might be stored on Discord). Responsibilities of the contributing group members are stored in Github Issues. Moreover, our [Project](https://github.com/bounswe/bounswe2024group7/projects?query=is%3Aopen) is available for our Project. Additionally, in the the implementation phase, brances and pull requests are learned and efficiently used to manage the code implemented different members of the group.
 ### 1.6.2) Discord
 Discord is the main meeting platform of [Group 7](https://github.com/bounswe/bounswe2024group7/wiki/). Apart from the General CMPE352 Discord server, a group-specific server is created in order to separate unrelated topics discussed alogside the group. During meetings, pages for suggestions, or any unavailability of speaking and hearing are written in their separate channels. Additionally, drafts of Agenda Items and Action Items are also stored on Discord. Similar to Whatsapp, Discord is not suitable for long-term plans, as it is not a platform that users are available very often, but information could be missed unlike Github even in Github, users are available very often, also.
 ### 1.6.3) Whatsapp
@@ -64,8 +65,13 @@ Git version management is preferred to control the versions and the branches in 
 
 ## 1.7) Evaluation of Processes Used in the Project
 ### 1.7.1) Team Meetings
+All [meeting notes](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes) beginning from the beginning of the semester until today are available in our Wiki page. Up until now, we held two types of meetings, which are:
+* Weekly meetings that's held on (mostly Sunday, some other pre-determined day if necessary) according to the outcome of the poll created on when2meet before the first customer milestone. As a group, we have understood that deterimining some other day if necessary for weekly meetings is essential to avoid fatal delays in our [Project Plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan)
+* Improvised meetings that's held dynamically and based on the specific need of a task. These meetings are not attended by the majority of the group; instead, members who has assigned to that task attends, in which way that things go faster rather than meeting with the majority of the group and doing tasks one-by-one is learned.
 ### 1.7.2) Separations of Responsibilities
+The total workload is separated amongst group members at weekly meetings and each task assigned to a member along with its deadline is noted in the action items of that specific meeting. We give huge importance to dividing the workload evenly. The assignee of that task is expected to open an issue related to the task after the meeting. We discuss the appropriate labels to be selected for each issue during the meeting. On the other hand, in practice, some alterations in these divisions occurred, especially in the implementation phase. Members having more experience related to the topics that we are covering went a litte bit faster compared to the non-experiences members; moreover, these members helped the others in case of emergency. As a consequence, we have learned to separate our workfore not totally equal but according to our experience and capabilities in order to keep the progress stable and in parallel.
 ### 1.7.3) Implementation
+TODO: Add the evaluation process of implementation and lessos learned from it.
 
 # 2. Contributions of Contributing Members
 ## 2.1) Deniz Bilge Akkoç
@@ -78,17 +84,20 @@ Git version management is preferred to control the versions and the branches in 
 ### 2.3.1) Contribution Descriptions
 | Number | Contribution Description | Link |
 | :---: | :---: | :---: |
-| 1 | Creating a Database Table to Implement The Database Tables Easier | [Table](https://github.com/bounswe/bounswe2024group7/issues/38)|
-| 2 | Adding the Database Entities to the Backend Part by Django | [Database Tables](https://github.com/bounswe/bounswe2024group7/issues/55)|
-| 3 | Enabling the Wikidata Search Feature for Artifact | [Wikidata Search Feature](https://github.com/bounswe/bounswe2024group7/issues/60) |
-| 4 | Implementing and Improving SPARQL Queries for Better Search Feature | [SPARQL Queries](https://github.com/bounswe/bounswe2024group7/issues/79)|
-| 5 | Forming a Branch Having our Database Model in Django Using Git Commands | [Branch issue#55](https://github.com/bounswe/bounswe2024group7/tree/issue%2355-create-database-models) |
-| 6 | Forming a Branch Having our Searching Feature in Django Using Git Commands | [Branch issue#60](https://github.com/bounswe/bounswe2024group7/tree/issue%2360-add-wikidata-queries) |
-| 7 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/59) |
-| 8 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/61) |
+| 1 | Contributing in creation of the Class Diagram | [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)|
+| 2 | Contributing in creation of the Use-Case Diagram | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
+| 3 | Contributing in creation of the First Three Sequence Diagrams, Creating Two More Sequence Diagrams | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
+| 4 | Creating a Database Table to Implement The Database Tables Easier with Eren Pakelgil | [Database Table](https://github.com/bounswe/bounswe2024group7/issues/38)|
+| 5 | Adding the Database Entities to the Backend Part by Django with Eren Pakelgil | [Database Entities](https://github.com/bounswe/bounswe2024group7/issues/55)|
+| 6 | Enabling the Wikidata Search Feature for Artifact with Eren Pakelgil | [Wikidata Search Feature](https://github.com/bounswe/bounswe2024group7/issues/60) |
+| 7 | Implementing and Improving SPARQL Queries for Better Search Feature with Eren Pakelgil | [SPARQL Queries](https://github.com/bounswe/bounswe2024group7/issues/79)|
+| 8 | Forming a Branch Having our Database Model in Django Using Git Commands | [Branch issue#55](https://github.com/bounswe/bounswe2024group7/tree/issue%2355-create-database-models) |
+| 9 | Forming a Branch Having our Searching Feature in Django Using Git Commands | [Branch issue#60](https://github.com/bounswe/bounswe2024group7/tree/issue%2360-add-wikidata-queries) |
+| 10 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/59) |
+| 11 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/61) |
 ### 2.3.2) Challenges
 1. Finding necessary information in SPARQL was a great challenge due to the lack of information in both the group members and the Web. By trying example queries and with the help of the groupmates, many information regardless of the necessity is returned as results of queries. Right now, we are able to return results, but in order to return only the necessary operation, extraction in SPARQL is planned by manipulating the first lines of SPARQL queries.
-2. Until learning the Mermaid Chart syntax completely, creating diagrams was tough. Our first diagram that we drew was the [First Version of Class Diagram (Not The Last Version!)](./Class-Diagram), and we had no information about how to show the interactions on Mermaid Chart. After dealing with many hours with trial-and-error, the class diagram was ready.
+2. Until learning the Mermaid Chart syntax completely, creating diagrams was tough. Our first diagram that we drew was the [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) with fewer features available, and we had no information about how to show the interactions on Mermaid Chart. After dealing with many hours with trial-and-error, the class diagram was ready.
 ## 2.4) Asım Dağ
 ### 2.4.1) Contribution Descriptions
 ### 2.4.2) Challenges
