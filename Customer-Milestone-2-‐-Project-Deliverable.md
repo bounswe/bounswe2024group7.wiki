@@ -78,13 +78,14 @@ Git version management is preferred to control the versions and the branches in 
 ### 2.3.1) Contribution Descriptions
 | Number | Contribution Description | Link |
 | :---: | :---: | :---: |
-| 1 | | |
-| 1 | | |
-| 1 | | |
-1. Creating a [Table](https://github.com/bounswe/bounswe2024group7/issues/38) to Implement The Database Tables Easier 
-2. Adding the [Database Tables](https://github.com/bounswe/bounswe2024group7/issues/55) to the Backend Part
-3. Enabling the [Wikidata Search Feature](https://github.com/bounswe/bounswe2024group7/issues/60) by Implementing [SPARQL Queries](https://github.com/bounswe/bounswe2024group7/issues/79)
-4. [Forming](https://github.com/bounswe/bounswe2024group7/tree/issue%2355-create-database-models) [brances](https://github.com/bounswe/bounswe2024group7/tree/issue%2360-add-wikidata-queries) which has the features implemented above with [related](https://github.com/bounswe/bounswe2024group7/pull/59) [pull requests](https://github.com/bounswe/bounswe2024group7/pull/61).
+| 1 | Creating a Database Table to Implement The Database Tables Easier | [Table](https://github.com/bounswe/bounswe2024group7/issues/38)|
+| 2 | Adding the Database Entities to the Backend Part by Django | [Database Tables](https://github.com/bounswe/bounswe2024group7/issues/55)|
+| 3 | Enabling the Wikidata Search Feature for Artifact | [Wikidata Search Feature](https://github.com/bounswe/bounswe2024group7/issues/60) |
+| 4 | Implementing and Improving SPARQL Queries for Better Search Feature | [SPARQL Queries](https://github.com/bounswe/bounswe2024group7/issues/79)|
+| 5 | Forming a Branch Having our Database Model in Django Using Git Commands | [Branch issue#55](https://github.com/bounswe/bounswe2024group7/tree/issue%2355-create-database-models) |
+| 6 | Forming a Branch Having our Searching Feature in Django Using Git Commands | [Branch issue#60](https://github.com/bounswe/bounswe2024group7/tree/issue%2360-add-wikidata-queries) |
+| 7 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/59) |
+| 8 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/61) |
 ### 2.3.2) Challenges
 1. Finding necessary information in SPARQL was a great challenge due to the lack of information in both the group members and the Web. By trying example queries and with the help of the groupmates, many information regardless of the necessity is returned as results of queries. Right now, we are able to return results, but in order to return only the necessary operation, extraction in SPARQL is planned by manipulating the first lines of SPARQL queries.
 2. Until learning the Mermaid Chart syntax completely, creating diagrams was tough. Our first diagram that we drew was the [First Version of Class Diagram (Not The Last Version!)](./Class-Diagram), and we had no information about how to show the interactions on Mermaid Chart. After dealing with many hours with trial-and-error, the class diagram was ready.
