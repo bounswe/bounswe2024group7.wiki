@@ -114,7 +114,7 @@ TODO: Add the evaluation process of implementation and lessos learned from it.
 | 6 | Revised first three sequence diagrams and updated them to the latest version according to the feedback from TA. | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams), [#32](https://github.com/bounswe/bounswe2024group7/issues/32#issuecomment-2079599913), [#33](https://github.com/bounswe/bounswe2024group7/issues/33#issuecomment-2079608321), [#34](https://github.com/bounswe/bounswe2024group7/issues/34) |
 | 7 | Initialized Django backend project in an online meeting with other team members. | [PR#57](https://github.com/bounswe/bounswe2024group7/pull/57) |
 | 8 | Revised models created by other members for the backend project. Established relations between models such as many-to-many etc. | [PR#59](https://github.com/bounswe/bounswe2024group7/pull/59#issuecomment-2082293515) |
-| 9 | Created endpoint and DRF view for searching functionality, which was implemented by other team members.  | [Issue Comment??](https://github.com/bounswe/bounswe2024group7/issues/55), [PR#69](https://github.com/bounswe/bounswe2024group7/pull/69) |
+| 9 | Created endpoint and DRF view for searching functionality, which was implemented by other team members.  | [PR#69](https://github.com/bounswe/bounswe2024group7/pull/69) |
 
 ### 2.5.2) Challenges
 
