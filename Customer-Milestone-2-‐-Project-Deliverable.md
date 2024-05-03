@@ -22,8 +22,18 @@ Currently, we are able to register and login to the system, make necessary opera
 For us, some students who respect the effort put into any work of art, there should be better niche platforms to inspire people. Everyone should be able to search and see every painting that ever created and value the exertion. So here we are to solve this!
 
 ## 1.2) The Status of Implementation
-TODO: URL to the GitHub code repository and the specific release tag \
-TODO: URL to the deployed application using Docker. Instructions for building and deploying the application using Docker
+### 1.2.1 Release
+We have completed the deliverables for the Milestone 2. The release tag for the application is can be seen from the link: https://github.com/bounswe/bounswe2024group7/releases/tag/v0.1
+
+### 1.2.2 Deployment
+We have deployed the backend and frontend applications to Google Cloud Platform service `Cloud Run`. The required commands can be seen in the `readme.md` files in frontend and backend folders. Cloud Build simply builds the images using the `Dockerfile` included in the folders. 
+
+**The deployment URLs are:**\
+Artifact Backend Application - https://artifactbackend-yslcfqdwna-oa.a.run.app/ \
+Artifact Frontend Application - https://frontend-yslcfqdwna-oa.a.run.app/
+
+We used Google Cloud CLI to deploy our applications to Cloud Run. We couldn't create a CI/CD pipeline for the autonomous build, test and the deployment of the application because of the insufficient permissions.
+
 
 ## 1.3) The Status of Deliverables
 | Deliverable | Progress | Link |
@@ -74,8 +84,10 @@ All [meeting notes](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-No
 * Improvised meetings that's held dynamically and based on the specific need of a task. These meetings are not attended by the majority of the group; instead, members who has assigned to that task attends, in which way that things go faster rather than meeting with the majority of the group and doing tasks one-by-one is learned.
 ### 1.7.2) Separations of Responsibilities
 The total workload is separated amongst group members at weekly meetings and each task assigned to a member along with its deadline is noted in the action items of that specific meeting. We give huge importance to dividing the workload evenly. The assignee of that task is expected to open an issue related to the task after the meeting. We discuss the appropriate labels to be selected for each issue during the meeting. On the other hand, in practice, some alterations in these divisions occurred, especially in the implementation phase. Members having more experience related to the topics that we are covering went a litte bit faster compared to the non-experiences members; moreover, these members helped the others in case of emergency. As a consequence, we have learned to separate our workfore not totally equal but according to our experience and capabilities in order to keep the progress stable and in parallel.
+
 ### 1.7.3) Implementation
-TODO: Add the evaluation process of implementation and lessos learned from it.
+
+We divided into teams as the backend, frontend, and mobile application groups. Abdulsamet Alan was responsible for the frontend application alongside with Deniz Bilge Akkoç, Asım Dağ was responsible from the backend application and database alongside with Oğuz Hekim, Mert Cengiz, Eren Pakelgil, Hanaa Zaqout completed the mobile application with the contributions of the Asım Dağ. We have divided into groups but kept contributing to each other when we faced a problem all the time. People with previous experiences led the project and tought the technologies to the other members of the team. We were actively discussing what we are going to do and what problems we are having through out the entire implementation process using Discord and Whatsapp. The team learned that we have to learn and work more to get things done since not everyone is familiar with what we are actually doing.
 
 # 2. Contributions of Contributing Members
 ## 2.1) Deniz Bilge Akkoç
@@ -83,7 +95,31 @@ TODO: Add the evaluation process of implementation and lessos learned from it.
 ### 2.1.2) Challenges
 ## 2.2) Abdulsamet Alan
 ### 2.2.1) Contribution Descriptions
+| Number | Contribution | Link |
+| :---: | --- | :---: |
+| 1 | Add Pull Request Template | [#39](https://github.com/bounswe/bounswe2024group7/issues/39) |
+| 2 | Decision on Frontend Libraries |[#40](https://github.com/bounswe/bounswe2024group7/issues/40) |
+| 3 | Proposing Template for the Branch Names | [#41](https://github.com/bounswe/bounswe2024group7/issues/41) |
+| 4 | Create Dockerfile for Frontend| [#42](https://github.com/bounswe/bounswe2024group7/issues/42) |
+| 5 | Create docker-compose.yml | [#43](https://github.com/bounswe/bounswe2024group7/issues/43) |
+| 6 | Initialize Frontend Application | [#46](https://github.com/bounswe/bounswe2024group7/issues/46),[PR#44](https://github.com/bounswe/bounswe2024group7/pull/44) |
+| 7 |Deployment of the Frontend Application to Github Pages| [#51](https://github.com/bounswe/bounswe2024group7/issues/51) |
+| 8 | Add Django-Rest-Framework to backend application | [#66](https://github.com/bounswe/bounswe2024group7/issues/66) |
+| 9 | Deployment of Frontend and Backend Application to Cloud Run| [#70](https://github.com/bounswe/bounswe2024group7/issues/70) |
+| 10 | Fix SPARLQLWrapper ModuleNotFoundError | [#71](https://github.com/bounswe/bounswe2024group7/issues/71), [PR#72](https://github.com/bounswe/bounswe2024group7/pull/72) |
+| 11 | Create Search Bar for the frontend| [73](https://github.com/bounswe/bounswe2024group7/issues/73), [PR#75](https://github.com/bounswe/bounswe2024group7/pull/75) |
+| 12 | Update SearchBar Component for improved search| [#77](https://github.com/bounswe/bounswe2024group7/issues/77),[PR#78](https://github.com/bounswe/bounswe2024group7/pull/78) |
+| 13 | Create Github Release with Tag| [80](https://github.com/bounswe/bounswe2024group7/issues/80) |
+| 14 | Create readme.md for the Frontend| [#81](https://github.com/bounswe/bounswe2024group7/issues/81), [PR#84](https://github.com/bounswe/bounswe2024group7/pull/84) |
+| 15 | Create readme.md for the root| [#85](https://github.com/bounswe/bounswe2024group7/issues/85),[PR#86](https://github.com/bounswe/bounswe2024group7/pull/86) |
+| 16 | Contributed to the database creation and models in the meetings| [#55](https://github.com/bounswe/bounswe2024group7/issues/55), [#38](https://github.com/bounswe/bounswe2024group7/issues/38)|
+
+
 ### 2.2.2) Challenges
+
+- The deployment process was a little bit hard because we didn't have any permission on the repository to deploy the application freely. We couldn't create a pipeline for the automations so we are deploying the applications manually with command line commands. 
+- The given time was really short so the team couldn't find time to learn the technologies required to finish the deliverables. Experienced people had to be active all the time to solve the problems other members faced. Also, in order the keep everyone in the same page we did meetings to teach what we are doing to the other members of the team which was a really time consuming activity.
+- Because of the above reasons, I couldn't follow the best practices all the time. But we did a great job with doing the hardest parts before we completed the application. The docker files and environment setups was ready beforehand.
 ## 2.3) Mert Cengiz
 ### 2.3.1) Contribution Descriptions
 | Number | Contribution Description | Link |
