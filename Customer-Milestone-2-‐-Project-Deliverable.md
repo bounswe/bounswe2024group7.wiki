@@ -194,7 +194,7 @@ At first, I haven't been able to push a branch to the remote repo via terminal d
 | :---: | --- | :---: |
 | 1 | Contributed in building the Class Diagram | [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)|
 | 2 | Contributed in building Use-Case Diagram | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
-| 3 | Discussed changed to Sequence Diagram with team members according to our discussion with TA | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams) |
+| 3 | Discussed changes to Sequence Diagrams with team members according to our discussion with TA | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams) |
 | 4 | Created MobileApp Branch and pushed React Native mobile app Implementation for Home page that allows navigation through Login, Signup, and Search pages|  [#58](https://github.com/bounswe/bounswe2024group7/issues/58)|
 | 5 | Added README file for the mobile app part| [#83](https://github.com/bounswe/bounswe2024group7/issues/83)|
 |6 | Opened pull request for mobile app branch so other members can contribute to it| [#65](https://github.com/bounswe/bounswe2024group7/pull/65)|
