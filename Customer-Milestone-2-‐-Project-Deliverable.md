@@ -204,9 +204,9 @@ For the implementation part challenging part was learning how to create endpoint
 | 1 | Created initial class diagram with the team members| [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)|
 | 2 | Created initial use-case diagram with the team members | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
 | 3 | Created sequence diagrams (login, register and search use-cases) with the team members. | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
-| 4 | Initialzed Backend part of the app using Django with other team members | [PR#57] (https://github.com/bounswe/bounswe2024group7/pull/57) |
-| 5 | Implement login and singup page in the backend with their database models with other team members | [PR#57] (https://github.com/bounswe/bounswe2024group7/pull/57) |
-| 6 | Write and revised models for backend part in Django with other team members| [PR#57] (https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 4 | Initialzed Backend part of the app using Django with other team members | [PR#57](https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 5 | Implement login and singup page in the backend with their database models with other team members | [PR#57](https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 6 | Write and revised models for backend part in Django with other team members| [PR#57](https://github.com/bounswe/bounswe2024group7/pull/57) |
 
 ### 2.6.2) Challenges
 1. Creating class diagrams at first was hard due to complexity and sub-parts of the application. Luckily we were able to divide the team members and worked collaboratively with draw.io and handled this in a feasible way.
