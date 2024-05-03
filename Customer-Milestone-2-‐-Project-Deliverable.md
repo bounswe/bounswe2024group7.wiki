@@ -127,6 +127,19 @@ For the implementation part challenging part was learning how to create endpoint
 ### 2.6.2) Challenges
 ## 2.7) Eren Pakelgil
 ### 2.7.1) Contribution Descriptions
+| Number | Contribution Description | Link |
+| :---: | :---: | :---: |
+| 1 | Contributing in creation of the Class Diagram | [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)|
+| 2 | Contributing in creation of the Use-Case Diagram | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
+| 3 | Contributing in creation of Sequence Diagrams #1, #8, #9, #11 and reviewing & editing Sequence Diagrams #4, #7 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
+| 4 | Creating a Database Table to Implement The Database Tables Easier with Mert Cengiz | [Database Table](https://github.com/bounswe/bounswe2024group7/issues/38)|
+| 5 | Adding the Database Entities to the Backend Part by Django with Mert Cengiz | [Database Entities](https://github.com/bounswe/bounswe2024group7/issues/55)|
+| 6 | Enabling the Wikidata Search Feature for Artifact with Mert Cengiz | [Wikidata Search Feature](https://github.com/bounswe/bounswe2024group7/issues/60) |
+| 7 | Implementing and Improving SPARQL Queries for Better Search Feature with Mert Cengiz | [SPARQL Queries](https://github.com/bounswe/bounswe2024group7/issues/79)|
+| 8 | Forming a Branch Having our Database Model in Django Using Git | [Branch issue#55](https://github.com/bounswe/bounswe2024group7/tree/issue%2355-create-database-models) |
+| 9 | Created endpoint and DRF view for searching feature with Oğuz Hekim | [Branch Issue#68](https://github.com/bounswe/bounswe2024group7/tree/issue%2360-add-wikidata-queries) |
+| 10 | Creating RAM of Group 7, adding and updating the table with various tasks and meetings | [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM)) |
+
 ### 2.7.2) Challenges
 ## 2.8) Hanaa Zaqout
 ### 2.8.1) Contribution Descriptions
