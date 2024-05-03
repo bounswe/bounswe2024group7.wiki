@@ -189,4 +189,20 @@ Before we came up with the idea of using SPARQL with Mert, trying to implement s
 At first, I haven't been able to push a branch to the remote repo via terminal due to some authentication errors (has to be related with some critical information not given with git config command). For this reason, I've used Visual Studio Code Git extension and GitHub Desktop while interacting my local repo with the original repo.
 ## 2.8) Hanaa Zaqout
 ### 2.8.1) Contribution Descriptions
+
+| Number | Contribution | Link |
+| :---: | --- | :---: |
+| 1 | Contributed in building the Class Diagram | [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)|
+| 2 | Contributed in building Use-Case Diagram | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
+| 3 | Discussed changed to Sequence Diagram with team members according to our discussion with TA | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams) |
+| 4 | Created MobileApp Branch | [#58](https://github.com/bounswe/bounswe2024group7/issues/58)|
+| 5 |Implemented React Native mobile app with Home that allow navigation through Login, Signup, and Search pages|  [#58](https://github.com/bounswe/bounswe2024group7/issues/58)|
+| 6 | Added README file for the mobile app part| [#83](https://github.com/bounswe/bounswe2024group7/issues/83)|
+|7 | Opened pull request for mobile app branch so other members can contribute to it| [#65](https://github.com/bounswe/bounswe2024group7/pull/65)|
+
+
 ### 2.8.2) Challenges
+
+It was my first experience with git commands. First when I created the MobileApp branch, it did not include the main branch files (which would create a problem when merging the branches). I spent some time getting more comfortabe with git commands to create a correct branch, pull, and push accordingly. 
+
+I would like to spend more time in backend for next milestone. As, for this milestone my concentration was mainly on fronted part, and did not have much time to explore the backend because of time limit. 
