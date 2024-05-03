@@ -92,7 +92,18 @@ We divided into teams as the backend, frontend, and mobile application groups. A
 # 2. Contributions of Contributing Members
 ## 2.1) Deniz Bilge Akkoç
 ### 2.1.1) Contribution Descriptions
+[| Number | Contribution Description | Link |
+| :---: | :---: | :---: |
+| 1 | Contributing in creation of the Sequence Diagram | [Sequence Diagram](https://github.com/bounswe/bounswe2024group7/issues/47)|
+| 2 | Contributing in creation of the Sequence Diagram | [Sequence Diagram](https://github.com/bounswe/bounswe2024group7/issues/48)|
+| 3 | Contributing in creation of the Sequence Diagram | [Sequence Diagram](https://github.com/bounswe/bounswe2024group7/issues/49)|
+| 4 | Contributing in creation of the Sequence Diagram | [Sequence Diagram](https://github.com/bounswe/bounswe2024group7/issues/50)|
+| 5 | Contributing in creation of the Sequence Diagram | [Sequence Diagram](https://github.com/bounswe/bounswe2024group7/issues/52)|
+| 6 | Contributing in creation of the Sequence Diagram | [Sequence Diagram](https://github.com/bounswe/bounswe2024group7/issues/53)|
+| 7 | Contributing in creation of the Sequence Diagram | [Sequence Diagram](https://github.com/bounswe/bounswe2024group7/issues/54)|
 ### 2.1.2) Challenges
+- I learned a bit of everything, a little react a little react native but had problems with implementing a running project and asked my team members help. 
+- During sequence diagram designing I had to reread requirments and user diagram and database model to design a correct sequence diagram so there were multiple sources and they contain some ambiguity and flaws. Therefore I consult my team members to correct those and it took some time. 
 ## 2.2) Abdulsamet Alan
 ### 2.2.1) Contribution Descriptions
 | Number | Contribution | Link |
@@ -122,7 +133,7 @@ We divided into teams as the backend, frontend, and mobile application groups. A
 - Because of the above reasons, I couldn't follow the best practices all the time. But we did a great job with doing the hardest parts before we completed the application. The docker files and environment setups was ready beforehand.
 ## 2.3) Mert Cengiz
 ### 2.3.1) Contribution Descriptions
-| Number | Contribution Description | Link |
+[| Number | Contribution Description | Link |
 | :---: | :---: | :---: |
 | 1 | Contributing in creation of the Class Diagram | [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)|
 | 2 | Contributing in creation of the Use-Case Diagram | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
@@ -134,7 +145,7 @@ We divided into teams as the backend, frontend, and mobile application groups. A
 | 8 | Forming a Branch Having our Database Model in Django Using Git Commands | [Branch issue#55](https://github.com/bounswe/bounswe2024group7/tree/issue%2355-create-database-models) |
 | 9 | Forming a Branch Having our Searching Feature in Django Using Git Commands | [Branch issue#60](https://github.com/bounswe/bounswe2024group7/tree/issue%2360-add-wikidata-queries) |
 | 10 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/59) |
-| 11 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/61) |
+| 11 | Creating a Pull Request for the Branch Containing the Database Model | [Pull Request](https://github.com/bounswe/bounswe2024group7/pull/61) |](https://github.com/bounswe/bounswe2024group5/wiki/Frontend-Meeting-Notes-%231)
 ### 2.3.2) Challenges
 1. Finding necessary information in SPARQL was a great challenge due to the lack of information in both the group members and the Web. By trying example queries and with the help of the groupmates, many information regardless of the necessity is returned as results of queries. Right now, we are able to return results, but in order to return only the necessary operation, extraction in SPARQL is planned by manipulating the first lines of SPARQL queries.
 2. Until learning the Mermaid Chart syntax completely, creating diagrams was tough. Our first diagram that we drew was the [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) with fewer features available, and we had no information about how to show the interactions on Mermaid Chart. After dealing with many hours with trial-and-error, the class diagram was ready.
