@@ -140,7 +140,31 @@ We divided into teams as the backend, frontend, and mobile application groups. A
 2. Until learning the Mermaid Chart syntax completely, creating diagrams was tough. Our first diagram that we drew was the [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) with fewer features available, and we had no information about how to show the interactions on Mermaid Chart. After dealing with many hours with trial-and-error, the class diagram was ready.
 ## 2.4) Asım Dağ
 ### 2.4.1) Contribution Descriptions
+
+| Number | Contribution | Link |
+| :---: | --- | :---: |
+| 1 | Contributed to decision of Database Management System and Database entities | [#38](https://github.com/bounswe/bounswe2024group7/issues/38) |
+| 2 | Decision on Backend Libraries |[Check readme file](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_backend/README.md) |
+| 3 | Initialize Backend Application | [PR#57](https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 4 | Create Dockerfile for Backend| [Go to commit](https://github.com/bounswe/bounswe2024group7/commit/37f95d2e95962d154eec5fb382bd61aa1e9dc377) |
+| 5 | Contribute docker-compose.yml to start Backend application | [#43](https://github.com/bounswe/bounswe2024group7/issues/43) |
+| 6 | Implement Login and Signup in Backend application | [PR#57](https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 7 | Implement database models creation in Backend application | [PR#57](https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 8 | Implement Login and Signup in Mobile application | [74](https://github.com/bounswe/bounswe2024group7/issues/74), [PR#76](https://github.com/bounswe/bounswe2024group7/pull/76) |
+| 9 | Implement Authentication and routing in Mobile application | [74](https://github.com/bounswe/bounswe2024group7/issues/74), [PR#76](https://github.com/bounswe/bounswe2024group7/pull/76) |
+| 10 | Contribute to search algorithm in Backend application | [68](https://github.com/bounswe/bounswe2024group7/issues/68), [PR#69](https://github.com/bounswe/bounswe2024group7/pull/69) |
+| 11 | Connect search bar of Mobile application to Backend| [74](https://github.com/bounswe/bounswe2024group7/issues/74), [PR#76](https://github.com/bounswe/bounswe2024group7/pull/76) |
+| 12 | Create readme.md for the Backend| [82](https://github.com/bounswe/bounswe2024group7/issues/82), [PR#87](https://github.com/bounswe/bounswe2024group7/pull/87) |
+
+
 ### 2.4.2) Challenges
+
+I learned that deciding the technologies to use at the beginning of a project could be tough. For example, I contributed to the technologies that will be used in backend application and I have never used Django before. But the team was familiar with that technology and I could get used to that. 
+
+For the implementation part challenging part was learning how to design the architecture in Django. I used to work with Javascript and Express. Since I knew the basics of Backend implementations, the only challenge in implementation was getting used to the syntax.
+
+Also I had never had experience with Mobile part. So connecting the mobile apps functions to the endpoints I created in backend was a little challenging. But thanks to my teammates, I completed my task successfully.
+
 ## 2.5) Oğuz Hekim
 ### 2.5.1) Contribution Descriptions
 
