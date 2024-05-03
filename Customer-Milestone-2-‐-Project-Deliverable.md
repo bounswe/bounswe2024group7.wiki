@@ -103,7 +103,25 @@ TODO: Add the evaluation process of implementation and lessos learned from it.
 ### 2.4.2) Challenges
 ## 2.5) Oğuz Hekim
 ### 2.5.1) Contribution Descriptions
+
+| Number | Contribution | Link |
+| :---: | --- | :---: |
+| 1 | Updated our project plan and uploaded it to the wiki. | [Project Plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan), [#45](https://github.com/bounswe/bounswe2024group7/issues/45) |
+| 2 | Created first version of class diagram in an online meeting with other team members. | [#30](https://github.com/bounswe/bounswe2024group7/issues/30) |
+| 3 | Created use-case diagram in an online meeting with other team members. | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf), [#31](https://github.com/bounswe/bounswe2024group7/issues/31) |
+| 4 | Created first three sequence diagrams about login, register and search use-cases in an online meeting with other team members. | [#32](https://github.com/bounswe/bounswe2024group7/issues/32), [#33](https://github.com/bounswe/bounswe2024group7/issues/33), [#34](https://github.com/bounswe/bounswe2024group7/issues/34) |
+| 5 | Revised class diagram and updated it to its latest version. | [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram), [#30](https://github.com/bounswe/bounswe2024group7/issues/30#issuecomment-2043524327) |
+| 6 | Revised first three sequence diagrams and updated them to the latest version according to the feedback from TA. | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams), [#32](https://github.com/bounswe/bounswe2024group7/issues/32#issuecomment-2079599913), [#33](https://github.com/bounswe/bounswe2024group7/issues/33#issuecomment-2079608321), [#34](https://github.com/bounswe/bounswe2024group7/issues/34) |
+| 7 | Initialized Django backend project in an online meeting with other team members. | [PR#57](https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 8 | Revised models created by other members for the backend project. Established relations between models such as many-to-many etc. | [PR#59](https://github.com/bounswe/bounswe2024group7/pull/59#issuecomment-2082293515) |
+| 9 | Created endpoint and DRF view for searching functionality, which was implemented by other team members.  | [Issue Comment??](https://github.com/bounswe/bounswe2024group7/issues/55), [PR#69](https://github.com/bounswe/bounswe2024group7/pull/69) |
+
 ### 2.5.2) Challenges
+
+Creating the class diagram was a challenge because we weren't sure which methods to show. Later on, we decided to avoid most of the boilerplate methods (getters and setters) to refine the diagram and show only the key functionalites of each class. Creating the first sequence diagram was also challenging because we found conflicting information from web and lecture notes. But it was clarified after the meeting with TA, and I made revisions accordingly.
+
+For the implementation part challenging part was learning how to create endpoints in Django. But then I was introduced with Django Rest Framework and I realized it has some similarities with Spring boot, which I have some experience with. Now that I know how to write endpoints in DRF, I will work on the creation of new endpoints for the final milestone.
+
 ## 2.6) Mustafa Ocak
 ### 2.6.1) Contribution Descriptions
 ### 2.6.2) Challenges
