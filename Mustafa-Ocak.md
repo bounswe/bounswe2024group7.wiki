@@ -58,3 +58,23 @@ Basketball, Rhythm Games, Making Hamburgers
   | ----------------- | ------ | -------------- | ----------- | ------------- |
   | Writing the Notes in the QA session with course assistant | Low | 60 Minutes | 60 Minutes | - |  
 </details>
+
+
+<details>
+  <summary>Week 6-9</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Contributed to the Sequence Diagrams of the Project | Medium | 3 Hours | 3 Hours |[#32]() |
+  | Contributed to the Use-Case Diagrams of the Project | Medium | 3 Hours | 4 Hours | [#31]() |  
+  | Contributed to the Class Diagrams of the Project | Medium | 3 Hours | 4 Hours | [#30]() |
+  | Writing the Meeting Notes of #10 | Low | 0.30 Hours | 0.20 Hours | - |
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Backend initialization of the app with the team members| Medium | 2.5 hours | 3 hours | - |
+</details>
