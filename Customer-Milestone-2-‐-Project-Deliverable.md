@@ -87,7 +87,7 @@ The total workload is separated amongst group members at weekly meetings and eac
 
 ### 1.7.3) Implementation
 
-We divided into teams as the backend, frontend, and mobile application groups. Abdulsamet Alan was responsible for the frontend application alongside with Deniz Bilge Akkoç, Asım Dağ was responsible from the backend application and database alongside with Oğuz Hekim, Mert Cengiz, Eren Pakelgil, Hanaa Zaqout completed the mobile application with the contributions of the Asım Dağ. We have divided into groups but kept contributing to each other when we faced a problem all the time. People with previous experiences led the project and tought the technologies to the other members of the team. We were actively discussing what we are going to do and what problems we are having through out the entire implementation process using Discord and Whatsapp. The team learned that we have to learn and work more to get things done since not everyone is familiar with what we are actually doing.
+We divided into teams as the backend, frontend, and mobile application groups. Abdulsamet Alan was responsible for the frontend application alongside with Deniz Bilge Akkoç, Asım Dağ, Oğuz Hekim, Mustafa Ocak was responsible from the backend application and database alongside with  Mert Cengiz, Eren Pakelgil, Hanaa Zaqout completed the mobile application with the contributions of the Asım Dağ. We have divided into groups but kept contributing to each other when we faced a problem all the time. People with previous experiences led the project and tought the technologies to the other members of the team. We were actively discussing what we are going to do and what problems we are having through out the entire implementation process using Discord and Whatsapp. The team learned that we have to learn and work more to get things done since not everyone is familiar with what we are actually doing.
 
 # 2. Contributions of Contributing Members
 ## 2.1) Deniz Bilge Akkoç
@@ -199,7 +199,18 @@ For the implementation part challenging part was learning how to create endpoint
 
 ## 2.6) Mustafa Ocak
 ### 2.6.1) Contribution Descriptions
+| Number | Contribution Description | Link |
+| :---: | :---: | :---: |
+| 1 | Created initial class diagram with the team members| [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)|
+| 2 | Created initial use-case diagram with the team members | [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
+| 3 | Created sequence diagrams (login, register and search use-cases) with the team members. | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)|
+| 4 | Initialzed Backend part of the app using Django with other team members | [PR#57] (https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 5 | Implement login and singup page in the backend with their database models with other team members | [PR#57] (https://github.com/bounswe/bounswe2024group7/pull/57) |
+| 6 | Write and revised models for backend part in Django with other team members| [PR#57] (https://github.com/bounswe/bounswe2024group7/pull/57) |
+
 ### 2.6.2) Challenges
+1. Creating class diagrams at first was hard due to complexity and sub-parts of the application. Luckily we were able to divide the team members and worked collaboratively with draw.io and handled this in a feasible way.
+2. Learning Django for backend part, containerizing with docker, also connecting tho whole app, was not easy for me, I have much more to learn about fundamental software principles, most of the concepts were new to me and I wished I had more time to learn them.
 ## 2.7) Eren Pakelgil
 ### 2.7.1) Contribution Descriptions
 | Number | Contribution Description | Link |
