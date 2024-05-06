@@ -4,8 +4,8 @@ These are some practices recommended by TA in PS to follow in presenting the Dem
 * It is recommended to have person who is talking different that the person who is showing the product from the laptop. It is important to keep interactivity with audience rather than having speaker who is busy with laptop and dealing with the product.
 * Start the Demo from the strong parts. e.g. if your mobile application is functioning better than web start the Demo with the mobile application.
 * Don't do the same thing on web and mobile. e.g. you can signup on mobile and login from web. (try different functionalities as the time is limited)
-* Recommended structure of the demo:
-* **introduction:** what is our domain about, brief intro about what will you show
-* **body:** showing the product
-* **conclusion:** maybe future improvements
+* Recommended structure of the Demo:
+  * **Introduction:** What is our domain about, brief intro about what will you show
+  * **Body:** Showing the product
+  * **Conclusion:** Maybe future improvements
 
