@@ -1,4 +1,5 @@
   * [🏠 Home](./)
+  * [🖥️ Demo Tips](https://github.com/bounswe/bounswe2024group7/wiki/Demo-Tips)
   * 📝 Plan
     * [Project Plan](./Project-Plan)
     * [Communication Plan](./Communication-Plan)
