@@ -81,3 +81,12 @@ I love skiing, watching football, playing video games and reading novels.
   | Made modifications on registration sequence diagram according to the feedback from TA | Medium | 30 minutes | 45 minutes | [#33](https://github.com/bounswe/bounswe2024group7/issues/33#issuecomment-2079608321) |
   | Made modifications on search sequence diagram according to the feedback from TA | Medium | 30 minutes | 30 minutes | [#34](https://github.com/bounswe/bounswe2024group7/issues/34#issuecomment-2079618699) |
 </details>
+<details>
+  <summary>Week 12</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Updated our project plan and uploaded it to the wiki | Medium | 1 hour | 1.30 hours | [#45](https://github.com/bounswe/bounswe2024group7/issues/45) |
+  | Revised models created by other members for the backend project. Established relations between models such as many-to-many etc. Learned models and migrations in Django while doing it. | High | 2 hours | 3.5 hours | [PR#59](https://github.com/bounswe/bounswe2024group7/pull/59#issuecomment-2082293515) |
+  | Created endpoint and DRF view for searching functionality in an online meeting with Eren. | High | 1 hour | 1.30 hours | [PR#69](https://github.com/bounswe/bounswe2024group7/pull/69) |
+</details>
