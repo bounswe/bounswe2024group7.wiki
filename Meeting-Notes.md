@@ -3,6 +3,7 @@
 Meeting notes of the Group 7 for the **Spring-2024**
 
 ## **CMPE 352 Meetings**
+* [09/05/2024 Meeting #13 Notes - Weekly](./Meeting-Notes-%2313)
 * [24/04/2024 Meeting #12 Notes - Weekly](./Meeting-Notes-%2312)
 * [18/04/2024 Meeting #11 Notes - Weekly](./Meeting-Notes-%2311)
 * [09/04/2024 Meeting #10 Notes](./Meeting-Notes-%2310)
