@@ -1,0 +1,196 @@
+# Introduction
+This is the third milestone report of the Group 7 of bounswe2024. This group of CMPE352 Introduction to Software Engineering Course intends to build a software called Artifact which semantically browses for any painting existing in exhibitions or museums as well as enabling users to create their own paintings and interact with each other with their art talent. The contributed members of this project are: 
+- [Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
+- [Deniz Bilge Akkoç](https://github.com/bounswe/bounswe2024group7/wiki/Deniz-Bilge-Akkoc)
+- [Mert Cengiz](https://github.com/bounswe/bounswe2024group7/wiki/Mert-Cengiz)
+- [Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/Asım-Dağ)
+- [Oğuz Hekim](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim)
+- [Eren Pakelgil](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil)
+- [Mustafa Ocak](https://github.com/bounswe/bounswe2024group7/wiki/Mustafa-Ocak)
+- [Hanaa Zaqout](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
+- [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2024group7/wiki/Daglar1500)
+
+
+# 1. Executive Summary
+## 1.1) Summary of Project and Current Status
+Artifact is a social media platform that will make finding the paintings and sharing art works with others easier. It’s main domain is paintings and the project not only uses Wikidata as main data source but also gives users a platform to share their paintings with each other. So main objective is connecting everyone with every painting.
+
+Currently, one is able to register with a username, e-mail, and a password (These e-mails are not neccessarily be valid, and password is not checked for strength right now). Similarly, a user that has already registered is able to log in with his/her username and password. Regardless of being registered or not, one can make searches related to the title, creator, genre, and art movement fields. The results are related to what is written in the search bar. A registered user can create a post with the search results. It is not possible to upload an image and create a post with that image, or create a post without image. One can like or comment on a post, but cannot open any bookmark collection. Users have a profile page, but there is no administrator page that can perform the features of an administrator. The performance of a system is not optimized as described in [requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements). 
+
+## 1.2) Basic Functionality of the Application
+
+
+## 1.3) The Status of Implementation
+### 1.3.1 Github Code Repository
+Our Github code repository could be achieved via this [link](https://github.com/bounswe/bounswe2024group7)
+### 1.3.2 Release
+We have completed the deliverables for the Customer Milestone 3. The release tag for the application is can be seen from the link: 
+### 1.3.3 Deployment
+We have deployed the backend and frontend applications to Google Cloud Platform service `Cloud Run`. The required commands can be seen in the `readme.md` files in frontend and backend folders. Cloud Build simply builds the images using the `Dockerfile` included in the folders. 
+
+**The deployment URLs are:**\
+Artifact Backend Application - https://artifactbackend-yslcfqdwna-oa.a.run.app/ \
+Artifact Frontend Application - https://frontend-yslcfqdwna-oa.a.run.app/
+
+We used Google Cloud CLI to deploy our applications to Cloud Run. We couldn't create a CI/CD pipeline for the autonomous build, test and the deployment of the application because of the insufficient permissions.
+
+### 1.3.4 APK for Mobile Application
+The link of the APK file for mobile application could be achieved via this link:
+
+### 1.3.5 The Documented API
+### 1.3.6 The Final SRS
+### 1.3.7 The Final Design Diagrams
+* Class Diagrams: [Class Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) 
+* Use-Case Diagrams: [Use-Case Diagrams](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) 
+* Sequence Diagrams: [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Sequence-Diagrams) 
+### 1.3.8 The Project Plan and Responsibility Assignment Matrix (RAM)
+* Project Plan is achievable via this [link](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan) 
+* RAM could be achieved via this [link](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM))
+### 1.3.9 The Meeting Notes
+| Meeting Number | Link | Description
+| :---: | :---: | :---: |
+| Meeting 13 | [Meeting Notes - 13](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%2313)| The priorities are determined. Remaining work is distributed among the members. |
+
+## 1.4) Instructions for Building and Deploying the Application using Docker
+
+## 1.5) Information to Test The Application
+In addition to the users below, one is able to sign up and use the information when logging in the application also.
+### Information 1
+1. Username: 
+2. Password:
+### Information 2
+1. Username: 
+2. Password:
+### Information 3
+1. Username: 
+2. Password:
+
+
+## 1.6) Challenges as a Group and Lessons Learned
+The lack of time to add many features to our application was the only challenge for our group. After the Second Customer Milestone, we had to parse the search results on front-end and mobile parts, while adding the creating post feature with likes and comments and improving our semantic search feature with new end-points. Luckily, we were able to distribute our contributing members so that the remaining work reduced so fast. On the other hand, lack of knowledge about unit testing challenged as there were limited time to learn it.
+
+We have learned that unit testing during implementation phase and before sending every pull request is essential to control the functionality of the application and makes easier to track the progress. In future, we are going to make sure that every pull request is unit tested. Additionally, it is learned that obeying plans strictly is essential for continous development, and our intention is to obey what we have planned so far in upcoming projects.
+
+
+# 2. Contributions of Contributing Members
+## 2.1) Deniz Bilge Akkoç
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.2) Abdulsamet Alan
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.3) Mert Cengiz
+### Most Important Issues
+1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/issues/79)
+2. [Make API Calls From Mobile Application](https://github.com/bounswe/bounswe2024group7/issues/95)
+3.
+### Most Important PRs
+1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/pull/89)
+2. [Mobile with API Call and Dockerized](https://github.com/bounswe/bounswe2024group7/pull/97)
+3.
+### Wiki Documentation
+Wiki documentation of Mert Cengiz is available [here](https://github.com/bounswe/bounswe2024group7/wiki/Mert-Cengiz)
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+While collaborating with Eren Pakelgil in improving semantic search feature, even though I have enabled to reach the results with their labels instead of their QID's, handling properties starting with both lowercase and capital letters was a challenge for us. Eren has suggested to use REGEX in our semantic search part, at first it seems to be so slow, but it seemed to be only solution to handle with different configurations of letters in words.
+
+## 2.4) Asım Dağ
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.5) Oğuz Hekim
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.6) Mustafa Ocak
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.7) Eren Pakelgil
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+## 2.8) Hanaa Zaqout
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
