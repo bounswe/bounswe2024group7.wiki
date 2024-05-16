@@ -32,8 +32,6 @@ Location: `Discord`
 
 ***
 ## Action Items
-Just copy the table and add rows if necessary. Sort the items by closest deadlines
-
 | # | Person | Action | Deadline |
 | :---: | :---: | :---: | :--- |
 | 1 | Asım Dağ & Mustafa Ocak & Oğuz Hekim | Making Necessary Changes on the Endpoints | 13.05.2024 |
