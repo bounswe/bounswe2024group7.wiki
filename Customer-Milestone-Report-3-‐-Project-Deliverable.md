@@ -107,7 +107,7 @@ We have learned that unit testing during implementation phase and before sending
 ### Most Important Issues
 1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/issues/79)
 2. [Make API Calls From Mobile Application](https://github.com/bounswe/bounswe2024group7/issues/95)
-3.
+3. [Access Profile Page via Feed Page](https://github.com/bounswe/bounswe2024group7/issues/108)
 ### Most Important PRs
 1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/pull/89)
 2. [Mobile with API Call and Dockerized](https://github.com/bounswe/bounswe2024group7/pull/97)
