@@ -111,14 +111,16 @@ We have learned that unit testing during implementation phase and before sending
 ### Most Important PRs
 1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/pull/89)
 2. [Mobile with API Call and Dockerized](https://github.com/bounswe/bounswe2024group7/pull/97)
-3.
+3. [Access Profile Page via Feed Page](https://github.com/bounswe/bounswe2024group7/pull/112)
 ### Wiki Documentation
 Wiki documentation of Mert Cengiz is available [here](https://github.com/bounswe/bounswe2024group7/wiki/Mert-Cengiz)
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+Collaborating with Eren Pakelgil, we have integrated the third party Wikidata API, which is the basis of the whole search feature in Artifact. Any user makes a search via providing a text, and this API searches in Wikidata in context of image URL, creator, art movement, and genre with the help of SPARQL, using Python as an endpoint for that query language. The call transcript of this third-party API is the text that is provided to search, and the response is the search result cards that are related paintings of that text.
 ### Descriptions of Unit Tests
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+The Dockerfile of the mobile application is introduced via setting the working directory in the container, copying the current directory contents into the container at `/usr/src/app`, installing any needed packages specified in `package.json`, exposing the port on 8081, and providing starting commands. Similarly, the mobile application is containerised, and hence integrated with the other parts of the project by adding building directory, volumes, ports, environment, and `.env` file into `docker-compose.yml` file. After these updates, the mobile application is able to request and receive information from database, and use real data instead of mock ones while enjoying the benefits of Dockerisation.
 ### Challenges Faced During the Implementation and Corresponding Solutions
-While collaborating with Eren Pakelgil in improving semantic search feature, even though I have enabled to reach the results with their labels instead of their QID's, handling properties starting with both lowercase and capital letters was a challenge for us. Eren has suggested to use REGEX in our semantic search part, at first it seems to be so slow, but it seemed to be only solution to handle with different configurations of letters in words.
+While collaborating with Eren Pakelgil in improving semantic search feature, even though I have enabled to reach the results with their labels instead of their QID's with introducing the labeling service in SPARQL, handling properties starting with both lowercase and capital letters was a challenge for us. Eren has suggested to use REGEX in our semantic search part, at first it seems to be so slow, but then improved it by asynchronus functions and trying only the first letters with two cases.
 
 ## 2.4) Asım Dağ
 ### Most Important Issues
@@ -180,7 +182,7 @@ While collaborating with Eren Pakelgil in improving semantic search feature, eve
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
 ### Challenges Faced During the Implementation and Corresponding Solutions
 
-## 2.8) Hanaa Zaqout
+## 2.8) Dağlar Eren Tekşen
 ### Most Important Issues
 1. 
 2.
@@ -195,7 +197,22 @@ While collaborating with Eren Pakelgil in improving semantic search feature, eve
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
 ### Challenges Faced During the Implementation and Corresponding Solutions
 
-# 3. Honor Code Statements
+## 2.9) Hanaa Zaqout
+### Most Important Issues
+1. 
+2.
+3.
+### Most Important PRs
+1.
+2.
+3.
+### Wiki Documentation
+### Descriptions of Third-Party APIs and The API Functions That Implemented
+### Descriptions of Unit Tests
+### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+### Challenges Faced During the Implementation and Corresponding Solutions
+
+# 3. Honour Code Statements
 
 ## Mert Cengiz
 
