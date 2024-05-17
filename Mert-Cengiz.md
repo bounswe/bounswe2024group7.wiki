@@ -81,3 +81,21 @@ With an archery background, I love discovering new places with my friends, and a
   | Designed a Database Diagram to Connect Front-end and Back-end Easier | Medium | 2.00 Hours | 1.30 Hours | [#38]() |
   | Added Wikidata Search Ability to the Back-end with SPARQL Queries| Hard | 3.00 Hours | 6.30 Hours | [#60]() |
 </details>
+<details>
+  <summary>Week 11</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Discussing the Order of Priorities among Tasks | Medium | 1.00 Hours | 0.45 Hours |[#91]() |
+  | Make API Calls from Mobile Application | Easy | 3.00 Hours | 0.30 Hours | [#95]() |  
+  | Dockerisation of the Mobile Application | Medium | 0.15 Hours | 2.30 Hours | [#95]() |
+</details>
+<details>
+  <summary>Week 12</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Improving the Semantic Search Feature | Hard | 2.00 Hours | 4.45 Hours |[#79]() |
+  | Initialised the Customer Milestone Report - 3 | Easy | 1.00 Hours | 0.30 Hours |[#107]() |
+  | Accessing Profile Page From the Main Page in Mobile Application  | Medium | 0.30 Hours | 2.00 Hours | [#108]() |  
+</details>
