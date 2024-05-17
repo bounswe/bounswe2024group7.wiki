@@ -24,7 +24,7 @@ Currently, one is able to register with a username, e-mail, and a password (Thes
 ### 1.3.1 Github Code Repository
 Our Github code repository could be achieved via this [link](https://github.com/bounswe/bounswe2024group7)
 ### 1.3.2 Release
-We have completed the deliverables for the Customer Milestone 3. The release tag for the application is can be seen from the link: 
+We have completed the deliverables for the Customer Milestone 3. The release tag for the application is can be seen from the link: [Group7-Practice-App-Release-v0.2](https://github.com/bounswe/bounswe2024group7/releases/tag/v0.3)
 ### 1.3.3 Deployment
 We have deployed the backend and frontend applications to Google Cloud Platform service `Cloud Run`. The required commands can be seen in the `readme.md` files in frontend and backend folders. Cloud Build simply builds the images using the `Dockerfile` included in the folders. 
 
