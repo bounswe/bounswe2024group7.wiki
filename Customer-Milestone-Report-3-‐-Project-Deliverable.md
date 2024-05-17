@@ -117,6 +117,60 @@ Wiki documentation of Mert Cengiz is available [here](https://github.com/bounswe
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
 Collaborating with Eren Pakelgil, we have integrated the third party Wikidata API, which is the basis of the whole search feature in Artifact. Any user makes a search via providing a text, and this API searches in Wikidata in context of image URL, creator, art movement, and genre with the help of SPARQL, using Python as an endpoint for that query language. The call transcript of this third-party API is the text that is provided to search, and the response is the search result cards that are related paintings of that text.
 ### Descriptions of Unit Tests
+At first, the database connection is checked whether we are able to connect to our database from the backend, or not. If there is a connection, the test becomes successful; otherwise, it fails.
+```python
+def test_database_connection(self):
+        self.assertTrue(connection.connection is not None)
+```
+As the second test, all models are tried to set into dummy data. If any model in our database cannot create a database table with given data , this test directly fails. In real case, this type of data will occur, and we want to be sure that our tables are working.
+```python
+ def setUp(self):
+        self.image = Image.objects.create(url = "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg")
+        self.profile = Profile.objects.create(username = "db_akkoc", bio = None, profile_picture = None, followers = None)
+        self.post = Post.objects.create(profile = self.profile, title = "The Starry Night", content = "What a wonderful image!", image = self.image) 
+        self.collection = Collection.objects.create(name = "Cubist Paintings", profile = self.profile, posts = self.post)
+        self.like = Like.objects.create(post = self.post, profile = self.profile)
+        self.comment = Comment.objects.create(post = self.post, profile = self.profile, content = "I love Cubism!")
+        self.label = Label.objects.create(name = "Cubist Oil", type = "system", material = "oil paint", genre = "Cubism", is_own_artwork = False)
+```
+Finally, we are testing whether the attributes are set correctly in database tables. It is done by checking every single attribute of each table one-by-one. If any data is not equal to what initially set already, the related test directly fails. Otherwise, the test becomes successful.
+```python
+def test_image(self):
+        image = Image.objects.get(url="https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg")
+        self.assertEqual(image.url, "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg")
+    
+    def test_profile(self):
+        profile = Profile.objects.get(username="db_akkoc")
+        self.assertEqual(profile.bio, None)
+        
+    def test_post(self):
+        post = Post.objects.get(profile=Profile.objects.get(username="db_akkoc"))
+        self.assertEqual(post.title, "The Starry Night")
+        self.assertEqual(post.content, "What a wonderful image!")
+        self.assertEqual(post.image, Image.objects.get(url="https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"))
+    
+    def test_collection(self):
+        collection = Collection.objects.get(name="Cubist Paintings")
+        self.assertEqual(collection.profile, Profile.objects.get(username="db_akkoc"))
+        self.assertEqual(collection.posts, Post.objects.get(profile=Profile.objects.get(username="db_akkoc")))
+
+    def test_like(self):
+        like = Like.objects.get(post=Post.objects.get(profile=Profile.objects.get(username="db_akkoc")))
+        self.assertEqual(like.profile, Profile.objects.get(username="db_akkoc"))
+
+    def test_comment(self):
+        comment = Comment.objects.get(post=Post.objects.get(profile=Profile.objects.get(username="db_akkoc")))
+        self.assertEqual(comment.profile, Profile.objects.get(username="db_akkoc"))
+        self.assertEqual(comment.content, "I love Cubism!")
+
+
+    def test_label(self):
+        label = Label.objects.get(name="Cubist Oil")
+        self.assertEqual(label.type, "system")
+        self.assertEqual(label.material, "oil paint")
+        self.assertEqual(label.genre, "Cubism")
+        self.assertEqual(label.is_own_artwork, False)
+```
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
 The Dockerfile of the mobile application is introduced via setting the working directory in the container, copying the current directory contents into the container at `/usr/src/app`, installing any needed packages specified in `package.json`, exposing the port on 8081, and providing starting commands. Similarly, the mobile application is containerised, and hence integrated with the other parts of the project by adding building directory, volumes, ports, environment, and `.env` file into `docker-compose.yml` file. After these updates, the mobile application is able to request and receive information from database, and use real data instead of mock ones while enjoying the benefits of Dockerisation.
 ### Challenges Faced During the Implementation and Corresponding Solutions
