@@ -95,7 +95,7 @@ I love skiing, watching football, playing video games and reading novels.
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Created new endpoints | High | 4 hours | 9 hours | [#63](https://github.com/bounswe/bounswe2024group7/issues/63), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
+  | Created post, comment, like, profile endpoints | High | 4 hours | 9 hours | [#63](https://github.com/bounswe/bounswe2024group7/issues/63), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
 </details>
 <details>
   <summary>Week 14</summary>
