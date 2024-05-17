@@ -95,13 +95,13 @@ I love skiing, watching football, playing video games and reading novels.
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Created post, comment, like, profile endpoints | High | 4 hours | 9 hours | [#63](https://github.com/bounswe/bounswe2024group7/issues/63), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
+  | Created post, comment, like, profile endpoints | High | 4 hours | 10 hours | [#63](https://github.com/bounswe/bounswe2024group7/issues/63), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
 </details>
 <details>
   <summary>Week 14</summary>
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Linked some of the models and created additional endpoints based on the request from frontend and mobile team | High | 5 hours | 7 hours | [#113](https://github.com/bounswe/bounswe2024group7/issues/113), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
+  | Linked some of the models and created additional endpoints based on the request from frontend and mobile team | High | 5 hours | 8 hours | [#113](https://github.com/bounswe/bounswe2024group7/issues/113), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
   | Implemented unit tests for serializers | Medium | 2 hours | 2 hours | [#125](https://github.com/bounswe/bounswe2024group7/issues/125), [PR#126](https://github.com/bounswe/bounswe2024group7/pull/126) |
 </details>
