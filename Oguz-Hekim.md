@@ -90,3 +90,18 @@ I love skiing, watching football, playing video games and reading novels.
   | Revised models created by other members for the backend project. Established relations between models such as many-to-many etc. Learned models and migrations in Django while doing it. | High | 2 hours | 3.5 hours | [PR#59](https://github.com/bounswe/bounswe2024group7/pull/59#issuecomment-2082293515) |
   | Created endpoint and DRF view for searching functionality in an online meeting with Eren. | High | 1 hour | 1.30 hours | [PR#69](https://github.com/bounswe/bounswe2024group7/pull/69) |
 </details>
+<details>
+  <summary>Week 13</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Created new endpoints | High | 4 hours | 9 hours | [#63](https://github.com/bounswe/bounswe2024group7/issues/63), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
+</details>
+<details>
+  <summary>Week 14</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Created new endpoints | High | 5 hours | 7 hours | [#113](https://github.com/bounswe/bounswe2024group7/issues/113), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
+  | Implemented unit tests for serializers | Medium | 2 hours | 2 hours | [#125](https://github.com/bounswe/bounswe2024group7/issues/125), [PR#126](https://github.com/bounswe/bounswe2024group7/pull/126) |
+</details>
