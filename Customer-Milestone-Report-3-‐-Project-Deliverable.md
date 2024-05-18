@@ -299,7 +299,7 @@ Learning a new framework in a short amount of time was definitely a challenge fo
 2. [Issue#104 render search results in postcard for mobile app](https://github.com/bounswe/bounswe2024group7/pull/105) 
 3. [Issue#106 access profile page via feed page](https://github.com/bounswe/bounswe2024group7/pull/112)
 ### Wiki Documentation
-This is the [link](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim) to my wikipage.
+This is the [link](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil) to my wikipage.
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
 Collaborating with Mert Cengiz, we have integrated the third party Wikidata API, which is the basis of the whole search feature in Artifact. We have created python API functions that fetches results from Wikidata API based on the painting name, genre name, movement name, creator name along with a related search function that operates in a semantic way. The call transcript of this third-party API is the text that is provided to search, and the response is the JSON objects including item label, genre label, material label, creator label and image fields which later will be rendered in according search result cards.
 ### Descriptions of Unit Tests
