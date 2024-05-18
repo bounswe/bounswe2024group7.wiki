@@ -291,19 +291,24 @@ Learning a new framework in a short amount of time was definitely a challenge fo
 
 ## 2.7) Eren Pakelgil
 ### Most Important Issues
-1. 
-2.
-3.
+1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/issues/79) 
+2. [Render Search Results In PostCard For Mobile App](https://github.com/bounswe/bounswe2024group7/issues/104)
+3. [Create SearchResult and PostView component For Frontend](https://github.com/bounswe/bounswe2024group7/issues/98)
 ### Most Important PRs
-1.
-2.
-3.
+1. [Issue#98 frontend post and search](https://github.com/bounswe/bounswe2024group7/pull/100)
+2. [Issue#104 render search results in postcard for mobile app](https://github.com/bounswe/bounswe2024group7/pull/105) 
+3. [Issue#106 access profile page via feed page](https://github.com/bounswe/bounswe2024group7/pull/112)
 ### Wiki Documentation
+This is the [link](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim) to my wikipage.
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+Collaborating with Mert Cengiz, we have integrated the third party Wikidata API, which is the basis of the whole search feature in Artifact. We have created python API functions that fetches results from Wikidata API based on the painting name, genre name, movement name, creator name along with a related search function that operates in a semantic way. The call transcript of this third-party API is the text that is provided to search, and the response is the JSON objects including item label, genre label, material label, creator label and image fields which later will be rendered in according search result cards.
 ### Descriptions of Unit Tests
+I've created a unit test for the sign up and login views of the backend but unfortunately an error has occurred therefore we didn't include it in the released version of our repo. For this reason, I'm not including it in here.
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+Even though Mert Cengiz and I created the initial models for our ORM model and database, I wasn't involved with containerizing the database and connecting the ports in the docker compose. Other team members took care of dockerization and deployment. 
 ### Challenges Faced During the Implementation and Corresponding Solutions
-
+While collaborating with Mert Cengiz in improving semantic search feature, handling properties starting with both lowercase and capital letters was a challenge for us. At first, I implemented REGEX to address this issue that works in a case insensitive way while looking for the matches where entered keyword is enclosed with a non alphabetic character in both ends ([^a-zA-Z]). Even though it returned a wide range of results, it introduced a significant overhead to the search functionality therefore we worked on converting it to the form where case insensitivity is only applied to the space-separated words of the query keyword with Deniz Bilge Akkoç. This was a faster approach if not the fastest yet the finalized version was implemented by Asım Dağ and Mustafa Ocak with an asyncronous manner which completely solved the issue for us.
+While working on the mobile part, I came across a problem where bottom tab navigator was overflowed in the browser display by the above content even though I applied fixed display to the tab contanier and scrollable view to the upper content. Expo did not open our mobile app for a while and therefore we couldn't reach the accurate mobile display of the app which slowed down the progress of our mobile app significantly.
 ## 2.8) Dağlar Eren Tekşen
 ### Most Important Issues
 1. 
@@ -359,6 +364,16 @@ Related to the submission of all the project deliverables for the project of the
 ## Oğuz Hekim
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Oğuz Hekim, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+## Eren Pakelgil
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Eren Pakelgil, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
