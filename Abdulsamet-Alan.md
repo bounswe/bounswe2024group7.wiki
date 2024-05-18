@@ -45,3 +45,29 @@ Sailing and Bodybuilding. Also learning bass guitar.
   | Created customer scenario 6. | Medium | 1.00 Hours | 1.00 Hours | [#29](https://github.com/bounswe/bounswe2024group7/issues/29) |
   | Added questions to list of elicitations. | Medium | 0.50 Hours | 0.50 Hours | [#23](https://github.com/bounswe/bounswe2024group7/issues/23) |
 </details>
+<details>
+  <summary>Milestone 2</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time |
+  | ----------------- | ------ | -------------- | ----------- |
+  | Created PR, Issue, and PR Naming conventions  | Medium | 2 Hours | 2 Hours |
+  | Decided on Frontend Libraries | Hard | 3 Hours | 3 Hours |
+  | Created Dockerfile for Frontend | Medium | 0.50 Hours | 0.50 Hours |
+  | Created docker-compose file for the entire application | Medium | 1 Hours | 1 Hours |
+  | Initialize the Frontend Application | Medium | 3 Hours | 3 Hours |
+  | Add sign-in and sign-up features to frontend with Redux. | Medium | 3 Hours | 3 Hours |
+  | Deployment of the Frontend and Backend Application | Hard | 3 Hours | 5 Hours |
+  | Fixed crucial bugs on the both frontend and backend. | Hard | 3 Hours | 3 Hours |
+  | Created Release | Easy | 0.5 Hours | 0.5 Hours |
+  | Created Readme.md files for both Frontend and Root | Medium | 1.5 Hours | 1.5 Hours |
+  | Contributed to the database creation and models in the meetings | Easy | 0.5 Hours | 0.5 Hours |
+</details>
+<details>
+  <summary>Milestone 3</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time |
+  | ----------------- | ------ | -------------- | ----------- |
+  | UI/UX Updates to Frontend | Medium | 3 Hours | 3 Hours |
+  | Migration of the Database for the Deployment | Hard | 2 Hours | 2 Hours |
+  | Created Post feature on the Frontend.| Hard | 3 Hours | 3 Hours |
+  | Created React Query Client and Improved Context Management | Hard | 5 Hours | 5 Hours |
