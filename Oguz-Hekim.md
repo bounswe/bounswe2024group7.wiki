@@ -95,7 +95,7 @@ I love skiing, watching football, playing video games and reading novels.
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Restructring backend project | High | 2 hours | 2 hours | [#93](https://github.com/bounswe/bounswe2024group7/issues/93), [PR#94](https://github.com/bounswe/bounswe2024group7/pull/94) |
+  | Restructring backend project | Medium | 2 hours | 2 hours | [#93](https://github.com/bounswe/bounswe2024group7/issues/93), [PR#94](https://github.com/bounswe/bounswe2024group7/pull/94) |
   | Created post, comment, like, profile endpoints | High | 4 hours | 10 hours | [#63](https://github.com/bounswe/bounswe2024group7/issues/63), [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103) |
 </details>
 <details>
