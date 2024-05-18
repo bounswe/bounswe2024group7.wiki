@@ -39,6 +39,7 @@ The link of the APK file for mobile application could be achieved via this link:
 
 ### 1.3.5 The Documented API
 OpenAPI 3 documentation is accessible [here](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_api_doc.yaml) as a yaml file. You can view the documentation in a nice UI by opening the file in this [website](https://editor.swagger.io).
+
 ### 1.3.6 The Final SRS
 ### 1.3.7 The Final Design Diagrams
 * Class Diagrams: [Class Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) 
@@ -194,18 +195,63 @@ While collaborating with Eren Pakelgil in improving semantic search feature, eve
 
 ## 2.5) Oğuz Hekim
 ### Most Important Issues
-1. 
-2.
-3.
+1. [Creating post, like, comment, profile, image endpoints](https://github.com/bounswe/bounswe2024group7/issues/63)
+2. [Linking some of the models and created additional endpoints based on the request from frontend and mobile team](https://github.com/bounswe/bounswe2024group7/issues/113)
+3. [Unit testing profile, post and comment serializers](https://github.com/bounswe/bounswe2024group7/issues/125)
 ### Most Important PRs
-1.
-2.
-3.
+1. [All the endpoints I created are in this PR](https://github.com/bounswe/bounswe2024group7/pull/103)
+2. [Unit tests for profile, post and comment serializers are in this PR](https://github.com/bounswe/bounswe2024group7/pull/126)
+3. [Restructring backend project for new endpoints](https://github.com/bounswe/bounswe2024group7/pull/94)
 ### Wiki Documentation
+This is the [link](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim) to my wikipage.
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+I implemented endpoints of these models :
+* Profile
+* Post
+* Comment
+* Like
+* Bookmark
+* Label
+* Image
+
+The functionality of these endpoints are not limited to get and post methods for the mentioned models. There are also endpoints such as following/unfollowing users liking/unliking posts etc. Based on the feedbacks from frontend and mobile team, I revised the endpoints and changed or detailed some response objects and models. The development process for these endpoints can be tracked at [issue#63](https://github.com/bounswe/bounswe2024group7/issues/63), [issue#113](https://github.com/bounswe/bounswe2024group7/issues/113) and [PR#103](https://github.com/bounswe/bounswe2024group7/pull/103). The endpoints can be comprehensively examined in the [API Documentation](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_api_doc.yaml).
 ### Descriptions of Unit Tests
+Because of time limitations, I could not finish all the unit tests for the endpoints I mentioned above. I wrote unit tests for the serializers of Profile, Post and Comment models. This can be tracked at [issue#125](https://github.com/bounswe/bounswe2024group7/issues/125) and [PR#126](https://github.com/bounswe/bounswe2024group7/pull/126). Here is a code snippet for testing comment serializer. First, we set up the test class by preparing test data.
+```python
+def setUp(self):  
+    # Create test data  
+    self.user = User.objects.create(username='testuser')  
+    self.profile = Profile.objects.get(username=self.user)  
+    self.image = Image.objects.create(url='example.com/image.jpg')  
+    self.post = Post.objects.create(title='Test Post', content='Test Content', profile=self.profile, image=self.image)  
+    self.comment = Comment.objects.create(post=self.post, profile=self.profile, content='Test Comment')  
+    self.serializer = CommentRetrieveSerializer(instance=self.comment)
+```
+Now that the data is ready we can write our tests. I check two things. First of all, comment serializer must contain the attributes that are expected from it.
+```python
+def test_contains_expected_attributes(self):  
+    data = self.serializer.data  
+    self.assertEqual(set(data.keys()), {'id', 'content', 'profile', 'created_at', 'updated_at', 'post'})
+```
+Then we can check if the values of the attributes of serializer are the same as Comment object created in setUp function.
+```python
+def test_contains_expected_data(self):  
+    data = self.serializer.data  
+    excluded_fields = ['created_at', 'updated_at']  
+    for key, value in data.items():  
+        if key not in excluded_fields:  
+            if key == 'profile':  
+                self.assertEqual(value['username'], self.profile.username.username)  
+            elif key == 'post':  
+                self.assertEqual(value, self.post.id)  
+            else:  
+                self.assertEqual(value, getattr(self.comment, key))
+```
+
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+I almost always used undockerized version and my local database while developing the endpoints for convenience. Other team members took care of dockerization, deployement etc. 
 ### Challenges Faced During the Implementation and Corresponding Solutions
+Learning a new framework in a short amount of time was definitely a challenge for me. Also, anticipating what kind of data client-side would want from the endpoints was challenging at first. But after clarifying and communicating, it became much easier.
 
 ## 2.6) Mustafa Ocak
 ### Most Important Issues
@@ -272,6 +318,16 @@ While collaborating with Eren Pakelgil in improving semantic search feature, eve
 ## Mert Cengiz
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Mert Cengiz, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+## Oğuz Hekim
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Oğuz Hekim, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
