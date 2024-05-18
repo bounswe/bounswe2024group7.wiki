@@ -49,3 +49,15 @@ I like playing chess, watching crime fiction and football, listening to rock mus
   | Created elicitation questions | Medium | 30 mins | 39 mins | [#23](https://github.com/bounswe/bounswe2024group7/issues/23) |
   | Analyzing the domain related to our software | Medium | 90 mins | 110 mins | [#24](https://github.com/bounswe/bounswe2024group7/issues/24) |
 </details>
+<details>
+  <summary>Milestone 3</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Discussing the Order of Priorities among Tasks | Medium | 60 | 50 mins | [#91](https://github.com/bounswe/bounswe2024group7/issues/91) |
+  | Added REGEX to Search Feature | Medium | 60 mins | 75 mins |  [#79](https://github.com/bounswe/bounswe2024group7/issues/79) |
+  | Created Related Search Feature  | Medium | 60 mins | 55 mins | [#89](https://github.com/bounswe/bounswe2024group7/pull/89) |
+  | Rendered Results in PostCard for Mobile | Medium | 90 mins | 100 mins | [#104](https://github.com/bounswe/bounswe2024group7/issues/104) |
+  | Created Tab Navigator for Mobile | Hard | 120 mins | 150 mins | [#105](https://github.com/bounswe/bounswe2024group7/pull/105) |
+  | Created Release | Medium | 20 mins | 25 mins | [Link](https://github.com/bounswe/bounswe2024group7/releases/tag/v0.3) |
+</details>
