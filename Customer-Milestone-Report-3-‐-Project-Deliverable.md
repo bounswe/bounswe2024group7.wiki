@@ -92,18 +92,39 @@ We have learned that unit testing during implementation phase and before sending
 
 ## 2.2) Abdulsamet Alan
 ### Most Important Issues
-1. 
-2.
-3.
+
+1. [Create Post Functionality for Web Application](https://github.com/bounswe/bounswe2024group7/issues/115)
+2. [Add Like, Unlike and Comment on a Post Functionalities](https://github.com/bounswe/bounswe2024group7/issues/122)
+3. [Migrate Cloud SQL Database and Deploy the Application](https://github.com/bounswe/bounswe2024group7/issues/124)
+
 ### Most Important PRs
-1.
-2.
-3.
+
+1. [Entire frontend application](https://github.com/bounswe/bounswe2024group7/pull/121)
+2. [Initialization of the Frontend](https://github.com/bounswe/bounswe2024group7/pull/44)
+
 ### Wiki Documentation
+
+Personal Wiki Page is [here](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
+
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+
+I have completed the frontend application by myself so didn't have a chance to work on the API integrations.
+
 ### Descriptions of Unit Tests
+
+Didn't write any unit tests in order to make the deployments keep up with the demo.
+
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+
+I have deployed the Backend and Frontend to the Google Cloud Platform. Created the Cloud MySQL Database and connected it to our backend (Made updates on both backend and cloud). Improved backend response objects for almost every endpoint with Oğuz Hekim in order to make the integration with Frontend application easier. I have created a smooth and seamless data retrieval and query invalidation on the frontend. Any request sent to backend affects the frontend immediately. Login and Signup features are working without an error. The system notifications to the users are working in almost every backend request.
+
+I also implemented post data retrieval, post creation and improved the context management of our Mobile Application with Hanaa Zaqout. 
+
 ### Challenges Faced During the Implementation and Corresponding Solutions
+
+I have faced a great challenge while trying to deploy the application to the cloud. Our backend and frontend were not ready to deploy to the cloud so I made sure that they are and also our database was behind from the current local database. I have connected to the cloud database via SSH-Tunnel and run the commands to migrate the database manually.
+
+Also, creating the context and query client was hard because it requires so much starter code to make everything work. I haven't sleep the night before the demo to be sure that everything works fine,
 
 ## 2.3) Mert Cengiz
 ### Most Important Issues
