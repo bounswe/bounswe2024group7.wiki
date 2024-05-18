@@ -38,6 +38,7 @@ We used Google Cloud CLI to deploy our applications to Cloud Run. We couldn't cr
 The link of the APK file for mobile application could be achieved via this link:
 
 ### 1.3.5 The Documented API
+OpenAPI 3 documentation is accessible [here](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_api_doc.yaml) as a yaml file. You can view the documentation in a nice UI by opening the file in this [website](https://editor.swagger.io).
 ### 1.3.6 The Final SRS
 ### 1.3.7 The Final Design Diagrams
 * Class Diagrams: [Class Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) 
