@@ -54,7 +54,7 @@ I like playing chess, watching crime fiction and football, listening to rock mus
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Discussing the Order of Priorities among Tasks | Medium | 60 | 50 mins | [#91](https://github.com/bounswe/bounswe2024group7/issues/91) |
+  | Discussing the Order of Priorities among Tasks | Medium | 60 mins | 50 mins | [#91](https://github.com/bounswe/bounswe2024group7/issues/91) |
   | Added REGEX to Search Feature | Medium | 60 mins | 75 mins |  [#79](https://github.com/bounswe/bounswe2024group7/issues/79) |
   | Created Related Search Feature  | Medium | 60 mins | 55 mins | [#89](https://github.com/bounswe/bounswe2024group7/pull/89) |
   | Rendered Results in PostCard for Mobile | Medium | 90 mins | 100 mins | [#104](https://github.com/bounswe/bounswe2024group7/issues/104) |
