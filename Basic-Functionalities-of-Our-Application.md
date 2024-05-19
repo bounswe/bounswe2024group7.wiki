@@ -1,5 +1,5 @@
-*Mobile
-**Sign up
+# Mobile
+## Sign up
 Dağlar is studying art school. He's just heard Artifact from his friends and wants to take a look. When he opens the app, he comes across the home page and clicks sign up. After entering username, email and password he is successfully registered.
 
 
@@ -10,4 +10,4 @@ He clicks on Create Post and fills the title, description and image along with a
 Once he clicked Publish, he is redirected to the Profile page and sees the post he created a moment ago in the posts section. 
 
 
-*Frontend
+# Frontend
