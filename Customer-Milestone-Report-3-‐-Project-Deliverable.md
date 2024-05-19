@@ -213,18 +213,32 @@ While collaborating with Eren Pakelgil in improving semantic search feature, eve
 
 ## 2.4) Asım Dağ
 ### Most Important Issues
-1. 
-2.
-3.
+1. [Implementing new search method](https://github.com/bounswe/bounswe2024group7/issues/117)
+2. [Improve search time delay using asynchronous functions](https://github.com/bounswe/bounswe2024group7/issues/111)
+3. [Discussing About the Order of Priority Among Tasks](https://github.com/bounswe/bounswe2024group7/issues/91)
 ### Most Important PRs
-1.
-2.
-3.
+[All the functionalities for semantic searching part are in this PR](https://github.com/bounswe/bounswe2024group7/pull/120)
+For this pr, we had a meeting with Mustafa Ocak around 6-7 hours straight. The commits, development and every discussion about what could be better has made in this pr and thats why I couldn't seperate my commits as I intended. I'm aware that this is not the best practice but after such a hard work, we wanted to finish everything in time and make it work as soon as possible.
+
 ### Wiki Documentation
+This is the [link](https://github.com/bounswe/bounswe2024group7/wiki/Asım-Dağ) to my wikipage.
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+I implemented endpoint of the search funtion with Mustafa. In the initial approach, we used sparql's api and implemented a direct approach like searching for all possible matchings. But the frontend part was taking so much time. So we had to make it work faster. In order to do this, I implemented asynchronous functionality. The search function first returns the paintings asynchronously and after that, searchs for others to return the related results. This gives the frontend enough time to render the initial results and then results keeps coming after rendering.
+In order to implement such asynchronous functions, I used 2 libraries in python:
+1. asyncio
+2. aiohttp
+Aiohttp helped me implement the ClientSession. The asyncio helped to implement await functionality. 
+
 ### Descriptions of Unit Tests
+Due to the asynchronous nature of the functions I implemented and the time limits, I could not generate proper unit tests. 
+
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+In the backend part, the dockerfile could not initialize the database as expected due to the missing migrations. I investivated about what could be the cause and realised that Django holds the migrations data in the generated database. So if we dont delete the records for migrations, the newly generated migrations stays with the same ids and could not be applied. I changed the database records to imply the changes.
+Also there was a problem in new profile creation process and I gave some ideas about what could be the solution.
+
 ### Challenges Faced During the Implementation and Corresponding Solutions
+Starting to use a new framework in a short amount of time was a challenge for most of the team like me. Also semantic search was a totally new concept for me and I had no prior experience. So implementing such a functionality was a real challenge for me. It took so much time at our initial solution to find the relevant data. Performance optimization was fun to work on but still a challenging one.
+All of them should be completed in short time and most of the time I was in sick leave. It was so challenging for me to work in such a tough time.
 
 ## 2.5) Oğuz Hekim
 ### Most Important Issues
