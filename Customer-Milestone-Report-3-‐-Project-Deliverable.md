@@ -360,9 +360,9 @@ I have difficult time about finding paintings. Then, I thought of scenerios firs
 2. [Create Add Post Page for Mobile App](https://github.com/bounswe/bounswe2024group7/issues/109)
 3. [Document Demo Tips](https://github.com/bounswe/bounswe2024group7/issues/90)
 ### Most Important PRs
-1. [Render Search Results in PostCard for Mobile App](https://github.com/bounswe/bounswe2024group7/pull/116)
-2. [Access Profile Page via Feed Page](https://github.com/bounswe/bounswe2024group7/pull/112)
-3. [Add Label, Comment, and PostCard Components. Add and Navigate to PostViewPage](https://github.com/bounswe/bounswe2024group7/pull/96)
+1. [Add Label, Comment, and PostCard Components. Add and Navigate to PostViewPage](https://github.com/bounswe/bounswe2024group7/pull/96) 
+2. [Render Search Results in PostCard for Mobile App](https://github.com/bounswe/bounswe2024group7/pull/116)
+3. [Access Profile Page via Feed Page](https://github.com/bounswe/bounswe2024group7/pull/112)
 ### Wiki Documentation
 Wiki documentation of Hanaa Zaqout is available [here](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
