@@ -58,14 +58,26 @@ OpenAPI 3 documentation is accessible [here](https://github.com/bounswe/bounswe2
 ## 1.5) Information to Test The Application
 In addition to the users below, one is able to sign up and use the information when logging in the application also.
 ### Information 1
-1. Username: 
-2. Password:
+1. Username: Daglar
+2. Password: 12345
 ### Information 2
-1. Username: 
-2. Password:
+1. Username: EmilyArtista
+2. Password: 12345
 ### Information 3
-1. Username: 
-2. Password:
+1. Username: ArtfulSoul22
+2. Password: 12345
+### Information 1
+1. Username: VibrantBrush
+2. Password: 12345
+### Information 2
+1. Username: ArtisticJennifer
+2. Password: 12345
+### Information 3
+1. Username: CreativeJohnDoe
+2. Password: 12345
+### Information 3
+1. Username: InkSplashMike
+2. Password: 12345
 
 
 ## 1.6) Challenges as a Group and Lessons Learned
@@ -311,18 +323,22 @@ While collaborating with Mert Cengiz in improving semantic search feature, handl
 While working on the mobile part, I came across a problem where bottom tab navigator was overflowed in the browser display by the above content even though I applied fixed display to the tab contanier and scrollable view to the upper content. Expo did not open our mobile app for a while and therefore we couldn't reach the accurate mobile display of the app which slowed down the progress of our mobile app significantly.
 ## 2.8) Dağlar Eren Tekşen
 ### Most Important Issues
-1. 
-2.
-3.
-### Most Important PRs
-1.
-2.
-3.
+1. [Mockup Scenerios](https://github.com/bounswe/bounswe2024group7/issues/119)
+2. [Mock data search and enter the data](https://github.com/bounswe/bounswe2024group7/issues/118)
+
 ### Wiki Documentation
+Wiki documentation of Dağlar Eren Tekşen is available [here](https://github.com/bounswe/bounswe2024group7/wiki/Daglar1500)
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+Considering the endpoints that the backend people has done, I began to search for material in order to use in profiles, posts, comments etc. By the help of the Postman tool, I came up with 7 profiles with username and password. Then, I patched the other fields which are profile photo and bio. 
+Then, I came up with two scenerios:
+1. The user, Daglar, sees an Edward Hopper painting shared by InkSplashMike, comments on the post and learns more about the painter. He posts a bunch of Edward Hopper paintings.
+2. The user, CreativeJohnDoe, sees The Starry Night painting shared by ArtisticJennifer at MoMA in New York, comments and learn about the museum. Then, he visits the museum and posts the paintings over there.
 ### Descriptions of Unit Tests
+There is no unit tests for mock data and scenerios. The data is in the database and can be viewed.
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+I always used undockerized version and my local database while developing the mock data for convenience. Other team members took care of dockerization, deployement etc.
 ### Challenges Faced During the Implementation and Corresponding Solutions
+I have difficult time about finding paintings. Then, I thought of scenerios first. That makes easier to find paintings the users posted.
 
 ## 2.9) Hanaa Zaqout
 ### Most Important Issues
@@ -374,6 +390,16 @@ Related to the submission of all the project deliverables for the project of the
 ## Eren Pakelgil
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Eren Pakelgil, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+## Dağlar Eren Tekşen
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Dağlar Eren Tekşen, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
