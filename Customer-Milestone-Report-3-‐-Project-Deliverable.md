@@ -89,17 +89,63 @@ We have learned that unit testing during implementation phase and before sending
 # 2. Contributions of Contributing Members
 ## 2.1) Deniz Bilge Akkoç
 ### Most Important Issues
-1. 
-2.
-3.
+1. [Improve Semantic Search Feature](https://github.com/bounswe/bounswe2024group7/issues/79)
+2. [Creating a Feedpage](https://github.com/bounswe/bounswe2024group7/issues/106)
+3. [Render Search Results In PostCard For Mobile App](https://github.com/bounswe/bounswe2024group7/issues/104)
 ### Most Important PRs
-1.
-2.
-3.
+1.[Issue#106 access profile page via feed page ](https://github.com/bounswe/bounswe2024group7/pull/112)
+2.[Issue#104 render search results in postcard for mobile app ](https://github.com/bounswe/bounswe2024group7/pull/105)
+3.[Issue#75 improve semantic search feature #89](https://github.com/bounswe/bounswe2024group7/pull/89)
 ### Wiki Documentation
+Personal Wiki Page is [here](https://github.com/bounswe/bounswe2024group7/wiki/Deniz-Bilge-Akkoc)
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+I didnt make any contribution in this part.
+
 ### Descriptions of Unit Tests
+This unit test is for the first semantic search we implemented that checks for query result than checks semantic search returns of that query result.
+```python
+import unittest
+from unittest.mock import MagicMock
+from your_module_name import related_search, get_painting_sparql, get_movement_sparql, get_genre_sparql, generate_combinations, find_paintings
+
+class TestArtQueries(unittest.TestCase):
+    
+    def test_generate_combinations(self):
+        words = ["word", "test"]
+        combinations = generate_combinations(words)
+        expected_combinations = ["word test", "word Test", "Word test", "Word Test"]
+        self.assertEqual(combinations, expected_combinations)
+
+    def test_get_painting_sparql(self):
+        # You may mock the SPARQLWrapper class and its methods to isolate the unit test.
+        # Replace `your_module_name` with the actual module name
+        with patch('your_module_name.SPARQLWrapper') as mock_sparql:
+            mock_query = MagicMock()
+            mock_query.queryAndConvert.return_value = {"results": {"bindings": [{"itemLabel": {"value": "Test Painting"}}]}}
+            mock_sparql.return_value = mock_query
+            results = get_painting_sparql("test")
+            self.assertEqual(results[0]["itemLabel"]["value"], "Test Painting")
+
+    # Add similar tests for get_movement_sparql, get_genre_sparql, and find_paintings
+
+    def test_related_search(self):
+        # Mock the functions get_painting_sparql, get_movement_sparql, and get_genre_sparql
+        with patch('your_module_name.get_painting_sparql') as mock_painting,\
+             patch('your_module_name.get_movement_sparql') as mock_movement,\
+             patch('your_module_name.get_genre_sparql') as mock_genre:
+            mock_painting.return_value = [{"creator": {"value": "Q123"}}]
+            mock_movement.return_value = [{"creator": {"value": "Q456"}}]
+            mock_genre.return_value = [{"creator": {"value": "Q789"}}]
+            results = related_search("test")
+            self.assertEqual(len(results), 3)  # Assuming each function returns one result for this test case
+
+if __name__ == '__main__':
+    unittest.main()
+
+```
+
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+
 ### Challenges Faced During the Implementation and Corresponding Solutions
 
 ## 2.2) Abdulsamet Alan
