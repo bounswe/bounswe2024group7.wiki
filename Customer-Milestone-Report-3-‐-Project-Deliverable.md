@@ -99,7 +99,7 @@ We have learned that unit testing during implementation phase and before sending
 ### Wiki Documentation
 Personal Wiki Page is [here](https://github.com/bounswe/bounswe2024group7/wiki/Deniz-Bilge-Akkoc)
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
-I didnt make any contribution in this part.
+I helped sql commands during semantic search part and changed them according to our purpose. 
 
 ### Descriptions of Unit Tests
 This unit test is for the first semantic search we implemented that checks for query result than checks semantic search returns of that query result.
@@ -145,8 +145,10 @@ if __name__ == '__main__':
 ```
 
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
-
+I didnt make any contribution in this part.
 ### Challenges Faced During the Implementation and Corresponding Solutions
+We couldnt put mobile feed part to the under of the bottom navigation tab no matter how much we tried so added it to the upper part of mobile and pinned it there. We were searching every combination of a query such as mona lisa and mOnA liSa used to return same result so I implemented a search filter just to change first letter of each word to get faster results
+
 
 ## 2.2) Abdulsamet Alan
 ### Most Important Issues
@@ -456,7 +458,15 @@ I was focused mainly on frontend development for the mobile app. I used Docker t
 ### Challenges Faced During the Implementation and Corresponding Solutions
 
 # 3. Honour Code Statements
+## Deniz Bilge Akkoç
 
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Deniz Bilge Akkoç, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
 ## Abdulsamet Alan
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Abdulsamet Alan, declare that:
