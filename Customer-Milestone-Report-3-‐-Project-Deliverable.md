@@ -413,7 +413,46 @@ I have difficult time about finding paintings. Then, I thought of scenerios firs
 Wiki documentation of Hanaa Zaqout is available [here](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
 ### Descriptions of Unit Tests
+The test ensures that the frontend of the React Native mobile app correctly passes data to the PostViewPage component through the route params ensuring data flow between different mobile components. It sets up a mock route object containing sample post data, renders the PostViewPage component with this mock route object, and then asserts that specific text elements representing the post details are present in the rendered component.
+```js
+import React from 'react';
+import { render } from '@testing-library/react-native';
+import PostViewPage from '../PostViewPage';
+
+describe('PostViewPage', () => {
+  it('renders post details correctly', () => {
+    const mockRoute = {
+      params: {
+        post: {
+          imageURL: 'https://upload.wikimedia.org/wikipedia/commons/1/1c/Office-at-night-edward-hopper-1940.jpg',
+          title: 'Office at Night',
+          creator: 'Edward Hopper',
+          material: 'Oil',
+          genre: 'Portrait',
+        },
+      },
+    };
+
+    const { getByText } = render(<PostViewPage route={mockRoute} />);
+
+    expect(getByText('Office at Night')).toBeTruthy();
+    expect(getByText('Edward Hopper')).toBeTruthy();
+    expect(getByText('Oil')).toBeTruthy();
+    expect(getByText('Portrait')).toBeTruthy();
+  });
+    it('renders default post details when post object is not provided', () => {
+    const { getByText } = render(<PostViewPage />);
+    // post object not provided
+    expect(getByText('')).toBeTruthy();
+    expect(getByText('')).toBeTruthy(); 
+    expect(getByText('')).toBeTruthy(); 
+    expect(getByText('')).toBeTruthy(); 
+    expect(getByText('')).toBeTruthy(); 
+  });
+});
+```
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+I was focused mainly on frontend development for the mobile app. I used Docker to connect frontend to backend but faced laptop freezing issues. Also, I looked into integrating backend endpoints for storing data from AddPost interface into the database with Samet.
 ### Challenges Faced During the Implementation and Corresponding Solutions
 
 # 3. Honour Code Statements
