@@ -18,6 +18,14 @@ Artifact is a social media platform that will make finding the paintings and sha
 Currently, one is able to register with a username, e-mail, and a password (These e-mails are not neccessarily be valid, and password is not checked for strength right now). Similarly, a user that has already registered is able to log in with his/her username and password. Regardless of being registered or not, one can make searches related to the title, creator, genre, and art movement fields. The results are related to what is written in the search bar. A registered user can create a post with the search results. It is not possible to upload an image and create a post with that image, or create a post without image. One can like or comment on a post, but cannot open any bookmark collection. Users have a profile page, but there is no administrator page that can perform the features of an administrator. The performance of a system is not optimized as described in [requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements). 
 
 ## 1.2) Basic Functionality of the Application
+This is login page. User can login with username and password
+![4d1a9474-8d6a-464f-99de-b44c0a8d66a2](https://github.com/bounswe/bounswe2024group7/assets/72755120/db8b3269-f1d5-47b9-8649-ae748529cfe3)
+This is the feed that shows the posts of followed people
+![18891d65-9d4e-4b23-aae2-3d79d99bcc3f](https://github.com/bounswe/bounswe2024group7/assets/72755120/00688c7a-1775-4c02-bfbc-1df511ce2bad)
+This is the page to create posts. Users can create posts by title, description, image url and label.
+![0014ce9a-91a2-49ea-986c-6999990ba707](https://github.com/bounswe/bounswe2024group7/assets/72755120/495994dd-7244-4c46-bcca-748305586414)
+This is user profile. User can see their posts.
+![4bc1f738-59a2-4101-a769-afcc9b5fb26c](https://github.com/bounswe/bounswe2024group7/assets/72755120/999f3cf7-5b9b-4402-87b3-2bdf167043e6)
 
 
 ## 1.3) The Status of Implementation
