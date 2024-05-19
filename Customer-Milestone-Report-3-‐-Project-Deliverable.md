@@ -31,14 +31,6 @@ This is the page to create posts. Users can create posts by title, description, 
 This is user profile. User can see their posts.
 ![4bc1f738-59a2-4101-a769-afcc9b5fb26c](https://github.com/bounswe/bounswe2024group7/assets/72755120/999f3cf7-5b9b-4402-87b3-2bdf167043e6)
 
-Users can comment on a painting
-![19634d87-9afe-431c-b649-373020484c4d](https://github.com/bounswe/bounswe2024group7/assets/72755120/775a841f-ad08-4434-a18f-de2e8ca899ba)
-
-And these comments will be displayed under the post.
-![4b688f6f-092c-492c-b7df-72424e903890](https://github.com/bounswe/bounswe2024group7/assets/72755120/fa2a87a9-2c98-4ff1-a7bd-5f77fa81da85)
-
-Users can like a post.
-![0245063c-923f-4423-9719-5f0bab6bf117](https://github.com/bounswe/bounswe2024group7/assets/72755120/7f8615d1-d46a-4fd7-9cf5-a622dfc595d2)
 
 ## 1.2.2) Web
 Users can search for a painting
@@ -49,6 +41,14 @@ Users can search for a painting
 
 This is login page. User can login with username and password
 ![83fe649b-e57d-4774-b5d6-ca60c3052a77](https://github.com/bounswe/bounswe2024group7/assets/72755120/1995432f-ae85-4dc2-bd4d-2fa66ec273b6)
+Users can comment on a painting
+![19634d87-9afe-431c-b649-373020484c4d](https://github.com/bounswe/bounswe2024group7/assets/72755120/775a841f-ad08-4434-a18f-de2e8ca899ba)
+
+And these comments will be displayed under the post.
+![4b688f6f-092c-492c-b7df-72424e903890](https://github.com/bounswe/bounswe2024group7/assets/72755120/fa2a87a9-2c98-4ff1-a7bd-5f77fa81da85)
+
+Users can like a post.
+![0245063c-923f-4423-9719-5f0bab6bf117](https://github.com/bounswe/bounswe2024group7/assets/72755120/7f8615d1-d46a-4fd7-9cf5-a622dfc595d2)
 
 
 
