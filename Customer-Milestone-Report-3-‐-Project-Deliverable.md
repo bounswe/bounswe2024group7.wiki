@@ -373,18 +373,95 @@ Learning a new framework in a short amount of time was definitely a challenge fo
 
 ## 2.6) Mustafa Ocak
 ### Most Important Issues
-1. 
-2.
-3.
+1. [Improve search time delay using asynchronous functions](https://github.com/bounswe/bounswe2024group7/issues/111)
+2. [Implementing new search method](https://github.com/bounswe/bounswe2024group7/issues/117)
+3. [Creating Unit Test for Search Methods](https://github.com/bounswe/bounswe2024group7/issues/127)
 ### Most Important PRs
-1.
-2.
-3.
+[PR](https://github.com/bounswe/bounswe2024group7/pull/120)
+For the search part we had long work session with Asım, around 6 consecutive hours of work. Near the end of the work I had a bug for the query parameters of sparql and could not solved it, Asım debugged it and solved, and thanks to him code did work, that is why Asım created PR. Unfortunately we could not divide the whole searching part to smaller issues, I am certainly aware that it is wrong and not the best way to work collaboratively, but time constraint lead us to this mistake. 
 ### Wiki Documentation
+This is the [link](https://github.com/bounswe/bounswe2024group7/wiki/Mustafa-Ocak) to my wikipage.
+
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+I implemented endpoint of the search funtion with Asım. We started with naive approach to the seraching part using sparql api, we searched all possible outputs for the given keywords, but as expected it lasted too long. To make it faster, Asım suggested using making the searching part asynchronous because we had different queries for a single search. The search function first returns the paintings asynchronously and after that, searchs for others to return the related results. This saved the searching part a lot of time, around 60-70%.
+
+2 libraries beside sparql, in python:
+1. asyncio for async approach.
+2. aiohttp for client session
+
 ### Descriptions of Unit Tests
+With Asım, we tried to make some unit tests that at least runs correctly on the queries and response however the async nature of the code made it difficult and unit testes did not run correctly.
+```python
+@pytest.mark.asyncio
+async def test_get_paintings_by_creator():
+    session = AsyncMock()
+    creator_id = "Q123"
+    creator_label = "Some Artist"
+
+    mock_response = {
+        "results": {
+            "bindings": [
+                {
+                    "itemLabel": {"value": "Some Painting"},
+                    "image": {"value": "http://example.com/somepainting.jpg"},
+                    "creatorLabel": {"value": "Some Artist"},
+                    "creator": {"value": "http://www.wikidata.org/entity/Q123"},
+                    "genreLabel": {"value": "Some Genre"},
+                    "materialLabel": {"value": "Some Material"}
+                },
+                {
+                    "itemLabel": {"value": "Another Painting"},
+                    "image": {"value": "http://example.com/anotherpainting.jpg"},
+                    "creatorLabel": {"value": "Some Artist"},
+                    "creator": {"value": "http://www.wikidata.org/entity/Q123"},
+                    "genreLabel": {"value": "Another Genre"},
+                    "materialLabel": {"value": "Another Material"}
+                }
+            ]
+        }
+    }
+
+    mock_consolidated_response = mock_response['results']["bindings"]
+
+    with patch("your_module_name.fetch_sparql", return_value=mock_response) as mock_fetch_sparql:
+        with patch("your_module_name.consolidate_art_data", return_value=mock_consolidated_response) as mock_consolidate_art_data:
+            results = await get_paintings_by_creator(session, creator_id, creator_label)
+
+    assert results is not None
+    assert isinstance(results, list)
+    assert all(isinstance(result, dict) for result in results)
+    for result in results:
+        assert "itemLabel" in result
+        assert "image" in result
+        assert "creatorLabel" in result
+        assert "creator" in result
+        assert "genreLabel" in result
+        assert "materialLabel" in result
+
+@pytest.mark.asyncio
+async def test_get_paintings_by_creator_empty_result():
+    session = AsyncMock()
+    creator_id = "Q123"
+    creator_label = "Some Artist"
+
+    mock_response = {
+        "results": {
+            "bindings": []
+        }
+    }
+
+    with patch("your_module_name.fetch_sparql", return_value=mock_response) as mock_fetch_sparql:
+        with patch("your_module_name.consolidate_art_data", return_value=mock_response['results']["bindings"]) as mock_consolidate_art_data:
+            results = await get_paintings_by_creator(session, creator_id, creator_label)
+
+    assert results == []
+```
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
+
+Despite I did not manage the docker part, I helped my friends on docker configuration when docker did not work properly, helped them to debug. Other than that I did not worked on this part.
+
 ### Challenges Faced During the Implementation and Corresponding Solutions
+I started to learn backend with this project and had not enough experience to start a such collaborative project, also learning a new framework in the area I have never worked on made it  challenging for me. In the development process wikidata sparql queries was hard due to parameters. Making the the search 'semantic' made it harder due to increase in the number of queries, splitting and joining the results. Especially showing the search result on frontend part, standardizing the search results was also hard. After achieving this goals, we had another problem which is slow search, the search process was not fast enough for an user, so we made all those work with async approach again, debugging this part was also hard for me because of async functions. And the last challenge was approach of deadline, time constraint made me a bit panic but tried to handle as much as I can.
 
 ## 2.7) Eren Pakelgil
 ### Most Important Issues
