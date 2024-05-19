@@ -437,6 +437,7 @@ I have difficult time about finding paintings. Then, I thought of scenerios firs
 ### Wiki Documentation
 Wiki documentation of Hanaa Zaqout is available [here](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
 ### Descriptions of Third-Party APIs and The API Functions That Implemented
+I did not make any contribution in this part.
 ### Descriptions of Unit Tests
 The test ensures that the frontend of the React Native mobile app correctly passes data to the PostViewPage component through the route params ensuring data flow between different mobile components. It sets up a mock route object containing sample post data, renders the PostViewPage component with this mock route object, and then asserts that specific text elements representing the post details are present in the rendered component.
 ```js
@@ -479,7 +480,7 @@ describe('PostViewPage', () => {
 ### Description of Other Significant Work (Docker Configurations, AWS, Database, or Framework Adjustments)
 I was focused mainly on frontend development for the mobile app. I used Docker to connect frontend to backend but faced laptop freezing issues. Also, I looked into integrating backend endpoints for storing data from AddPost interface into the database with Samet.
 ### Challenges Faced During the Implementation and Corresponding Solutions
-
+Eren noticed the bug that ViewPostPage was showing in wrong unexpected places while navigating through the mobile application. I solved this bug by handling the navigation param in the app correctly. Also, I spent some time debugging data flow in the application. When clicked at postCard, data from postCard is expected to be passed and shown on PostViewPage but it was not. I solved the problem using route params in postViewPage. Moreover, we faced bug in mobile app that navgation tap was not showing properly and was covered by other components in the page. I suggested to place navigation tap at the top if the page (last moment solutions). Our semantic search was slow, and we were discussing how to improve it. I discussed with Deniz Bilge on three possible approaches: asynchronous methods, loops, and regex. Deniz and the rest of the team dedicated additional time to implementing these solutions based on our discussions. 
 # 3. Honour Code Statements
 ## Deniz Bilge Akkoç
 
