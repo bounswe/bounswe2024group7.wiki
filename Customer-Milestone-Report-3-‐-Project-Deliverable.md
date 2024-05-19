@@ -41,6 +41,8 @@ The link of the APK file for mobile application could be achieved via this link:
 OpenAPI 3 documentation is accessible [here](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_api_doc.yaml) as a yaml file. You can view the documentation in a nice UI by opening the file in this [website](https://editor.swagger.io).
 
 ### 1.3.6 The Final SRS
+
+The final version of our SRS can be achieved via [here](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
 ### 1.3.7 The Final Design Diagrams
 * Class Diagrams: [Class Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram) 
 * Use-Case Diagrams: [Use-Case Diagrams](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf) 
@@ -54,6 +56,27 @@ OpenAPI 3 documentation is accessible [here](https://github.com/bounswe/bounswe2
 | Meeting 13 | [Meeting Notes - 13](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes-%2313)| The priorities are determined. Remaining work is distributed among the members. |
 
 ## 1.4) Instructions for Building and Deploying the Application using Docker
+Our application contains three folders: artifact_backend, artifact_frontend and artifact_mobileApp. 
+### Build Locally
+To build and run the whole app locally, follow these steps in the project root folder:
+
+**Prerequisites**
+* Docker
+* docker-compose
+
+**Build the Docker Images**
+
+`docker-compose build --no-cache`
+
+**Run the Container**
+
+`docker-compose up`
+
+This will initialize the backend app in `localhost:8080`, the frontend app in `localhost:3000` and the mobile app in `localhost:8081`. Before building and starting the app, don't forget to create an .env file by filling the fields in .env.example accordingly.
+
+### Deployment
+* You can find the deployment steps for frontend app [here](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/README.md)
+* You can find the deployment steps for backend app [here](https://github.com/bounswe/bounswe2024group7/blob/main/artifact_backend/README.md)
 
 ## 1.5) Information to Test The Application
 In addition to the users below, one is able to sign up and use the information when logging in the application also.
