@@ -3,8 +3,7 @@ Hi, I'm Oguz. I am a junior computer engineering student at Bogazici University.
 
 ## Skills
 * Python - Some experience with Selenium, BeautifulSoup and Pandas.
-* Java - Currently learning Spring Boot.
-* C
+* Java/Kotlin - Spring Boot
 
 ## Hobbies
 I love skiing, watching football, playing video games and reading novels.
