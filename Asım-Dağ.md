@@ -1,6 +1,5 @@
 ## About Me
 I'm a penultimate Computer Engineering student at Bogazici University. I like to design software architectures of new projects and love to see the results of my choices.
-Also I developed backend for many years and had experiences in first game industry and then embedded systems. But as an embedded systems engineer worked at Siemens, I prefer solving real life problems in mechanical world using software.
 
 ## Skills
 * Data structures and algorithms
