@@ -25,9 +25,9 @@
     * [Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Mock%E2%80%90up-pages-for-scenarios)
   * ✨ Team Members
     * [Abdulsamet Alan](./Abdulsamet-Alan)
-    * [Ahmet Ayberk Durak](./Ahmet-Ayberk-Durak)
+    * ~~[Ahmet Ayberk Durak](./Ahmet-Ayberk-Durak)~~
     * [Asım Dağ](./Asım-Dağ)    
-    * [Dağlar Eren Tekşen](./Daglar1500)
+    * ~~[Dağlar Eren Tekşen](./Daglar1500)~~
     * [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
     * [Eren Pakelgil](./Eren-Pakelgil)
     * [Hanaa Zaqout](./Hanaa-Zaqout)
