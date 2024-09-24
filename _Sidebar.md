@@ -5,24 +5,8 @@
     * [Communication Plan](./Communication-Plan)
     * [Issue Contribution Plan](./Issue-Completion-&-Contribution-Guidelines)
     * [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM))
-  * 🔍 Researches
-    * [Git Tutorial](./Git-Tutorial)
-    * [Analysis of Related Software Systems](./Analysis-of-Related-Software-Systems)
-    * [Our Favourite Repositories](./Our-Favourite-Repositories)
-    * [SPARQL Semantic Queries Tutorial](./SPARQL-Semantic-Queries-Tutorial)
-    * [Linked Data Tutorial](./Linked-Data-Tutorial)
-    * [Wikidata](./Wikidata)
-  * 📝 Project
-    * [Class Diagram](./Class-Diagram)
-    * [Sequence Diagrams](./Sequence-Diagrams)
-    * [Use Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)
-    * [Customer Milestone Report - 1](./Customer-Milestone-1-‐-Project-Deliverable)
-    * [Customer Milestone Report - 2](./Customer-Milestone-2-%E2%80%90-Project-Deliverable)
-    * [Customer Milestone Report - 3](./Customer-Milestone-Report-3-%E2%80%90-Project-Deliverable)
-    * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
-    * [Elicitation Questions](https://github.com/bounswe/bounswe2024group7/wiki/Elicitation-Questions)
-    * [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Scenarios)
-    * [Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Mock%E2%80%90up-pages-for-scenarios)
+
+  
   * ✨ Team Members
     * [Abdulsamet Alan](./Abdulsamet-Alan)
     * [Asım Dağ](./Asım-Dağ)    
@@ -35,6 +19,31 @@
     * ~~[Ahmet Ayberk Durak](./Ahmet-Ayberk-Durak)~~
     * ~~[Dağlar Eren Tekşen](./Daglar1500)~~
 
+
+
+<details>
+  <summary>Cmpe 352 Archive</summary>
+
+  * 🔍 Researches
+    * [Git Tutorial](./Git-Tutorial)
+    * [Analysis of Related Software Systems](./Analysis-of-Related-Software-Systems)
+    * [Our Favourite Repositories](./Our-Favourite-Repositories)
+    * [SPARQL Semantic Queries Tutorial](./SPARQL-Semantic-Queries-Tutorial)
+    * [Linked Data Tutorial](./Linked-Data-Tutorial)
+    * [Wikidata](./Wikidata)
+
+* 📝 Project
+    * [Class Diagram](./Class-Diagram)
+    * [Sequence Diagrams](./Sequence-Diagrams)
+    * [Use Case Diagram](https://github.com/bounswe/bounswe2024group7/blob/issue%2360-add-wikidata-queries/UseCaseDiagram.pdf)
+    * [Customer Milestone Report - 1](./Customer-Milestone-1-‐-Project-Deliverable)
+    * [Customer Milestone Report - 2](./Customer-Milestone-2-%E2%80%90-Project-Deliverable)
+    * [Customer Milestone Report - 3](./Customer-Milestone-Report-3-%E2%80%90-Project-Deliverable)
+    * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements)
+    * [Elicitation Questions](https://github.com/bounswe/bounswe2024group7/wiki/Elicitation-Questions)
+    * [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Scenarios)
+    * [Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Mock%E2%80%90up-pages-for-scenarios)
+
   * 📋 Templates
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
     * [Meeting Notes Template](./Meeting-Notes-Template)
@@ -44,5 +53,4 @@
     * [18/04/2024 Meeting Notes #11](./Meeting-Notes-%2311)
     * [09/04/2024 Meeting Notes #10](./Meeting-Notes-%2310)
 
-
-
+</details>
