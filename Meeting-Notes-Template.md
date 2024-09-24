@@ -7,9 +7,7 @@ Location: `Teams | Discord | any other place`
 
 ## Participants
 * -[x] Abdülsamet Alan
-* -[x] Ahmet Ayberk Durak
 * -[x] Asım Dağ
-* -[x] Dağlar Eren Tekşen
 * -[x] Deniz Bilge Akkoç
 * -[x] Eren Pakelgil
 * -[x] Hanaa Zaqout
