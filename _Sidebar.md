@@ -24,7 +24,7 @@
     * [Meeting Notes Template](./Meeting-Notes-Template)
 
   * [📆 Meeting Notes](./Meeting-Notes)
-    * [24/09/2024 Meeting Notes #1](./Meeting-Notes-%2314)
+    * [24/09/2024 Meeting Notes #1](./Meeting-Notes-%231)
 
 
 <details>
