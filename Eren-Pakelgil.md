@@ -1,5 +1,5 @@
 ## About Me
-Hi, I'm a 21 year old 3rd year computer engineering student who is an enthusiast for learning new stuff.
+Hi, I'm a 21 year old senior computer engineering student who is an enthusiast for learning new stuff.
 
 ## Skills
 * Upper intermediate English reading and writing
