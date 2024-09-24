@@ -1,5 +1,5 @@
 ## About Me
-I'm a penultimate Computer Engineering student at Bogazici University. I like to design software architectures of new projects and love to see the results of my choices.
+I'm a senior Computer Engineering student at Bogazici University. I like to design software architectures of new projects and love to see the results of my choices.
 
 ## Skills
 * Data structures and algorithms
