@@ -14,7 +14,16 @@ I love skiing, watching football, playing video games and reading novels.
 - [GitHub](https://github.com/oguzhekim)
 - [LinkedIn](https://www.linkedin.com/in/oguzhekim/)
 
-## Contributions
+## CMPE451 Contributions
+<details>
+  <summary>Week 1</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  |  |  | | | |
+</details>
+
+## CMPE352 Contributions
 <details>
   <summary>Week 1</summary>
 
