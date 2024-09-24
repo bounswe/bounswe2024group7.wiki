@@ -1,5 +1,5 @@
 ## About Me
-3rd year Computer engineering student, Bogazici university. I am interested in NLP, languages, math, and algorithms.
+4th year Computer engineering student, Bogazici university. I am interested in computer vision.
 
 ## Skills
 * Good English writing skills.
@@ -8,6 +8,7 @@
 * Enjoy algorithm design.
 * Intermediate level of professionancy in HTML and CSS. 
 * Limited experience in JavaScript, React Native, and Jinja python.
+* API testing using Locust library.
 
 ## Hobbies
 I enjoy drawing, Arabic calligraphy, listening to podcasts.
