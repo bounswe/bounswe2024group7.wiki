@@ -1,5 +1,5 @@
 ## About Me
-This is Mert, a Computer Engineering junior. I am a GIS enthusiast with an interest in different programming paradigms.
+This is Mert, a Computer Engineering senior. I am a GIS enthusiast with an interest in different programming paradigms.
 
 ## Skills
 * Communication
@@ -15,7 +15,7 @@ With an archery background, I love discovering new places with my friends, and a
 - [GitHub](https://github.com/MertCengiz)
 - [LinkedIn](https://www.linkedin.com/in/mert-cengiz-2b0b41250/)
 
-## Contributions
+## Contributions in CMPE352
 <details>
   <summary>Week 1</summary>
 
@@ -98,4 +98,8 @@ With an archery background, I love discovering new places with my friends, and a
   | Improving the Semantic Search Feature | Hard | 2.00 Hours | 4.45 Hours |[#79]() |
   | Initialised the Customer Milestone Report - 3 | Easy | 1.00 Hours | 0.30 Hours |[#107]() |
   | Accessing Profile Page From the Main Page in Mobile Application  | Medium | 0.30 Hours | 2.00 Hours | [#108]() |  
+</details>
+
+## Contributions in CMPE451
+<details>
 </details>
