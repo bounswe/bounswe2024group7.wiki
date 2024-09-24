@@ -1,5 +1,5 @@
 ## About Me
-Hi, I'm Deniz. I am a junior computer engineering student at Bogazici University.
+Hi, I'm Deniz. I am a senior computer engineering student at Bogazici University.
 
 ## Skills
 * Python 
