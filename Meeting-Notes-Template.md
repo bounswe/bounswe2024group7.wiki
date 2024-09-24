@@ -1,5 +1,4 @@
 # **Meeting Notes #NUM**
-Edit the label like `Meeting Notes #1`
 
 Date: `DD/MM/YYYY HH:MM`
 
@@ -31,6 +30,6 @@ List the Agenda and
 Just copy the table and add rows if necessary. Sort the items by closest deadlines
 
 | # | Person | Action | Deadline |
-| :---: | :---: | :---: | :--- |
+| :---: | :---: | :--- | :--- |
 | 1 | Anyone | Any Action description | Any Deadline before the next items deadline |
 | 2 | Asım | Convert action items to the tables in meeting notes template | 05.03.2024 |
