@@ -19,6 +19,12 @@
     * ~~[Ahmet Ayberk Durak](./Ahmet-Ayberk-Durak)~~
     * ~~[Dağlar Eren Tekşen](./Daglar1500)~~
 
+  * 📋 Templates
+    * [Personal Wikipage Template](./Personal-Wikipage-Template)
+    * [Meeting Notes Template](./Meeting-Notes-Template)
+
+  * [📆 Meeting Notes](./Meeting-Notes)
+    * [24/09/2024 Meeting Notes #1](./Meeting-Notes-%2314)
 
 
 <details>
@@ -44,9 +50,6 @@
     * [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Scenarios)
     * [Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Mock%E2%80%90up-pages-for-scenarios)
 
-  * 📋 Templates
-    * [Personal Wikipage Template](./Personal-Wikipage-Template)
-    * [Meeting Notes Template](./Meeting-Notes-Template)
   * [📆 Meeting Notes](./Meeting-Notes)
     * [09/05/2024 Meeting Notes #13](./Meeting-Notes-%2313)
     * [24/04/2024 Meeting Notes #12](./Meeting-Notes-%2312)
