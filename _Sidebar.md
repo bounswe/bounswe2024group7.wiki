@@ -26,6 +26,9 @@
   * [📆 Meeting Notes](./Meeting-Notes)
     * [24/09/2024 Meeting Notes #1](./Meeting-Notes-%231)
 
+  * [🥼 Lab Reports](./Lab-Reports)
+    * [24/09/2024 Lab Report #1](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%231)
+
 
 <details>
   <summary>Cmpe 352 Archive</summary>
