@@ -6,7 +6,9 @@
     * [Issue Contribution Plan](./Issue-Completion-&-Contribution-Guidelines)
     * [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM))
 
-  
+  * 📝 Project
+    * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project)
+
   * ✨ Team Members
     * [Abdulsamet Alan](./Abdulsamet-Alan)
     * [Asım Dağ](./Asım-Dağ)    
