@@ -24,8 +24,21 @@ List the Agenda and
 
 ***
 ## Meeting Notes
-* Instructions and design recommendations from TA are received and noted
-* Notes are posted in our Discord channel
+* Previous requirements that wasn't or couldn't be reflected in the implementation should be corrected
+* Unregistered users cannot like, bookmark or comment to a post but they will have a feed like registered users and could use the search function
+* Registered users will have a profile that has the same functionality as in the previous design
+* Unregistered user's feed will include popular posts 
+* One idea for the semantic search is using keywords of body parts (arm, chest, shoulder) 
+* The forum questions can allow videos, images, external links, textual content and labels
+* Semantic search is used for the posts created by users (those present in the database) and also linked data content
+* We can add the wikidata search to our database beforehand but it will come up with some storage complications
+* Limit of the wikidata posts: default is all the wikidata information but we can add additional relevant content
+* For semantic search results, we can split them into pages (10 or 20 results per page for example)
+* Choice for an accessibility standard is optional
+* If a context is referenced widely, it can be added as a semantic search category (Categories are dynamic and can be updated afterwards)
+* Linked data has a high importance for this course
+* We must think of specific and extra features about forum (not the same ones as subreddit or already existing forum functionalities)
+
 
 ***
 ## Action Items
