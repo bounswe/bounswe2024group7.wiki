@@ -18,12 +18,12 @@ Location: `BM B4`
 ## Agenda 
 * Determining the main mechanisms of our application
 * Determining the content of the application
-* Preparing the lab report
+* Preparing the [lab report](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%232)
 
 ***
 ## Meeting Notes
-* Mechanisms and content are determined and added to the lab report
-* Requirements are going to be updated according to the determinations made in the meeting
+* Mechanisms and content are determined and added to the [lab report](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%232)
+* [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project) are going to be updated according to the determinations made in the meeting
 * External sources and APIs to use are researched and selected
 
 ***
