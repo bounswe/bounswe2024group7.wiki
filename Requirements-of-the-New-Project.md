@@ -27,7 +27,7 @@
 1. **User**: Registered user.
 2. **Trainer**: A special type of user that creates training programs.
 3. **Dietician**: A special type of user that creates diet programs.
-4. **Trainee**: Users that trains their bodies
+4. **Trainee**: Users that train their bodies
 5. **Search Engine**: Searching space where users can enter any keywords or attributes related to fitness, and get search results about it.
 6. **Labels**: Subset of attributes, which will be chosen by the admin.
 7. **Cards**: Informative post prepared by system using data extracted from, shown as a result of the search.
@@ -50,7 +50,7 @@
 
 #### 1.1.3 Registered User
 * ##### 1.1.3.1 User shall be able to create new posts containing visual, textual, video, and external link with a title.
-	* ###### 1.1.3.1.1 User shall be able to post their own material with its photo. Users shall be able to add labels optionally (in 1.2.3).
+	* ###### 1.1.3.1.1 User shall be able to post their own material with its text, photo, video, or URL. Users shall be able to add labels optionally (in 1.2.3).
 	* ###### 1.1.3.1.2 User shall be able to edit their own posts.
 	* ###### 1.1.3.1.3 User shall be able to delete their own posts.
 * ##### 1.1.3.3 User shall be able to comment on posts.
@@ -74,7 +74,9 @@
 
 #### 1.1.6 Personal Page
 * ##### 1.1.6.1 Users shall have a personal page that shows their posts, comments they have made on other posts.
-* ##### 1.1.6.2 Users shall be able to select specific muscle(s) to work on. 
+* ##### 1.1.6.2 Trainees shall be able to select specific muscle(s) to work on. 
+* ##### 1.1.6.3 Trainees shall be able to see their previous exercises on a graph. 
+* ##### 1.1.6.4 Users shall be able to see the specific muscles targeted in each program. 
 
 #### 1.1.7 User’s Collections
 * ##### 1.1.7.1 Users shall be able to create collection of bookmarks for saving the user posts.
@@ -85,8 +87,9 @@
 #### 1.1.8 Leaderboard
 * ##### 1.1.8.1 Each type of users shall be able to see their separate leaderboards based on collected points.
 * ##### 1.1.8.2 Limited with one program per day, trainers and trainees shall be gain streak as they perform training.
+* ##### 1.1.8.2 Daily challenges shall be available to earn additional points.
 
-### 1.2 System Reqs
+### 1.2 System Requirements
 #### 1.2.1 Notification
 * ##### 1.2.1.1 System shall send notifications to users when someone comments on or likes their posts.
 * ##### 1.2.1.2 System shall send notifications to users when a user starts to follow them.
@@ -94,22 +97,22 @@
 
 #### 1.2.2 Semantic Search
 * ##### 1.2.2.1 System shall allow users to search for material related to fitness.
-	* ###### 1.2.2.1.1 System shall allow searching by name of the supplementary. System shall display the page of the supplementary as a result of this search.
-	* ###### 1.2.2.1.2  System shall allow searching by name of the body-builder. System shall display the list of the visual and/or textual information related to that body-builder as a result of this search.
+	* ###### 1.2.2.1.1 System shall allow searching by name of the exercise type. System shall display the page of the exercise type as a result of this search.
+    * ###### 1.2.2.1.2 System shall allow searching by name of the nutrition. System shall display the page of the nutrition as a result of this search.
+	* ###### 1.2.2.1.3  System shall allow searching by name of the muscle. System shall display the list of the visual and/or textual information related to that muscle as a result of this search.
 * ##### 1.2.2.2 System shall allow users to filter their search results.
-	* ###### 1.2.2.2.1 Filters shall include supplementary, body-builders, and labels described in 1.2.3.1.
-
-* ##### Location
+	* ###### 1.2.2.2.1 Filters shall include nutrition, trainers, muscles, exercise types and labels described in 1.2.3.1.
 
 #### 1.2.3 Labels 
-* ##### 1.2.3.1 System shall have labels for posts and wiki data cards available in search engines for filtering operations on search.
-* ##### 1.2.3.1.1 Labels shall include materials of the supplementaries for fitness.
-* ##### 1.2.3.1.2 System shall include “body building” label for users posting themselves.
+* ##### 1.2.3.1 System shall have labels for posts and linked data cards available in search engines for filtering operations on search.
+* ##### 1.2.3.1.1 Labels shall include types of muscles, muscle injuries, and nutritions including supplementary matrial.
+* ##### 1.2.3.1.2 System shall include “exercise type” label for different types .
 
 #### 1.2.5 Location
-* ##### 1.2.5.1 Users can search for body builders based on their geographical origins or the locations where they are currently living.
-* ##### 1.2.5.2 Inspiring body-builders can include location tags, allowing users to associate their ideals with specific places.
-* ##### 1.2.5.3 The platform will display location information for body-builders, helping users inspire from people from different cultures and regions.
+* ##### 1.2.5.1 Post tags such as cardio, powerlifting, and fat loss shall be provided by the system.
+* ##### 1.2.5.2 System shall provide a survey to program suggestions categorized as newbie, intermediate, and advanced.
+* ##### 1.2.5.3 The platform shall be displaying daily challenges for trainees to gain extra points.
+* ##### 1.2.5.4 Transformation, form check and PR sub-forums shall be available for all types of registered users.
 
 ## 2 Non-Functional reqs
 ### 2.1 Performance
@@ -129,6 +132,6 @@
 
 ### 2.4 UI/UX (usability)
 * #### 2.4.1 All content shall be seen in English
-* #### 2.4.2 Text-to-speech feature shall be available for disadvantaged people
+* #### 2.4.2 Using the program shall be not difficult for everyone
 
 
