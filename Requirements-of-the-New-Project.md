@@ -10,6 +10,7 @@
     - [1.1.5 User Interactions](#115-user-interactions)
     - [1.1.6 Personal Page](#116-personal-page)
     - [1.1.7 User’s Collections](#117-users-collections)
+    - [1.1.8 Leaderboard](#118-leaderboard)
   - [1.2 System Reqs](#12-system-reqs)
     - [1.2.1 Notification](#121-notification)
     - [1.2.2 Search](#122-search)
@@ -24,12 +25,15 @@
 
 ## Glossary
 1. **User**: Registered user.
-2. **Search Engine**: Searching space where users can enter any keywords or attributes related to fitness, and get search results about it.
-3. **Labels**: Subset of wikidata attributes, which will be chosen by the admin.
-4. **Wikidata cards**: Informative post prepared by system using data extracted from wikidata, shown as a result of the search.
-5. **Posts**: Visual or text posts created by registered users.
-6. **Search Result**:  List of wikidata cards and posts.
-7. **Filtering**: Filter search result according to any label available
+2. **Trainer**: A special type of user that creates training programs.
+3. **Dietician**: A special type of user that creates diet programs.
+4. **Trainee**: Users that trains their bodies
+5. **Search Engine**: Searching space where users can enter any keywords or attributes related to fitness, and get search results about it.
+6. **Labels**: Subset of attributes, which will be chosen by the admin.
+7. **Cards**: Informative post prepared by system using data extracted from, shown as a result of the search.
+8. **Posts**: Visual or text posts created by registered users.
+9. **Search Result**:  The list of cards and posts.
+10. **Filtering**: Filter search result according to any label available
 
 ## 1 Functional Reqs
 ### 1.1 User Reqs
@@ -45,7 +49,7 @@
 * ##### 1.1.2.2 Guest user shall be able to search with given functionalities in 1.2.2.
 
 #### 1.1.3 Registered User
-* ##### 1.1.3.1 User shall be able to create new posts with a title, textual content and photo.
+* ##### 1.1.3.1 User shall be able to create new posts containing visual, textual, video, and external link with a title.
 	* ###### 1.1.3.1.1 User shall be able to post their own material with its photo. Users shall be able to add labels optionally (in 1.2.3).
 	* ###### 1.1.3.1.2 User shall be able to edit their own posts.
 	* ###### 1.1.3.1.3 User shall be able to delete their own posts.
@@ -53,6 +57,9 @@
 * ##### 1.1.3.4 User shall be able to like the comments and posts.
 * ##### 1.1.3.5 Users shall be able to save user posts to their personal profiles.
 * ##### 1.1.3.6 Users shall be able to view user posts they saved earlier in their own personal pages.
+* ##### 1.1.3.7 Trainers shall be able to create training programs for Trainees to join.
+	* ###### 1.1.3.7.1 Trainers shall be able to select the program type as group or individual.
+	* ###### 1.1.3.7.2 Each program shall include location categorization, such as club, home, and outdoor.
 
 #### 1.1.4 Administrator
 * ##### 1.1.4.1 Administrator shall have access to an admin panel managing users, posts, and other system settings.
@@ -67,6 +74,7 @@
 
 #### 1.1.6 Personal Page
 * ##### 1.1.6.1 Users shall have a personal page that shows their posts, comments they have made on other posts.
+* ##### 1.1.6.2 Users shall be able to select specific muscle(s) to work on. 
 
 #### 1.1.7 User’s Collections
 * ##### 1.1.7.1 Users shall be able to create collection of bookmarks for saving the user posts.
@@ -74,7 +82,9 @@
 	* ###### 1.1.7.2.1 Members of the collection shall be able to bookmark any posts and add it to the collection.
 	* ###### 1.1.7.2.2 The bookmarked posts inside the bookmark collection shall be visible to all collection members.
 
-#### 1.1.8 User’s Feed
+#### 1.1.8 Leaderboard
+* ##### 1.1.8.1 Each type of users shall be able to see their separate leaderboards based on collected points.
+* ##### 1.1.8.2 Limited with one program per day, trainers and trainees shall be gain streak as they perform training.
 
 ### 1.2 System Reqs
 #### 1.2.1 Notification
