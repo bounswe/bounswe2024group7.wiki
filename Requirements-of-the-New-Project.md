@@ -17,7 +17,6 @@
     - [1.2.2 Search](#122-search)
     - [1.2.3 Labels](#123-labels)
     - [1.2.4 Verification](#124-verification)
-    - [1.2.5 Location](#125-location)
 - [2 Non-Functional reqs](#2-non-functional-reqs)
   - [2.1 Performance](#21-performance)
   - [2.2 Accessibility/Availability](#22-accessibilityavailability)
@@ -126,11 +125,11 @@
 * ##### 1.2.3.1.1 Labels shall include types of muscles, muscle injuries, and nutritions including supplementary matrial.
 * ##### 1.2.3.1.2 System shall include “exercise type” label for different types .
 
-#### 1.2.5 Location
-* ##### 1.2.5.1 Post tags such as cardio, powerlifting, and fat loss shall be provided by the system.
-* ##### 1.2.5.2 System shall provide a survey to program suggestions categorized as newbie, intermediate, and advanced.
-* ##### 1.2.5.3 The platform shall be displaying daily challenges for trainees to gain extra points.
-* ##### 1.2.5.4 Transformation, form check and PR sub-forums shall be available for all types of registered users.
+#### 1.2.4 Verification
+* ##### 1.2.4.1 Post tags such as cardio, powerlifting, and fat loss shall be provided by the system.
+* ##### 1.2.4.2 System shall provide a survey to program suggestions categorized as newbie, intermediate, and advanced.
+* ##### 1.2.4.3 The platform shall be displaying daily challenges for trainees to gain extra points.
+* ##### 1.2.4.4 Transformation, form check and PR sub-forums shall be available for all types of registered users.
 
 ## 2 Non-Functional reqs
 ### 2.1 Performance
