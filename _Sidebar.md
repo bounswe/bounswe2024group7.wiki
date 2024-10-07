@@ -8,7 +8,7 @@
 
   * 📝 Project
     * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project)
-    * [Scenarios(draft)](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios(draft))
+    * [Scenarios(draftv2)](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios(draftv2))
 
 
   * ✨ Team Members
