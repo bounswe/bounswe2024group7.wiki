@@ -11,6 +11,7 @@
     - [1.1.6 Personal Page](#116-personal-page)
     - [1.1.7 User’s Collections](#117-users-collections)
     - [1.1.8 Leaderboard](#118-leaderboard)
+    - [1.1.9 Program](#119-program)
   - [1.2 System Reqs](#12-system-reqs)
     - [1.2.1 Notification](#121-notification)
     - [1.2.2 Search](#122-search)
@@ -31,7 +32,7 @@
 5. **Search Engine**: Searching space where users can enter any keywords or attributes related to fitness, and get search results about it.
 6. **Labels**: Subset of attributes, which will be chosen by the admin.
 7. **Cards**: Informative post prepared by system using data extracted from, shown as a result of the search.
-8. **Posts**: Visual or text posts created by registered users.
+8. **Posts**: Visual or text posts created by registered users. Present in the form of a forum entry or a program
 9. **Search Result**:  The list of cards and posts.
 10. **Filtering**: Filter search result according to any label available
 
@@ -60,6 +61,9 @@
 * ##### 1.1.3.7 Trainers shall be able to create training programs for Trainees to join.
 	* ###### 1.1.3.7.1 Trainers shall be able to select the program type as group or individual.
 	* ###### 1.1.3.7.2 Each program shall include location categorization, such as club, home, and outdoor.
+        * ###### 1.1.3.7.3 Users shall be able to see the specific muscles targeted in each program. 
+* ##### 1.1.3.8 Trainees shall be able to join training programs created by Trainers.
+* ##### 1.1.3.9 Dieticians shall be able to create diet programs for Trainees to join.
 
 #### 1.1.4 Administrator
 * ##### 1.1.4.1 Administrator shall have access to an admin panel managing users, posts, and other system settings.
@@ -76,7 +80,8 @@
 * ##### 1.1.6.1 Users shall have a personal page that shows their posts, comments they have made on other posts.
 * ##### 1.1.6.2 Trainees shall be able to select specific muscle(s) to work on. 
 * ##### 1.1.6.3 Trainees shall be able to see their previous exercises on a graph. 
-* ##### 1.1.6.4 Users shall be able to see the specific muscles targeted in each program. 
+* ##### 1.1.6.4 Training programs shall be displayed in the profile page of the trainer who created them.
+* ##### 1.1.6.5 Diet programs shall be displayed in the profile page of the dietician who created them. 
 
 #### 1.1.7 User’s Collections
 * ##### 1.1.7.1 Users shall be able to create collection of bookmarks for saving the user posts.
@@ -87,7 +92,20 @@
 #### 1.1.8 Leaderboard
 * ##### 1.1.8.1 Each type of users shall be able to see their separate leaderboards based on collected points.
 * ##### 1.1.8.2 Limited with one program per day, trainers and trainees shall be gain streak as they perform training.
-* ##### 1.1.8.2 Daily challenges shall be available to earn additional points.
+* ##### 1.1.8.3 Daily challenges shall be available to earn additional points.
+
+#### 1.1.9 Program
+##### 1.1.9.1 Training Program
+* ###### 1.1.9.1.1 Training programs shall have one of two program types: group or individual.
+* ###### 1.1.9.1.2 Each program shall include location categorization, such as club, home and outdoor.
+* ###### 1.1.9.1.3 The specific muscles targeted in each program shall be visible to viewing users.
+* ###### 1.1.9.1.4 Training programs shall include daily exercise plans.
+* ###### 1.1.9.1.5 Each exercice information shall include reps, sets and weights lifted
+
+##### 1.1.9.2 Diet Program
+* ###### 1.1.9.2.1 Each program shall include diet type categorization, such as low-calorie, low-fat and high-protein.
+* ###### 1.1.9.2.2 Each program shall include daily meal plans.
+* ###### 1.1.9.2.3 Each meal information shall include timing, portion size and alternatives/substitutes for special dietary preferences.
 
 ### 1.2 System Requirements
 #### 1.2.1 Notification
@@ -101,7 +119,7 @@
     * ###### 1.2.2.1.2 System shall allow searching by name of the nutrition. System shall display the page of the nutrition as a result of this search.
 	* ###### 1.2.2.1.3  System shall allow searching by name of the muscle. System shall display the list of the visual and/or textual information related to that muscle as a result of this search.
 * ##### 1.2.2.2 System shall allow users to filter their search results.
-	* ###### 1.2.2.2.1 Filters shall include nutrition, trainers, muscles, exercise types and labels described in 1.2.3.1.
+	* ###### 1.2.2.2.1 Filters shall include nutrition, trainers, muscles, exercise types, exercise difficulty and labels described in 1.2.3.1.
 
 #### 1.2.3 Labels 
 * ##### 1.2.3.1 System shall have labels for posts and linked data cards available in search engines for filtering operations on search.
@@ -122,7 +140,7 @@
 
 ### 2.2 Accessibility/Availability
 * #### 2.2.1 The system shall be available as a website via any web browser.
-* #### 2.2.2 The system shall be a mobile application on mobile platforms
+* #### 2.2.2 The system shall be a mobile application on Android platforms 
 
 ### 2.3 Privacy
 * #### 2.3.1 The restrictions imposed by KVKK shall be strictly followed.
