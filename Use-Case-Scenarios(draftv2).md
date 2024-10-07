@@ -14,8 +14,9 @@
    - A valid, unique email address.
 3. The guest user fills out the form and submits it.
 4. The system verifies that the username and email are unique and that the password meets the criteria.
-5. The system sends an email verification link to the guest user.
-6. The guest user clicks the verification link, completing the registration process.
+4.1 Otherwise returns the criteria(s) that is/are not satisfy the conditions.
+5. The system sends an email verification link to the guest user. (TODO will not be implemented, should delete this line)
+6. The guest user clicks the verification link, completing the registration process. ( TODO will not be implemented, should delete this line)
 7. The user can now log in using their registered credentials.
 8. Once logged in, the user can browse posts, create new content, and engage with other users.
 9. The user can log out at any time.
@@ -30,8 +31,8 @@
 **Flow**:
 1. The registered user navigates to their homepage and selects the option to create a post.
 2. The system provides a form where the user can:
-   - Add a title, text, image, video, or external link.
-   - Optionally add labels (e.g., nutrition, muscles, exercise types).
+   - Add a title, text, image, video, or external link(should links be allowed? discuss later TODO ).
+   - (Optionally)/(or min 3 label requirement) add labels (e.g., nutrition, muscles, exercise types).
 3. The user submits the post.
 4. The system saves the post and displays it on the user’s personal page and relevant areas of the platform.
 5. Other registered users can view the post, like, and comment on it.
@@ -50,7 +51,7 @@
 3. The system updates the following list and notifies the user they are now following.
 4. The followed user receives a notification that someone has followed them.
 5. If the registered user finds another user’s behavior inappropriate, they can report or block the user via the user’s profile page.
-6. The system takes appropriate action based on the report (e.g., flagging for admin review, muting, or blocking).
+6. The system takes appropriate action based on the report (e.g., flagging for admin review, muting, or blocking, TODO discuss the actions).
 
 **Postcondition**: The user’s social interactions (following, blocking, reporting) are recorded, and notifications are sent as needed.
 
@@ -64,7 +65,8 @@
 2. The system provides a form where the trainer enters:
    - The title of the program.
    - Whether the program is for a group or an individual.
-   - The location categorization (e.g., home, gym, outdoor).
+   - The location categorization (e.g., home, gym, outdoor TODO).
+   - Exercises with the number of repetitions and sets, and order(dragging is one option TODO) of them.
 3. The trainer submits the program.
 4. The system saves the program and makes it available to trainees in the search results.
 5. Trainees search for training programs and find the one created by the trainer.
@@ -81,7 +83,7 @@
 **Flow**:
 1. The user enters keywords in the search bar (e.g., "nutrition," "legs workout").
 2. The system processes the search and returns a list of relevant cards and posts.
-3. The user can apply filters such as nutrition, trainers, muscles, or exercise types.
+3. The user can apply filters such as nutrition, trainers, muscles, or exercise types or any related label.
 4. The user selects a card or post from the search results to view more details.
 5. The system displays the detailed content of the selected item.
 
@@ -95,7 +97,7 @@
 **Flow**:
 1. The user creates a post or follows another user.
 2. When someone interacts with the user’s post (e.g., likes or comments), the system sends a notification.
-3. If the followed user creates new content, the system sends a notification to the follower.
+3. If the followed user creates new content, the system sends a notification to the follower (email or mobile app TODO ).
 4. The user can view notifications through their dashboard or receive email/mobile notifications, depending on their settings.
 
 **Postcondition**: The user receives timely notifications about relevant activity on the platform.
