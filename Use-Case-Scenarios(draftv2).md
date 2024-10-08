@@ -122,8 +122,8 @@
 **Flow**:
 1. Emma creates a post or follows another user.
 2. When someone interacts with Emma’s post (e.g., likes or comments), the system sends a notification.
-3. If the followed user creates new content, the system sends a notification to Emma (email or mobile app **TODO**).
-4. Emma can view notifications through her dashboard or receive email/mobile notifications, depending on her settings.
+3. If the followed user creates new content, the system sends a notification to Emma.
+4. Emma can view notifications through her dashboard or receive mobile notifications, depending on her settings.
 
 **Postcondition**: Emma receives timely notifications about relevant activity on the platform.
 
@@ -132,7 +132,7 @@
 #### **Use Case 7: Leaderboard and Streaks**
 **Actors**: Alex (Trainer or Trainee), System
 
-**Precondition**: Alex must be logged in as a Trainer or Trainee.
+**Precondition**: Alex must be logged in and specified role as a Trainer or Trainee.
 
 **Background Story**:  
 **Alex**, a 22-year-old competitive athlete, thrives on challenges and constantly looks for ways to improve his performance. He recently joined the platform to push himself further by tracking his progress and comparing it with others. Alex enjoys the leaderboard feature, which ranks users based on their activity and achievements. He participates in daily challenges, completing training programs and maintaining streaks to climb the leaderboard. Each time Alex sees his position improve, he feels motivated to train harder. For Alex, the streaks and leaderboard are not just about competition but about self-improvement and staying on top of his fitness game.
