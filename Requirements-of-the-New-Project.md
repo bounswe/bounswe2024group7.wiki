@@ -84,9 +84,6 @@
 
 #### 1.1.7 User’s Collections
 * ##### 1.1.7.1 Users shall be able to create collection of bookmarks for saving the user posts.
-* ##### 1.1.7.2 Users shall be able to create bookmark collections with other users.
-	* ###### 1.1.7.2.1 Members of the collection shall be able to bookmark any posts and add it to the collection.
-	* ###### 1.1.7.2.2 The bookmarked posts inside the bookmark collection shall be visible to all collection members.
 
 #### 1.1.8 Leaderboard
 * ##### 1.1.8.1 Each type of users shall be able to see their separate leaderboards based on collected points.
