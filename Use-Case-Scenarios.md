@@ -101,7 +101,7 @@
 **Oliver**, a 27-year-old office worker, is trying to stay fit despite his long work hours. Recently, he’s noticed that his leg strength is lagging behind his upper body, so he decides to search for leg-specific workouts on the platform. Using the search and filter options, Oliver inputs keywords like "legs workout" and "strength training" and is able to quickly find relevant content, including posts from trainers, exercise programs, and nutritional tips for muscle recovery. By narrowing down his search with filters, he can focus on the specific routines that match his fitness goals.
 
 **Flow**:
-1. Oliver enters keywords in the search bar (e.g., "nutrition," "legs workout").
+1. Oliver enters keywords in the search bar (e.g., "nutrition," "legs workout"), or choose a muscle group from the interactive diagram to filter that muscle group.
 2. The system processes the search and returns a list of relevant cards and posts.
 3. Oliver applies filters such as nutrition, trainers, muscles, or exercise types.
 4. Oliver selects a card or post from the search results to view more details.
