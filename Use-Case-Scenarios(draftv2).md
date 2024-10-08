@@ -6,6 +6,10 @@
 
 **Precondition**: The guest user has access to the platform via a browser or mobile application.
 
+### **Use Case 1: User Registration and Login**
+**Background Story**:  
+**Matt**, a 20-year-old university student, has always been skinny and is determined to gain muscle and improve his fitness. After hearing about the platform from a friend at the gym, he decides to give it a try. Matt knows he needs a structured approach, and the platform offers workout plans and community support, which he thinks will help him stay consistent. He registers on the platform, choosing a strong password and unique username, excited to start his journey toward building muscle.
+
 **Flow**:
 1. The guest user opens the platform and selects the option to register.
 2. The system displays a registration form asking for:
