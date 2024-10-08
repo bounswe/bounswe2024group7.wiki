@@ -16,7 +16,7 @@
    - A valid, unique email address.
 3. Matt fills out the form and submits it.
 4. The system verifies that the username and email are unique and that the password meets the criteria.
-   - 4.1 Otherwise returns the criteria(s) that is/are not satisfying the conditions.
+   - Otherwise returns the criteria(s) that is/are not satisfying the conditions.
 5. The user can now log in using their registered credentials.
 6. Once logged in, Matt can interact with posts, create new content, and engage with other users.
 7. Matt can log out at any time.
@@ -36,8 +36,8 @@
 **Flow**:
 1. Emily navigates to her homepage and selects the option to create a post.
 2. The system provides a form where Emily can:
-   - Add a title, text, image, video, or external link (should links be allowed? **TODO** discuss later).
-   - (Optionally) add labels (or a minimum of 3 labels) such as nutrition, muscles, or exercise types.
+   - Add a title, text, image, video, or external link.
+   - Optionally add labels such as nutrition, muscles, or exercise types.
 3. Emily submits the post.
 4. The system saves the post and displays it on Emily’s personal page and relevant areas of the platform.
 5. Other registered users can view the post, like, and comment on it.
@@ -58,10 +58,10 @@
 **Flow**:
 1. John sees a post from another user he finds interesting.
 2. John clicks the option to follow the other user.
-3. The system updates John's following list and notifies him that he is now following the user.
+3. The system updates John's following list and shows him with a popup that he is now following the user.
 4. The followed user receives a notification that someone has followed them.
 5. If John finds another user’s behavior inappropriate, he can report or block the user via their profile page.
-6. The system takes appropriate action based on the report (e.g., flagging for admin review, muting, or blocking. **TODO** discuss the actions).
+6. The system takes appropriate action based on the report (e.g., flagging for administrator review, muting, or blocking).
 
 **Postcondition**: John’s social interactions (following, blocking, reporting) are recorded, and notifications are sent as needed.
 
@@ -73,15 +73,15 @@
 **Precondition**: Sarah must be logged in as a Trainer, and Matt must be logged in as a Trainee.
 
 **Background Story**:  
-**Sarah**, a 35-year-old professional trainer, has been coaching clients for over a decade, focusing on strength training and muscle building. She knows that many beginners like **Matt** struggle with understanding how to properly structure their workouts. Sarah logs into the platform and creates a comprehensive 8-week muscle-building program aimed at helping beginners train at home. Her program includes detailed exercise instructions, the number of repetitions and sets, and a focus on key muscle groups. Sarah’s goal is to reach trainees who want expert guidance without needing to go to the gym, making fitness accessible to all.
+**Sarah**, a 35-year-old professional trainer, has been coaching clients for over a decade, focusing on strength training and muscle building. She knows that many beginners like **Matt** struggle with understanding how to properly structure their workouts. Sarah logs in to the platform and creates a comprehensive 8-week muscle-building program aimed at helping beginners train at home. Her program includes detailed exercise instructions, the number of repetitions and sets, and a focus on key muscle groups. Sarah’s goal is to reach trainees who want expert guidance without needing to go to the gym, making fitness accessible to all.
 
 **Flow**:
 1. Sarah navigates to her dashboard and selects the option to create a new training program.
 2. The system provides a form where Sarah enters:
    - The title of the program.
    - Whether the program is for a group or an individual.
-   - The location categorization (e.g., home, gym, outdoor **TODO**).
-   - Exercises with the number of repetitions and sets, and the order of exercises (dragging is one option **TODO**).
+   - The location categorization (e.g., home, gym, outdoor).
+   - Specific details about exercises like number of repetitions and sets, the order of exercises.
 3. Sarah submits the program.
 4. The system saves the program and makes it available to trainees like Matt in the search results.
 5. Matt searches for training programs and finds the one created by Sarah.
