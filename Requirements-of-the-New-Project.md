@@ -60,7 +60,7 @@
 * ##### 1.1.3.7 Trainers shall be able to create training programs for Trainees to join.
 	* ###### 1.1.3.7.1 Trainers shall be able to select the program type as group or individual.
 	* ###### 1.1.3.7.2 Each program shall include location categorization, such as club, home, and outdoor.
-        * ###### 1.1.3.7.3 Users shall be able to see the specific muscles targeted in each program. 
+	* ###### 1.1.3.7.3 Users shall be able to see the specific muscles targeted in each program.
 * ##### 1.1.3.8 Trainees shall be able to join training programs created by Trainers.
 * ##### 1.1.3.9 Dieticians shall be able to create diet programs for Trainees to join.
 
