@@ -145,3 +145,28 @@
 4. Alex can view his position on the leaderboard and strive to improve his rank.
 
 **Postcondition**: The leaderboard is updated based on user activity, and streaks are rewarded.
+
+---
+
+#### **Use Case 8: Dieticians and Diet Programs**
+**Actors**: Lily (Dietician), System
+
+**Precondition**: Lily must be logged in and her role should be a Dietician.
+
+**Background Story**:  
+**Lily**, 
+
+**Flow**:
+1. Lily navigates to her dashboard and selects the option to create a new diet program.
+2. The system provides a form where Lily enters:
+   - The title of the program.
+   - The diet type categorization (e.g., low-calorie, low-fat, high-protein).
+   - The daily meal plans.
+   - Specific details about diet like timing, portion size, alternatives or substitutes for special dietary preferences.
+3. Lily submits the diet program.
+4. The system saves the diet program and makes it available to registered users like Matt in the search results.
+5. Matt searches for diet programs specifying some categories and finds the one created by Lily.
+6. Matt can bookmark the diet program to save it and access it easily later on.
+7. Matt joins the diet program, and Lily receives a notification.
+
+**Postcondition**: Matt can find relevant diet programs using the search and filtering tools and Lily can see who are following the diet program.
