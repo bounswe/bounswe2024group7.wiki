@@ -19,11 +19,9 @@
 3. The guest user fills out the form and submits it.
 4. The system verifies that the username and email are unique and that the password meets the criteria.
 4.1 Otherwise returns the criteria(s) that is/are not satisfy the conditions.
-5. The system sends an email verification link to the guest user. (TODO will not be implemented, should delete this line)
-6. The guest user clicks the verification link, completing the registration process. ( TODO will not be implemented, should delete this line)
-7. The user can now log in using their registered credentials.
-8. Once logged in, the user can browse posts, create new content, and engage with other users.
-9. The user can log out at any time.
+6. The user can now log in using their registered credentials.
+7. Once logged in, the user can interact with posts, create new content, and engage with other users.
+8. The user can log out at any time.
 
 **Postcondition**: The user is registered in the system and can log in using their credentials.
 
