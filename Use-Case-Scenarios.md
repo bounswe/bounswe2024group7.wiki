@@ -85,8 +85,9 @@
 3. Sarah submits the program.
 4. The system saves the program and makes it available to trainees like Matt in the search results.
 5. Matt searches for training programs and finds the one created by Sarah.
-6. Matt joins the program, and Sarah receives a notification.
-7. Matt can see the muscle groups targeted in the training program.
+6. Matt can bookmark the program to save it and access it easily later on.
+7. Matt joins the program, and Sarah receives a notification.
+8. Matt can see the muscle groups targeted in the training program.
 
 **Postcondition**: The program is created, and trainees like Matt can join it. Trainers and trainees can track their progress.
 
