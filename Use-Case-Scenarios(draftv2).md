@@ -18,10 +18,11 @@
    - A valid, unique email address.
 3. The guest user fills out the form and submits it.
 4. The system verifies that the username and email are unique and that the password meets the criteria.
+
 4.1 Otherwise returns the criteria(s) that is/are not satisfy the conditions.
-6. The user can now log in using their registered credentials.
-7. Once logged in, the user can interact with posts, create new content, and engage with other users.
-8. The user can log out at any time.
+5. The user can now log in using their registered credentials.
+6. Once logged in, the user can interact with posts, create new content, and engage with other users.
+7. The user can log out at any time.
 
 **Postcondition**: The user is registered in the system and can log in using their credentials.
 
