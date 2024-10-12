@@ -26,6 +26,9 @@
   * 📋 Templates
     * [Personal Wikipage Template](./Personal-Wikipage-Template)
     * [Meeting Notes Template](./Meeting-Notes-Template)
+    * [Planning Issue Template](./Planning-Issue-Template)
+    * [Coding Issue Template](./Coding-Issue-Template)
+    * [Pull Request Template](./Pull-Request-Template)
 
   * [📆 Meeting Notes](./Meeting-Notes)
     * [01/10/2024 Meeting Notes #3](./Meeting-Notes-%233)
