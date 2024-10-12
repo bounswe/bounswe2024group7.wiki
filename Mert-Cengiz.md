@@ -116,12 +116,13 @@ With an archery background, I love discovering new places with my friends, and a
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
   | Updated the New Requirements Page with New Features Added | Medium | 1.00 Hours | 1.00 Hours | [#130]() |
+  | Added the Issue Template to the Sidebar | Low | 0.15 Hours | 0.10 Hours | - |
 </details>
 <details>
 <summary>Week 3</summary>
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Initailized the Mobile Part of The Project | High | 2.00 Hours | 3.00 Hours | [#139]() |
+  | Initailized the Mobile Part of The Project | High | 2.00 Hours | 3.00 Hours | [#136]() |
   | Writing the Meeting Notes of This Week | Low | 0.30 Hours | 0.30 Hours | - |
 </details>
