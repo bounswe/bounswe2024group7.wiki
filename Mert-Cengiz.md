@@ -102,4 +102,26 @@ With an archery background, I love discovering new places with my friends, and a
 
 ## Contributions in CMPE451
 <details>
+<summary>Week 1</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Initialized the Requirements Page of the New Project | Medium | 1.00 Hours | 1.00 Hours | [#129]() |
+  | Organized and Attended a Customer Meeting with the TA | Medium | 0.30 Hours | 1.00 Hours | - |
+  | Reorganized the Wiki Pages and Sidebars as All Members Did | Low | 15.00 Minutes | 20.00 Minutes | - | 
+</details>
+<details>
+<summary>Week 2</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Updated the New Requirements Page with New Features Added | Medium | 1.00 Hours | 1.00 Hours | [#130]() |
+</details>
+<details>
+<summary>Week 3</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Initailized the Mobile Part of The Project | High | 2.00 Hours | 3.00 Hours | [#139]() |
+  | Writing the Meeting Notes of This Week | Low | 0.30 Hours | 0.30 Hours | - |
 </details>
