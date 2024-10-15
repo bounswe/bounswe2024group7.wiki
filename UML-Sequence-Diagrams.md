@@ -27,14 +27,14 @@ sequenceDiagram
     actor Joseph
     Joseph->>Interface: << enters registration information >>
     activate Interface    
-    Interface->>System: register(username, email, password)
+    Interface->>System: register(username, email, password, user_type)
     activate System
     System->>Database: verifyRegistrationConditions(username, email, password)
     activate Database
     Database-->>System: <status1>
     deactivate Database  
         alt status1 IS SUCCESS            
-            System->>Database: createUser(username, email, password)
+            System->>Database: createUser(username, email, password, user_type)
             activate Database
             Database-->>System: <status2>
             deactivate Database
@@ -84,9 +84,9 @@ sequenceDiagram
     actor Emma
     Emma->>Interface: <<creates a post >>
     activate Interface    
-    Interface->>System: createNewPost(image,label_list,description)
+    Interface->>System: createNewPost(owner,title,image,label_list,description,uri_list)
     activate System
-    System->>Database: createNewPost(user,image, label_list, description)
+    System->>Database: createNewPost(owner,title,image,label_list,description,uri_list)
     activate Database
     Database-->>System: <status1>
     deactivate Database  
@@ -149,14 +149,14 @@ sequenceDiagram
     actor David
     David->>Interface: << Likes a post >>
     activate Interface
-    Interface->>System: Like(post)
+    Interface->>System: Like(post_id)
     activate System   
-    System->>Database: incrementLike(post, username)
+    System->>Database: incrementLike(post_id, username)
     activate Database
     Database-->>System: <status>
     deactivate Database
     alt status IS SUCCESS
-        System-->>Database: addToLikedCollection(username,post)
+        System-->>Database: addToLikedCollection(username,post_id)
         System-->>Interface: successResponse << post liked >>
         Interface-->>David: << display success message >>
         actor John
@@ -178,7 +178,7 @@ sequenceDiagram
     activate Interface
     Interface->>System: createComment(content)
     activate System   
-    System->>Database: createComment(post,user,content)
+    System->>Database: createComment(post_id,username,content)
     activate Database
     Database-->>System: <status>
     deactivate Database
@@ -203,7 +203,7 @@ sequenceDiagram
     activate Interface
     Interface->>System: createCollection(name)
     activate System   
-    System->>Database: createCollection(name, user)
+    System->>Database: createCollection(name, username)
     activate Database
     Database-->>System: <status>
     deactivate Database
@@ -244,9 +244,9 @@ sequenceDiagram
     actor Hwang
     Hwang->>Interface: << attempts to add post to a collection >>
     activate Interface
-    Interface->>System: addPostToCollection(post)
+    Interface->>System: addPostToCollection(post_id)
     activate System   
-    System->>Database: insertPostToCollection(collectionId, post)
+    System->>Database: insertPostToCollection(collectionId, post_id)
     activate Database
     Database-->>System: <status>
     deactivate Database
