@@ -100,7 +100,52 @@ sequenceDiagram
         end
     deactivate Interface
  ```
-# 5 - Viewing Own Profile Sequence Diagram
+# 5 - Create Diet Sequence Program
+```mermaid
+sequenceDiagram
+    actor Charles
+    Charles->>Interface: <<creates a diet program >>
+    activate Interface    
+    Interface->>System: createNewDietProgram(dietician_name,program_name,title,list_of_nutrition,description,total_calories)
+    activate System
+    System->>Database: createDietProgram(owner_id,program_name,title,list_of_nutrition, description, total_calories)
+    activate Database
+    Database-->>System: <status1>
+    deactivate Database  
+    alt status1 IS SUCCESS
+        System-->>Interface: successResponse << program created >>
+        Interface-->>Charles: << display success message >>
+        else
+            System-->>Interface: errorResponse
+            deactivate System
+            Interface-->>Charles: << display unable to create program error >>
+        end
+    deactivate Interface
+```
+# 6 - Create Training Sequence Program
+```mermaid
+sequenceDiagram
+    actor Duvan
+    Duvan->>Interface: <<creates a training program >>
+    activate Interface    
+    Interface->>System: createNewTrainingProgram(trainer_name,title,list_of_exercises,description,training_type,name)
+    activate System
+    System->>Database: createTrainingProgram(owner_id,program_name,title,list_of_exercises,description,training_type,name)
+    activate Database
+    Database-->>System: <status1>
+    deactivate Database  
+    alt status1 IS SUCCESS
+        System-->>Interface: successResponse << program created >>
+        Interface-->>Duvan: << display success message >>
+        else
+            System-->>Interface: errorResponse
+            deactivate System
+            Interface-->>Duvan: << display unable to create program error >>
+        end
+    deactivate Interface
+```
+
+# 7 - Viewing Own Profile Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor John Doe
@@ -123,7 +168,7 @@ sequenceDiagram
     deactivate Interface
 
  ```
-# 6 - Send Notification as an Admin Sequence Diagram
+# 8 - Send Notification as an Admin Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor Frederick
@@ -143,7 +188,7 @@ sequenceDiagram
         end
     deactivate Interface
 ```
-# 7 - Like a Post Sequence Diagram
+# 9 - Like a Post Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor David
@@ -170,7 +215,7 @@ sequenceDiagram
 ```
 
 
-# 8 - Add Comment To Post Sequence Diagram
+# 10 - Add Comment To Post Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor David
@@ -195,7 +240,7 @@ sequenceDiagram
     deactivate Interface
 
 ```
-# 9 - Create New Collection Sequence Diagram 
+# 11 - Create New Collection Sequence Diagram 
 ```mermaid
 sequenceDiagram
     actor Farouq
@@ -217,7 +262,7 @@ sequenceDiagram
     end    
     deactivate Interface
 ```
-# 10 - Access the Admin Panel as an Admin
+# 12 - Access the Admin Panel as an Admin
 ```mermaid
 sequenceDiagram
     actor Victor
@@ -238,7 +283,7 @@ sequenceDiagram
     deactivate Interface
 ```
 
-# 11 - Add Post to Collection Sequence Diagram
+# 13 - Add Post to Collection Sequence Diagram
 ```mermaid
 sequenceDiagram
     actor Hwang
