@@ -9,7 +9,7 @@
   * 📝 Project
     * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project)
     * [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios)
-
+    * [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)
 
   * ✨ Team Members
     * [Abdulsamet Alan](./Abdulsamet-Alan)
