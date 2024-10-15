@@ -29,6 +29,7 @@
     * [Planning Issue Template](./Planning-Issue-Template)
     * [Coding Issue Template](./Coding-Issue-Template)
     * [Pull Request Template](./Pull-Request-Template)
+    * [Lab Report Template](./Lab-Report-Template)
 
   * [📆 Meeting Notes](./Meeting-Notes)
     * [08/10/2024 Meeting Notes #4](./Meeting-Notes-%234)
