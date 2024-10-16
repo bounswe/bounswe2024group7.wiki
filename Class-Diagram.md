@@ -15,6 +15,8 @@ classDiagram
     Administrator -- Notification
     Image -- Post
     Image -- Profile
+    Video -- Post
+    Video -- Profile
     User <|-- RegisteredUser
     RegisteredUser <|-- Trainer
     RegisteredUser <|-- Trainee
@@ -210,4 +212,8 @@ classDiagram
         +getURL()
     }
 
+   class Video {
+        -URL video
+        +getURL()
+    }
 ```
