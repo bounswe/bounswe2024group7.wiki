@@ -63,7 +63,7 @@
 * ###### 1.1.3.2.1 Trainers shall be able to create training programs for Trainees to join.
 * ###### 1.1.3.2.2 Trainers shall be able to select the program type as group or individual.
 * ###### 1.1.3.2.3 Each program shall include location categorization, such as club, home, and outdoor.
-* ###### 1.1.3.2.4 Users shall be able to see the specific muscles targeted in each program.
+* ###### 1.1.3.2.4 Users shall be able to see the specific muscles or cardio targeted in each program.
 ##### 1.1.3.3 Trainee 
 * ###### 1.1.3.3.1 Trainees shall be able to join training programs created by Trainers.
 ##### 1.1.3.4 Dietician
@@ -101,9 +101,9 @@
 ##### 1.1.8.1 Training Program
 * ###### 1.1.8.1.1 Training programs shall have one of two program types: group or individual.
 * ###### 1.1.8.1.2 Each program shall include location categorization, such as club, home and outdoor.
-* ###### 1.1.8.1.3 The specific muscles targeted in each program shall be visible to viewing users.
+* ###### 1.1.8.1.3 The specific muscles targeted in each muscle training program shall be visible to viewing users.
 * ###### 1.1.8.1.4 Training programs shall include daily exercise plans.
-* ###### 1.1.8.1.5 Each exercice information shall include reps, sets and weights lifted
+* ###### 1.1.8.1.5 Each exercice information shall include its type, reps, and sets
 
 ##### 1.1.8.2 Diet Program
 * ###### 1.1.8.2.1 Each program shall include diet type categorization, such as low-calorie, low-fat and high-protein.
@@ -131,7 +131,7 @@
 
 #### 1.2.3 Labels 
 * ##### 1.2.3.1 System shall have labels for posts and linked data cards available in search engines for filtering operations on search.
-  * ###### 1.2.3.1.1 Labels shall include types of muscles, muscle injuries, exercise types and nutritions including supplementary material.
+   * ###### 1.2.3.1.1 Labels shall include types of exercises, types of muscles, muscle injuries, exercise types and nutritions including supplementary material.
 
 #### 1.2.4 Verification
 * ##### 1.2.4.1 Post labels such as cardio, powerlifting, and fat loss shall be provided by the system.
