@@ -1,6 +1,15 @@
 # **Meeting Notes**
 
-Meeting notes of the Group 7 for the **Spring-2024**
+Meeting notes of the Group 7 for the **Spring-2024** and **Fall-2024**
+
+## **CMPE 451 Meetings**
+* [18/10/2024 Meeting Notes #6](./Meeting-Notes-%236)
+* [15/10/2024 Meeting Notes #5](./Meeting-Notes-%235)
+* [08/10/2024 Meeting Notes #4](./Meeting-Notes-%234)
+* [01/10/2024 Meeting Notes #3](./Meeting-Notes-%233)
+* [26/09/2024 Meeting Notes #2](./Meeting-Notes-%232)
+* [24/09/2024 Meeting Notes #1](./Meeting-Notes-%231)
+
 
 ## **CMPE 352 Meetings**
 * [09/05/2024 Meeting #13 Notes - Weekly](./Meeting-Notes-%2313)
