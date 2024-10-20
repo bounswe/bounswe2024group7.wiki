@@ -22,6 +22,11 @@
 7. Matt can log out at any time.
 
 **Postcondition**: Matt is registered in the system and can log in using his credentials.
+<img width="1440" alt="Desktop" src="https://github.com/user-attachments/assets/d5c35355-8cfe-4020-8acb-48df45372534">
+<img width="1440" alt="Desktop-1" src="https://github.com/user-attachments/assets/7edbc3b4-06c0-46ac-a232-9e94272e72b8">
+<img width="1440" alt="Desktop-5" src="https://github.com/user-attachments/assets/a244a596-4603-478c-8932-daa7204f02dc">
+<img width="1440" alt="Main Page Example" src="https://github.com/user-attachments/assets/bd7e9837-6abf-44de-8d64-763d4b4e1a51">
+
 
 ---
 
