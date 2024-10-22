@@ -11,6 +11,7 @@
     * [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios)
     * [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)  
     * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/UML-Sequence-Diagrams)
+    * [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Diagram)  
 
 
   * ✨ Team Members
