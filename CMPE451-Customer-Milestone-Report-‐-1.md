@@ -16,18 +16,36 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 ## 1.2) The status of deliverables
 | Deliverable | Progress | Link |
 | :---: | :---: | :---: | 
-| Communication Plan | Delivered and Completed | [Communication Plan]() |
+| Communication Plan | Delivered and Completed | [Communication Plan](https://github.com/bounswe/bounswe2024group7/wiki/Communication-Plan) |
 | Project Plan | Delivered and Completed  | [Project Plan]() |
 | UML Diagrams | Delivered and Completed  | [UML Diagrams]() |
-| Requirements | Delivered and Completed  | [Requirements]() |
-| Mock-ups and Scenarios | Delivered and Completed  | [Mock-ups]() [Scenarios]() |
-| Meeting Notes | Delivered and Completed  | [Meeting Notes]() |
-| Lab Reports | Delivered and Completed  | [Lab Reports]() |
-| Milestone Report | Delivered and Completed  | [Milestone Report]() |
+| Requirements | Delivered and Completed  | [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project) |
+| Mock-ups and Scenarios | Delivered and Completed  | [Scenarios with Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios) |
+| Meeting Notes | Delivered and Completed  | [Meeting Notes](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes) |
+| Lab Reports | Delivered and Completed  | [Lab Reports](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Notes) |
+| Milestone Report | Delivered and Completed  | [Milestone Report](https://github.com/bounswe/bounswe2024group7/wiki/CMPE451-Customer-Milestone-Report-%E2%80%90-1) |
 | Responsibility Assignment Matrix (RAM) | Delivered and Completed  | [RAM]() |
 
 ## 1.3) Requirements Addressed in this Customer Milestone
-
+- 1.1.1.1 Guest user shall be able to register with an unique username, a hard password and an unique email.
+- 1.1.1.1.1 Password must contain at least one number, symbol, uppercase and lowercase letter. Password must be at least 8 characters and at most 20 characters long.
+- 1.1.1.1.2 Username shall start with a letter and can contain uppercase, lowercase letters, numbers and underscore and dash. Username shall not end with underscore or dash. Username shall be at least 4 characters long and at most 20 characters long.
+- 1.1.1.2 User shall be able to login with their registered username and password.
+- 1.1.1.3 Logged in users shall be able to logout.
+- 1.1.3.2.1 Trainers shall be able to create training programs for Trainees to join.
+- 1.1.3.2.2 Trainers shall be able to select the program type as group or individual.
+- 1.1.3.2.3 Each program shall include location categorization, such as club, home, and outdoor.
+- 1.1.3.2.4 Users shall be able to see the specific muscles or cardio targeted in each program.
+- 1.1.3.3.1 Trainees shall be able to join training programs created by Trainers.
+- 1.1.5.1 Registered users shall be able to follow and unfollow other registered users.
+- 1.1.8.1.1 Training programs shall have one of two program types: group or individual.
+- 1.1.8.1.2 Each program shall include location categorization, such as club, home and outdoor.
+- 1.1.8.1.3 The specific muscles targeted in each muscle training program shall be visible to viewing users.
+- 1.1.8.1.4 Training programs shall include daily exercise plans.
+- 1.1.8.1.5 Each exercise information shall include its type, reps, and sets
+- 1.1.9.1 Posts that are created by users shall be visible on the feed by all the users.
+- 2.4.1 All content shall be seen in English
+- 2.4.2 Using the program shall be not difficult for everyone
 
 
 ## 1.4) Summary of Customer Feedback and Reflections
@@ -36,16 +54,17 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 
 
 # 3. The Effort Table of Members
-| # | Person | Action |
-| :---: | :---: | :---: | 
-| 1 | Asım Dağ |  |
-| 2 | Deniz Bilge Akkoç | |
-| 3 | Eren Pakelgil |  |
-| 4 | Hanaa Zaqout |  |
-| 5 | Mert Cengiz |  |
-| 6 | Mustafa Ocak | |
-| 7 | Oğuz Hekim |  |
-| 8 | Abdulsamet Alan | |
+| # | Person | Responsibilities | Main Contributions | Code Related Significant Issues | Non-Code Related Significant Issues | PRs | Additional Information |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | 
+| 1 | Abdulsamet Alan | | | | | | |
+| 2 | Asım Dağ |  | | | | | |
+| 3 | Deniz Bilge Akkoç | | | | | | |
+| 4 | Eren Pakelgil |  | | | | | |
+| 5 | Hanaa Zaqout |  | | | | | |
+| 6 | Mert Cengiz | Deciding on the Meetings and Organizing, Requirement Specification, Reviewing Diagrams, Creating a Mobile Application that Covers Requirements that Decided as a Team | Handling Requirements, Reviewing Diagrams, Inititalizing the React Native Project with Docker and Mock Data, and Adding Necessary Components to the Web Page | In the issues [#164](https://github.com/bounswe/bounswe2024group7/issues/164), [#147](https://github.com/bounswe/bounswe2024group7/issues/147), and [#136](https://github.com/bounswe/bounswe2024group7/issues/136), the initialization, Dockerization and creating with pages with mock data was performed, resulted in PRs [Mobile branch](https://github.com/bounswe/bounswe2024group7/pull/181) and [Issue#136 initialize mobile application](https://github.com/bounswe/bounswe2024group7/pull/139) and commits inside them with addition to the issue [#149](https://github.com/bounswe/bounswe2024group7/issues/149), where pages in the Web pages created, resulting in PR [Issue#149 connect web frontend and backend](https://github.com/bounswe/bounswe2024group7/pull/151) | Issues [#129](https://github.com/bounswe/bounswe2024group7/issues/129), where the Requirements page is integrated from the last project, containing all initial requirements; [#130](https://github.com/bounswe/bounswe2024group7/issues/130), where Requirements page is updated according to the meeting with the TA and the needs of the team; [#141](https://github.com/bounswe/bounswe2024group7/issues/141), where the Class Diagram is reviewed and updated by introducing a new class. | The PR [Issue#149 connect web frontend and backend](https://github.com/bounswe/bounswe2024group7/pull/151) was created and merged by Abdulsamet Alan without any conflicts. Additionally, contributed with many commits to the branches [Mobile branch](https://github.com/bounswe/bounswe2024group7/pull/181) and [Issue#136 initialize mobile application](https://github.com/bounswe/bounswe2024group7/pull/139), but mostly with the latter branch even though the former branch went faster than the other in the final stages. | In Labs, Discussed with Team Members and Made Suggestions that Resulted in Successful Diagrams and Features in the Application|
+| 7 | Mustafa Ocak | | | | | | |
+| 8 | Oğuz Hekim | | | | | | |
+
 
 # 4. Evaluation of Tools and Processes
 ## 4.1 Tools
@@ -65,3 +84,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 
 ### 4.2.2) Separation of Responsibilities
 
+# 5. The Software
+## 5.1 The Deployment 
+
+## 5.2 The `.apk` File
