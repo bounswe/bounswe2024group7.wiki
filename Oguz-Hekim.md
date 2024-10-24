@@ -17,9 +17,47 @@ I love skiing, watching football, playing video games and reading novels.
 <details>
   <summary>Week 1</summary>
 
-  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  |  |  | | | |
+  | Attended lab session | Medium | 2 hours | 2 hours | [Lab Report #1](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%231) |
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Attended lab session | Medium | 2 hours | 2 hours | [Lab Report #2](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%232) |
+</details>
+
+<details>
+  <summary>Week 3</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Updated requirements during lab hour | Medium | 2 hours | 2 hours | [Lab Report #3](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%233), [Issue#130](https://github.com/bounswe/bounswe2024group7/issues/130) |
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Created class diagram during lab hour | Medium | 2 hours | 2 hours | [Lab Report #4](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%234), [Issue#141](https://github.com/bounswe/bounswe2024group7/issues/141) |
+  | Created authorization endpoints | High | 2 hours | 2 hours | [Issue#145](https://github.com/bounswe/bounswe2024group7/issues/145), [PR#146](https://github.com/bounswe/bounswe2024group7/pull/146) |
+  | Created profile endpoints | High | 1.30 hours | 1.30 hours | [Issue#153](https://github.com/bounswe/bounswe2024group7/issues/153), [PR#154](https://github.com/bounswe/bounswe2024group7/pull/154) |
+  | Created endpoint to get random posts and refactored post related endpoints | Medium | 1 hour | 1.30 hours | [Issue#162](https://github.com/bounswe/bounswe2024group7/issues/162), [PR#165](https://github.com/bounswe/bounswe2024group7/pull/165) |
+  | Created endpoint to get posts of a specific user | Low | 30 minutes | 30 minutes | [Issue#166](https://github.com/bounswe/bounswe2024group7/issues/166), [PR#169](https://github.com/bounswe/bounswe2024group7/pull/169) |
+  | Create endpoint for getting training program for a user | Medium | 45 minutes | 45 minutes | [Issue#173](https://github.com/bounswe/bounswe2024group7/issues/173), [PR#169](https://github.com/bounswe/bounswe2024group7/pull/174) |
+  | Added validation and authentication for creating and deleting training programs | Medium | 45 minutes | 45 minutes | [PR#172](https://github.com/bounswe/bounswe2024group7/pull/172) |
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Attending the demo | Medium | 1 hours | 2 hours | [Lab Report #4](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%234), [Issue#141](https://github.com/bounswe/bounswe2024group7/issues/141) |
 </details>
 
 ## CMPE352 Contributions
