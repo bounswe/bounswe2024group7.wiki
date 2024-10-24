@@ -17,7 +17,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 | Deliverable | Progress | Link |
 | :---: | :---: | :---: | 
 | Communication Plan | Delivered and Completed | [Communication Plan](https://github.com/bounswe/bounswe2024group7/wiki/Communication-Plan) |
-| Project Plan | Delivered and Completed  | [Project Plan]() |
+| Project Plan | Delivered and Completed  | [Project Plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan) |
 | UML Diagrams | Delivered and Completed  | [UML Diagrams]() |
 | Requirements | Delivered and Completed  | [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project) |
 | Mock-ups and Scenarios | Delivered and Completed  | [Scenarios with Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios) |
