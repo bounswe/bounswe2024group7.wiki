@@ -57,7 +57,7 @@ I love skiing, watching football, playing video games and reading novels.
 
   | Task              | Effort | Estimated Time | Actual Time | Related Links |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Attending the demo | Medium | 1 hours | 2 hours | [Lab Report #4](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%234), [Issue#141](https://github.com/bounswe/bounswe2024group7/issues/141) |
+  | Attending the demo | Medium | 1 hours | 2 hours |  |
   | Creating project plan | High | 1.30 hours | 1.30 hours | [Issue#182](https://github.com/bounswe/bounswe2024group7/issues/182) |
 
 </details>
