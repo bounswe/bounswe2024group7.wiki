@@ -56,7 +56,7 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 # 3. The Effort Table of Members
 | # | Person | Responsibilities | Main Contributions | Code Related Significant Issues | Non-Code Related Significant Issues | PRs | Additional Information |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | 
-| 1 | Abdulsamet Alan | | | | | | |
+| 1 | Abdulsamet Alan | Contributed to the features and requirements of the application. Worked with other members on to decide how can we implement a requirement less coupling in the services.| Implemented the Frontend of the application and integrated Frontend and Backend. Created the final version of the dockerization and composition. Reviewed and tested the PR's. Deployed the application to the cloud service. Made the pre-release.|https://github.com/bounswe/bounswe2024group7/issues/178. https://github.com/bounswe/bounswe2024group7/issues/177. https://github.com/bounswe/bounswe2024group7/issues/176. https://github.com/bounswe/bounswe2024group7/issues/168. https://github.com/bounswe/bounswe2024group7/issues/167. https://github.com/bounswe/bounswe2024group7/issues/161. https://github.com/bounswe/bounswe2024group7/issues/158. https://github.com/bounswe/bounswe2024group7/issues/155. https://github.com/bounswe/bounswe2024group7/issues/179. These issues are related to mostly frontend and also to the infrastructure of the application. |https://github.com/bounswe/bounswe2024group7/issues/156 | I haven't create any PR's because frontend team worked together with pair programming. | |
 | 2 | Asım Dağ |  | | | | | |
 | 3 | Deniz Bilge Akkoç | | | | | | |
 | 4 | Eren Pakelgil |  | | | | | |
@@ -69,20 +69,25 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 # 4. Evaluation of Tools and Processes
 ## 4.1 Tools
 ### 4.1.1) Github
-
-### 4.1.2) Google Meet
+- Github is the platform that where every information regarding to our group and the project. All plans, researches, personal pages, templates, and the meeting notes are put on Github.
+- We have created issues for almost everything we do about the project and class. Issues and PR's mostly created with our predefined templates.
 
 ### 4.1.3) Whatsapp
+- We have discussed and communicated through Whatsapp as our main platform for our group. Since Discord is banned, our communication is held on here.
 
 ### 4.1.4) Discord
-
-### 4.1.5) Project Libre
+- We have used the Discord for the pair programming sessions, solving bugs, reviewing code, etc. Since we are doing the most of the planning on the labs, we didn't use Discord that much.
 
 
 ## 4.2 Processes
 ### 4.2.1) Team Meetings
+- Team meetings in the labs were really efficient. We have made our decisions about the project faster than before because our full focus was on the project. We created Lab reports rather than meeting notes this time as required.
+- Division of tasks were done on the weekly meetings. 
+- We didn't require any other meeting with the help of labs.
 
 ### 4.2.2) Separation of Responsibilities
+- We distributed responsibilities to people according to their interests and skills on the subject. Experienced members of the group were the leads on the different parts of the project.
+- Each responsibility required an issue related to it. We have set deadlines for the responsibilities on the weekly lab sessions.
 
 # 5. The Software
 ## 5.1 The Deployment 
