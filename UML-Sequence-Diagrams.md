@@ -362,5 +362,33 @@ sequenceDiagram
     end
     deactivate System
     deactivate Interface
+```
+# 16 - Submit Daily Progress to Leaderboard Sequence Diagram
+```mermaid
+sequenceDiagram
+    actor Dina
+    Dina->>Interface: << submits daily progress >>
+    activate Interface
+    Interface->>System: submitProgress(training_program_id, time_duration, checklist)
+    activate System
+    System->>Database: registerDailyProgress(user_id, training_program_id, time_duration, checklist)
+    activate Database
+    Database-->>System: <status, updated_points, updated_streak>
+    deactivate Database
+    
+    alt status IS SUCCESS
+        System-->>Interface: successResponse << progress submitted >>
+        Interface->>System: updateLeaderboard(user_id, updated_points, updated_streak)
+        activate System
+        System->>Database: updateLeaderboardEntry(user_id, updated_points, updated_streak)
+        deactivate System
+        Interface-->>Dina: << display updated leaderboard >>
+    else status IS FAILURE
+        System-->>Interface: errorResponse << submission failed >>
+        Interface-->>Dina: << display submission error >>
+    end
+    
+    deactivate System
+    deactivate Interface
 
 ```
