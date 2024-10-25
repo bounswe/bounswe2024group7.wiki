@@ -4,7 +4,6 @@
     * [Project Plan](./Project-Plan)
     * [Communication Plan](./Communication-Plan)
     * [Issue Contribution Plan](./Issue-Completion-&-Contribution-Guidelines)
-    * [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM))
 
   * 📝 Project
     * [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project)
@@ -60,6 +59,7 @@
     * [SPARQL Semantic Queries Tutorial](./SPARQL-Semantic-Queries-Tutorial)
     * [Linked Data Tutorial](./Linked-Data-Tutorial)
     * [Wikidata](./Wikidata)
+    * [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM))
 
 * 📝 Project
     * [Class Diagram](./Class-Diagram)
