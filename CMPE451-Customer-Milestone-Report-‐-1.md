@@ -12,7 +12,18 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 
 # 1. Executive Summary
 ## 1.1) Summary of Project and Any Changes That are Planned for Moving Forward
+The Fitness Facts (FitFact) project is a fitness platform designed to connect people who want to improve their health and wellness. It’s a web and mobile app where users can follow fitness and diet programs, share progress, and connect with trainers and dieticians. The app also helps users track their fitness journey with progress graphs and leaderboards for streaks where users can see how many days in a row they have followed a program.
 
+The platform supports four types of users:
+
+- Guest users can only view forum posts and programs without interacting.
+- Trainees are regular users who can join programs, track their progress, and compete with others on a leaderboard for completing workout streaks.
+- Trainers are experts who create workout programs, share fitness posts, and interact with trainees.
+- Dieticians provide diet programs to help users with healthy eating and nutrition.
+
+For the first milestone, we successfully set up the project, allowing users and trainers to create posts, trainers to add programs, and created profile pages for all users. We plan to add a progress map that users can see their progress day by day and complete more features outlined in the requirements.
+
+Our goal is to create a space where people can easily access fitness and diet plans, connect with professionals, and track their fitness journey in an encouraging and social way.
 
 ## 1.2) The status of deliverables
 | Deliverable | Progress | Link |
