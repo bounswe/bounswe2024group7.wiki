@@ -84,6 +84,7 @@
 * ##### 1.1.5.3 User shall be able to comment on posts.
 * ##### 1.1.5.4 User shall be able to like the comments and posts.
 * ##### 1.1.5.5 Users shall be able to save user posts to their personal profiles.
+* ##### 1.1.5.6 Users shall be able to view the diet and training programs they have joined on their personal profiles.
 
 #### 1.1.6 Personal Page
 * ##### 1.1.6.1 Users shall have a personal page that shows their posts, comments they have made on other posts.
