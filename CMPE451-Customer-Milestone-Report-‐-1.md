@@ -55,8 +55,11 @@ The meeting with the customers obviously helped the team realize the strengths a
 - Customers did not interested in login, sign-up, and creating a training program features, which is expected. It is natural that customers do not pay attention to the features existing in almost any software application, but instead, they look for specific features that separates our application from an ordinary application.
 - Customers appreciated the motivation of the application; from their expressions, it is not wrong to say that they found the problem interesting and believe this application may be useful in real life. The team also believes that the problem is worth to develop a solution and make effort on that.
 - Customers were surprised as in the presentation in the customer meeting, the application was presented from the local device, instead of the deployed address. Their reaction was quite normal; however, due to some technical problems, it became a necessity.
+- Customers were expecting different user roles be available within the application; as it was already included, they could said to be satisfied.
 ### 1.4.2) Customer Feedback
-- 
+- Customers suggested that the application shall include a tracking system. They probabably believe that one of the main purposes of the forum would be the tracking mechanism. The suggestion of the team was using the streak and labeling systems that going to be added to the forum dynamically (Labeling was static in the customer meeting). 
+- Customers recommended that information for different exercises, such as good to do / bad to do in that example shall be available to the trainees wishing to select and do that training type. This recommendation was evaluated by the team and decided to put this feaure to the forum.
+- Customers were confused about the recording mechanism of exercises within the application. As the team, we suggested both the progress bar where Trainees shall be able to follow their progress, and sending posts related to that specific exercise as recording mechanism; as well as the success and streak mechanism, which are asked to the team again by the customers, and explained in detail.
 
 # 2. Evaluation of the Status of the Deliverables
 
