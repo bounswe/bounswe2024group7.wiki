@@ -74,6 +74,22 @@ The meeting with the customers obviously helped the team realize the strengths a
 
 # 2. Evaluation of the Status of the Deliverables
 
+- **Communication Plan**: The initial plan was set during the first lab of the semester, where we chose a fixed day for weekly meetings. However, the demands of the project led to more frequent sessions than anticipated. Discord was initially our main platform for discussions, but due to unforeseen restrictions affecting some team members, we switched primarily to WhatsApp to ensure smooth communication.
+
+- **Project Plan**: We utilized GitHub's project management tools, which made planning more organized and transparent. Features like "To-Do," "In Progress," and issue tracking allowed us to track tasks and pull requests effectively. This setup provided a clear overview of the project's progression and responsibilities.
+
+- **UML Diagrams**: We began drafting UML diagrams after the third lab meeting, intentionally designing them before coding to clarify our implementation approach. Some adjustments were made after initial implementation to reflect changes in the project structure, keeping the diagrams accurate and aligned with our codebase.
+
+- **Requirements**: Requirements were discussed and defined in the third lab session, where we reviewed last year’s designs and identified areas for improvement. This collaborative discussion, concluding with feedback from the TA, helped us establish clear, realistic requirements for this year's project.
+
+- **Mockups and Scenarios**: Mockups and scenarios were essential to our design process, allowing us to draw from real-world situations. By defining scenarios early, we could design and refine features that transformed abstract ideas into concrete, actionable items for the implementation phase.
+
+- **Meeting Notes**: We took notes at every meeting, which helped us track discussions, decisions, and actions taken. These notes served as a valuable reference, making it easy to revisit ideas and details, which supported both our project tracking and design consistency.
+
+- **Lab Reports**: While similar to meeting notes, lab reports were more formal and included summaries of authoritative decisions, which required extra attention and precision. Since these reports were shared with TAs and instructors, we aimed for thoroughness and accuracy.
+
+- **RAM (Responsibility Assignment Matrix)**: The RAM allowed us to track individual contributions, giving a clear view of task distribution across the team. This provided a helpful perspective on the overall project workload and task ownership, ensuring a balanced distribution and accountability. 
+
 
 # 3. The Effort Table of Members
 | # | Person | Responsibilities | Main Contributions | Code Related Significant Issues | Non-Code Related Significant Issues | PRs | Additional Information |
