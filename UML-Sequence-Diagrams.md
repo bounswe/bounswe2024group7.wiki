@@ -305,3 +305,52 @@ sequenceDiagram
     end    
     deactivate Interface
 ```
+# 14 - Join Diet Program Sequence Diagram
+```mermaid
+sequenceDiagram
+actor Zeynap
+    Zeynap->>Interface: << joins a diet program >>
+    activate Interface    
+    Interface->>System: joinDietProgram(diet_program_id, profile_id)
+    activate System
+    System->>Database: insertProfileToDietProgram(diet_program_id, profile_id)
+    activate Database
+    Database-->>System: <status>
+    deactivate Database  
+    
+    alt status IS SUCCESS
+        System-->>Interface: successResponse << joined the diet program successfully >>
+        Interface-->>Zeynap: << display success message >>
+        Interface->>ProfilePage: << update diet program list >>
+    else
+        System-->>Interface: errorResponse << unable to join the diet program >>
+        Interface-->>Zeynap: << display error message >>
+    end
+    deactivate System
+    deactivate Interface
+```
+# 15 - Join Training Program Sequence Diagram
+```mermaid
+sequenceDiagram
+    actor Ali
+    Ali->>Interface: << joins a training program >>
+    activate Interface    
+    Interface->>System: joinTrainingProgram(training_program_id, profile_id)
+    activate System
+    System->>Database: insertProfileToTrainingProgram(training_program_id, profile_id)
+    activate Database
+    Database-->>System: <status>
+    deactivate Database  
+    
+    alt status IS SUCCESS
+        System-->>Interface: successResponse << joined the training program successfully >>
+        Interface-->>Ali: << display success message >>
+        Interface->>ProfilePage: << update training program list >>
+    else
+        System-->>Interface: errorResponse << unable to join the training program >>
+        Interface-->>Ali: << display error message >>
+    end
+    deactivate System
+    deactivate Interface
+
+```
