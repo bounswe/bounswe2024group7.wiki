@@ -1,6 +1,6 @@
 # Definitions
 
-- **Development team:** Abdulsamet Alan, Asım Dağ, Deniz Bilge Akkoç, Eren Pakergil, Hanaa Zaqout, Mert Cengiz, Mustafa Ocak, Mustafa Oğuz Hekim
+- **Development team:** Abdulsamet Alan, Asım Dağ, Deniz Bilge Akkoç, Eren Pakelgil, Hanaa Zaqout, Mert Cengiz, Mustafa Ocak, Mustafa Oğuz Hekim
 - **Team members:** Every person in the project development team. 
 - **Any team member:** Any one person in the project development team.
 - **Instructors:** Suzan Üsküdarlı, Salih Furkan Akkurt, Kutay Aslantaş, Deniz Barak Aksoy
