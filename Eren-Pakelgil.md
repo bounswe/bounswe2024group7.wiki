@@ -14,7 +14,7 @@ I like playing chess, watching crime fiction and football, listening to rock mus
 - [GitHub](https://github.com/erenpakelgil)
 - [LinkedIn](https://www.linkedin.com/in/eren-pakelgil-100a29250/)
 
-## Contributions
+## CMPE352 Contributions
 <details>
   <summary>Week 1</summary>
 
@@ -60,4 +60,39 @@ I like playing chess, watching crime fiction and football, listening to rock mus
   | Rendered Results in PostCard for Mobile | Medium | 90 mins | 100 mins | [#104](https://github.com/bounswe/bounswe2024group7/issues/104) |
   | Created Tab Navigator for Mobile | Hard | 120 mins | 150 mins | [#105](https://github.com/bounswe/bounswe2024group7/pull/105) |
   | Created Release | Medium | 20 mins | 25 mins | [Link](https://github.com/bounswe/bounswe2024group7/releases/tag/v0.3) |
+</details>
+
+## CMPE451 Contributions
+<details>
+  <summary>Week 1</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+| Edited personal wikipage | Low | 3 mins | 2 mins |  |
+| Updated communication plan | Low | 15 mins | 13 mins | - |
+| Attended customer meeting with TA | Medium | 30 mins | 60 mins | - |
+| Prepare customer meeting notes | Medium | 25 mins | 25 mins | - |
+</details>
+<details>
+  <summary>Week 2</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+| Created requirements | Medium | 60 mins | 90 mins | [#130](https://github.com/bounswe/bounswe2024group7/issues/130) |
+</details>
+<details>
+  <summary>Week 3</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+| Initialized mobile app | High | 120 mins | 180 mins | [#136](https://github.com/bounswe/bounswe2024group7/issues/136) |
+| Created sequence diagrams | Medium | 90 mins | 105 mins | [#140](https://github.com/bounswe/bounswe2024group7/issues/140) |
+</details>
+
+<summary>Week 4</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+| Run and make the mobile app working on emulator | Medium | 60 mins | 90 mins | [#147](https://github.com/bounswe/bounswe2024group7/issues/136) |
+| Added components to mobile app | High | 240 mins | 300 mins | [#164](https://github.com/bounswe/bounswe2024group7/issues/164) |
 </details>
