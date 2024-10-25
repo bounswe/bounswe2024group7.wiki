@@ -56,27 +56,37 @@ sequenceDiagram
 # 3 - Search Sequence Diagram
 ```mermaid
 sequenceDiagram
-    actor Samuel Osayi
-    Samuel Osayi->>Interface: << search for a query >>
+    actor Hussein
+    Hussein->>Interface: << searches for fitness material >>
     activate Interface
     Interface->>System: search(query)
     activate System
-    System->>Wikidata API: apiRequest(query)
-    activate Wikidata API
-    Wikidata API -->> System: <status, responseObject>
-    deactivate Wikidata API
-    alt status IS 2xx
-        activate System
-        System-->>System: buildWikidataResult(responseObject)
-        deactivate System
-        System-->>Interface: WikidataResult 
-        Interface-->>Samuel Osayi: << display search result>>   
-    else
-        System-->>Interface: errorResponse
-        Interface-->>Samuel Osayi: << display search error>>
-        deactivate System
+
+    alt query is "exercise type"
+        System->>Database: searchExerciseByName(query)
+        activate Database
+        Database-->>System: <status, exercisePage>
+        deactivate Database
+        System-->>Interface: exercisePage << display exercise page >>
+    else query is "nutrition"
+        System->>Database: searchNutritionByName(query)
+        activate Database
+        Database-->>System: <status, nutritionPage>
+        deactivate Database
+        System-->>Interface: nutritionPage << display nutrition page >>
+    else query is "muscle"
+        System->>Database: searchMuscleByName(query)
+        activate Database
+        Database-->>System: <status, muscleInfoList>
+        deactivate Database
+        System-->>Interface: muscleInfoList << display muscle information list >>
     end
+
+    Interface-->>Hussein: << display search results >>
+
+    deactivate System
     deactivate Interface
+
  ```
 # 4 - Create Post Sequence Diagram 
 ```mermaid
