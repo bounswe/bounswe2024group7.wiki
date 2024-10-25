@@ -29,27 +29,27 @@
 | Contribute & Update User Scenarios  |⬜|🟨|⬜|⬜|⬜|⬜|🟥|⬜|
 | Create Mockups  |🟥|⬜|⬜|⬜|⬜|⬜|⬜|⬜|
 | Initialize Web App |🟥|⬜|🟨|⬜|⬜|⬜|⬜|⬜|
-| Initialize API  |⬜|⬜|⬜|⬜|🟥|⬜|🟥|🟥|
-| Initialize DB  |⬜|⬜|⬜|⬜|🟥|⬜|🟥|🟥|
+| Initialize API  |🟨|⬜|⬜|⬜|🟥|⬜|🟥|🟥|
+| Initialize DB  |🟨|⬜|⬜|⬜|🟥|⬜|🟥|🟥|
 | Initialize Mobile App  |⬜|⬜|⬜|🟥|⬜|🟥|⬜|⬜|
-| Dockerize DB  |⬜|⬜|⬜|⬜|🟨|⬜|🟨|🟨|
-| Dockerize API  |⬜|⬜|⬜|⬜|🟩|⬜|🟥|🟨|
+| Dockerize DB  |🟨|⬜|⬜|⬜|🟨|⬜|🟨|🟨|
+| Dockerize API  |🟨|⬜|⬜|⬜|🟩|⬜|🟥|🟨|
 | Create Sequence Diagrams  |⬜|⬜|🟨|🟥|⬜|⬜|⬜|⬜|
 | Create Class Diagram  |⬜|⬜|⬜|⬜|⬜|🟥|⬜|🟥|
 | Create Use Case Diagram  |⬜|🟩|⬜|⬜|⬜|⬜|🟥|⬜|
 | Deploy app  |🟥|⬜|⬜|⬜|⬜|⬜|⬜|⬜|
 | Create lab report template |⬜|⬜|🟥|⬜|⬜|⬜|⬜|⬜|
-| Create authorization endpoints (register, login, logout)  |⬜|⬜|⬜|⬜|⬜|⬜|⬜|🟥|
+| Create authorization endpoints (register, login, logout)  |🟨|⬜|⬜|⬜|⬜|⬜|⬜|🟥|
 | Connect Frontend to Backend  |🟥|⬜|⬜|🟨|⬜|🟨|⬜|⬜|
 | Dockerize Mobile  |⬜|⬜|⬜|🟨|⬜|🟥|⬜|⬜|
-| Create profile page for Mobile  |⬜|🟩|⬜|🟥|⬜|🟩|⬜|⬜|
+| Create profile page for Mobile  |🟨|🟩|⬜|🟥|⬜|🟩|⬜|⬜|
 | Create feed page for Mobile  |⬜|🟩|⬜|🟥|⬜|🟩|⬜|⬜|
 | Create profile endpoints  |⬜|⬜|⬜|⬜|⬜|⬜|⬜|🟥|
 | Prepare mock data for presentation  |🟩|🟥|⬜|⬜|⬜|⬜|⬜|🟨|
-| Create get post endpoints  |⬜|⬜|⬜|⬜|⬜|⬜|⬜|🟥|
+| Create get post endpoints  |🟩|⬜|⬜|⬜|⬜|⬜|⬜|🟥|
 | Create create & join program endpoints  |🟩|⬜|⬜|⬜|⬜|⬜|🟥|⬜|
 | Create create post endpoint with tags  |🟩|⬜|⬜|⬜|⬜|⬜|🟥|⬜|
-| Create post & program components for Mobile  |⬜|🟩|⬜|🟥|⬜|🟩|⬜|⬜|
+| Create post & program components for Mobile  |🟨|🟩|⬜|🟥|⬜|🟩|⬜|⬜|
 | Create Web register & login pages  |🟥|⬜|⬜|⬜|⬜|⬜|⬜|⬜|
 | Create Web profile pages  |🟨|⬜|🟥|⬜|⬜|⬜|⬜|⬜|
 | Add Web follow & unfollow functionality  |🟥|⬜|⬜|⬜|⬜|⬜|⬜|⬜|
@@ -58,10 +58,3 @@
 | Create Project Plan  |⬜|⬜|⬜|⬜|⬜|⬜|⬜|🟥|
 | Create RAM  |⬜|⬜|⬜|🟥|⬜|⬜|⬜|⬜|
 | Prepare CM1 Report  |🟥|🟥|🟨|🟨|🟨|🟥|🟥|🟨|
-
-
-
-
-
-
-
