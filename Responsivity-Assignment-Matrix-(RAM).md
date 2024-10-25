@@ -1,4 +1,4 @@
-# Responsivity Assignment Matrix of CMPE 352 Group 7 
+# Responsivity Assignment Matrix of CMPE451 Group 7 
 
 ## Glossary
 
