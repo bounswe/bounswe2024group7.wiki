@@ -1,6 +1,7 @@
 
 # Introduction
 This is the first milestone report of the Group 7 of bounswe2024. This group of CMPE451 Project Development in Software Engineering Course intends to build a software called Fitness Fact which brings people wishing to dive into the fitness world with professional trainers and dieticians. The contributed members of this project are: 
+- [Abdulsamet Alan](./Abdulsamet-Alan)
 - [Asım Dağ](./Asım-Dağ)
 - [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
 - [Eren Pakelgil](./Eren-Pakelgil)
@@ -8,7 +9,6 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 - [Mert Cengiz](./Mert-Cengiz)
 - [Mustafa Ocak](./Mustafa-Ocak)
 - [Oğuz Hekim](./Oguz-Hekim)
-- [Abdulsamet Alan](./Abdulsamet-Alan)
 
 # 1. Executive Summary
 ## 1.1) Summary of Project and Any Changes That are Planned for Moving Forward
@@ -50,6 +50,13 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 
 
 ## 1.4) Summary of Customer Feedback and Reflections
+The meeting with the customers obviously helped the team realize the strengths and weaknesses of both the team itself and the application developed by the feedback they gave and the reflections and reactions they expressed. They could be listed as below:
+### 1.4.1) Customer Reflections and Reactions
+- Customers did not interested in login, sign-up, and creating a training program features, which is expected. It is natural that customers do not pay attention to the features existing in almost any software application, but instead, they look for specific features that separates our application from an ordinary application.
+- Customers appreciated the motivation of the application; from their expressions, it is not wrong to say that they found the problem interesting and believe this application may be useful in real life. The team also believes that the problem is worth to develop a solution and make effort on that.
+- Customers were surprised as in the presentation in the customer meeting, the application was presented from the local device, instead of the deployed address. Their reaction was quite normal; however, due to some technical problems, it became a necessity.
+### 1.4.2) Customer Feedback
+- 
 
 # 2. Evaluation of the Status of the Deliverables
 
@@ -76,9 +83,9 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 ### 4.1.3) Whatsapp
 - We have discussed and communicated through Whatsapp as our main platform for our group. Since Discord is banned, our communication is held on here.
 
-### 4.1.4) Discord
-- We have used the Discord for the pair programming sessions, solving bugs, reviewing code, etc. Since we are doing the most of the planning on the labs, we didn't use Discord that much.
-
+### 4.1.4) Discord/Google Meet
+- We have used the Discord/Google Meet for the pair programming sessions, solving bugs, reviewing code, etc. Since we are doing the most of the planning on the labs, we didn't use Discord/Google Meet that much.
+- We preferred Google Meet instead of Discord for the pair programming sessions, solving bugs, reviewing code, etc. after the unfortunate ban on Discord in Türkiye.
 
 ## 4.2 Processes
 ### 4.2.1) Team Meetings
@@ -91,6 +98,4 @@ This is the first milestone report of the Group 7 of bounswe2024. This group of 
 - Each responsibility required an issue related to it. We have set deadlines for the responsibilities on the weekly lab sessions.
 
 # 5. The Software
-## 5.1 The Deployment 
-
-## 5.2 The `.apk` File
+The deployed pre-release including the related `.apk` file is [available](https://github.com/bounswe/bounswe2024group7/releases/tag/customer-milestone-1) in GitHub from the website http://144.126.246.157:3000/
