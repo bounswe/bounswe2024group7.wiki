@@ -85,6 +85,7 @@
 * ##### 1.1.5.4 User shall be able to like the comments and posts.
 * ##### 1.1.5.5 Users shall be able to save user posts to their personal profiles.
 * ##### 1.1.5.6 Users shall be able to view the diet and training programs they have joined on their personal profiles.
+* ##### 1.1.5.7 Users shall be able to submit their daily progress within the program they have registered in by providing a checklist of completed items and the time spent on the exercises.
 
 #### 1.1.6 Personal Page
 * ##### 1.1.6.1 Users shall have a personal page that shows their posts, comments they have made on other posts.
@@ -97,7 +98,7 @@
 * ##### 1.1.7.1 Each type of users shall be able to see their separate leaderboards based on collected points.
 * ##### 1.1.7.2 Limited with one program per day, trainers and trainees shall be gain streak as they perform training.
 * ##### 1.1.7.3 Daily challenges shall be available to earn additional points.
-
+* ##### 1.1.7.4 Users should be able to view a detailed progress history that shows their commitment to completing exercises on a daily basis over the past month or within a chosen time period.
 #### 1.1.8 Program
 ##### 1.1.8.1 Training Program
 * ###### 1.1.8.1.1 Training programs shall have one of two program types: group or individual.
