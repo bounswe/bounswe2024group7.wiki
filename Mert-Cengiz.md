@@ -126,3 +126,13 @@ With an archery background, I love discovering new places with my friends, and a
   | Initailized the Mobile Part of The Project | High | 2.00 Hours | 3.00 Hours | [#136]() |
   | Writing the Meeting Notes of This Week | Low | 0.30 Hours | 0.30 Hours | - |
 </details>
+<details>
+<summary>Week 4</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Creating the Pages in the Website | High | 2.00 Hours | 3.30 Hours | [#149]() |
+  | Dockerizing the Mobile Application and Creating Mock Data on It | Medium | 1.00 Hours | 0.30 Hours | [#164]() |
+  | Initializing and Filling Necessary Parts in the Customer Milestone Report - 1 | Medium | 1.00 Hours | 2.30 Hours | - |
+  | Preparing or Contributing Three PRs For the Application, [139](https://github.com/bounswe/bounswe2024group7/pull/139), [151](https://github.com/bounswe/bounswe2024group7/pull/151), and [181](https://github.com/bounswe/bounswe2024group7/pull/181) | High | 3.30 Hours | 6.00 Hours | [#147](), [#149](), [#164]() |
+</details>
