@@ -11,6 +11,7 @@
     * [Class Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Class-Diagram)  
     * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/UML-Sequence-Diagrams)
     * [Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Diagram)  
+    * [User Stories](https://github.com/bounswe/bounswe2024group7/wiki/User-Stories)
 
   * 📝 Customer Milestone Reports
      * [Customer Milestone Report - 1](https://github.com/bounswe/bounswe2024group7/wiki/CMPE451-Customer-Milestone-Report-%E2%80%90-1)
