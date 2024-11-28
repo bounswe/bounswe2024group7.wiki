@@ -62,6 +62,31 @@ I love skiing, watching football, playing video games and reading novels.
 
 </details>
 
+<details>
+  <summary>Week 8</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Getting exercises from an external API and changing the model structures according to that | High | 2 hours | 3 hours | [Issue#190](https://github.com/bounswe/bounswe2024group7/issues/190), [PR#191](https://github.com/bounswe/bounswe2024group7/pull/191) |
+  | Creating user stories during the lab hour | Medium | 2 hours | 2 hours | [Issue#189](https://github.com/bounswe/bounswe2024group7/issues/189), [User Stories](https://github.com/bounswe/bounswe2024group7/wiki/User-Stories) |
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Implementing feature to share training program in posts | Medium | 1 hour | 1 hour | [Issue#203](https://github.com/bounswe/bounswe2024group7/issues/203), [PR#207](https://github.com/bounswe/bounswe2024group7/pull/207) |
+  | Implementing tracking mechanism for training programs | High | 2 hours | 3.5 hours | [Issue#204](https://github.com/bounswe/bounswe2024group7/issues/204), [PR#211](https://github.com/bounswe/bounswe2024group7/pull/211) |
+  | Refactoring training program endpoints to add response body to post requests | Medium | 1 hour | 1 hour | [PR#221](https://github.com/bounswe/bounswe2024group7/pull/221) |
+  | Adding optional image url field to posts | Low | 30 minutes | 30 minutes | [PR#222](https://github.com/bounswe/bounswe2024group7/pull/222) |
+  | Implementing unit test for authentication service | Medium | 1 hour | 1.5 hour | [Issue#226](https://github.com/bounswe/bounswe2024group7/issues/226), [PR#227](https://github.com/bounswe/bounswe2024group7/pull/227) |
+  | Refactoring training program endpoints to check ongoing program based on request from frontend | Medium | 1 hour | 1 hour | [PR#228](https://github.com/bounswe/bounswe2024group7/pull/228) |
+
+
+</details>
+
 ## CMPE352 Contributions
 <details>
   <summary>Week 1</summary>
