@@ -348,26 +348,34 @@ I also edited the Standard part of the report and in backend we worked together 
 ### 2.3.7 Additional Information
 
 ## 2.4 Eren Pakelgil
-### 2.6.1 Responsibilites
+### 2.4.1 Responsibilites
 - Implementing requirements in the mobile application
 - Connecting mobile with backend
 
-### 2.6.2 Main Contibutions
+### 2.4.2 Main Contibutions
 - Created user&post requests and local storage for states
 - Added necessary components/pages to mobile app
 - Tested and debugged code updates in mobile using Android Studio emulator
 
-### 2.6.3 API Contributions
+### 2.4.3 API Contributions
+- **POST api/user/{username}/follow**  
+**Example Call:**   ```const response = await apiInstance(sessionToken).post(`api/user/mockusername1111/follow`, {})```  
+**Example Response: ```You already follow this user```**   
+**Context:** Following a user
 
-### 2.6.4 Code-Related Significant Issues
+- **POST auth/login**  
+**Example Call:** ```const response = await apiInstance().post("auth/login",{mockusername1111,mockpassword})```  
+**Example Response:** ```{"sessionToken":"ca08d57c-cb08-432b-ab32-ccea536d264a","role":"TRAINEE","username":"mockusername1111","email":"mockemail@gmail.com"}```  
+**Context:** Send entered username and password to login endpoint for user validation
+### 2.4.4 Code-Related Significant Issues
 - [#186: Similarize the Mobile App with Web](https://github.com/bounswe/bounswe2024group7/issues/186)
 - [#195: Connect the Mobile Application to the Server Side](https://github.com/bounswe/bounswe2024group7/issues/195)
 - [#206: Create Diet Page](https://github.com/bounswe/bounswe2024group7/issues/206)
 - [#219: Update PostDetail and ProgramDetail components](https://github.com/bounswe/bounswe2024group7/issues/219)
 - [#220: Add ProgressTracker and ProgramProgress Pages To Mobile](https://github.com/bounswe/bounswe2024group7/issues/220)
 - [#245: Connecting Feed and Profile with Backend](https://github.com/bounswe/bounswe2024group7/issues/245)
-### 2.6.5 Management-Related Significant Issues
-### 2.6.6 Pull Requests
+### 2.4.5 Management-Related Significant Issues
+### 2.4.6 Pull Requests
 - [#187: Similarizing the Mobile Application With the Web Application](https://github.com/bounswe/bounswe2024group7/pull/187)
 - [#194: Added Search Feature to the Mobile Application](https://github.com/bounswe/bounswe2024group7/pull/194)
 - [#200: Adding Endpoints, Unit Tests, and Diet/Dietician Page](https://github.com/bounswe/bounswe2024group7/pull/200)
@@ -375,7 +383,8 @@ I also edited the Standard part of the report and in backend we worked together 
 - [#250: Bugs in the Mobile Application are Fixed and the Application Updated](https://github.com/bounswe/bounswe2024group7/pull/250): There was no confict. Bugs related with the mobile application in the previous PR were detected and resolved.
 - [#251: Added follow and unfollow functionality that is responsive for user profiles](https://github.com/bounswe/bounswe2024group7/pull/251): There was no confict. Made follow button responsive. Sent request to post follow endpoint when follow button is clicked and delete follow endpoint when followed button is clicked in user profile page. Made use of user following data while determining the state of the follow button when page is initially rendered.
 
-### 2.6.7 Additional Information
+### 2.4.7 Additional Information
+
 
 ## 2.5 Hanaa Zaqout
 
