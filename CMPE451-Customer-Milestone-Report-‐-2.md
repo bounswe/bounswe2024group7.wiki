@@ -394,13 +394,58 @@ I also edited the Standard part of the report and in backend we worked together 
 Trying to run Android Studio was too hard as many different problems happened both in building the mobile application and running the Android emulator phases. Too much time was wasted into it, unfortunately. As a consequence, the mobile part experienced a slower progress than the other parts.
 
 ## 2.7 Mustafa Ocak
-### 2.7.1 Responsibilites
-### 2.7.2 Main Contibutions
-### 2.7.3 API Contributions
-### 2.7.4 Code-Related Significant Issues
-### 2.7.5 Management-Related Significant Issues
-### 2.7.6 Pull Requests
-### 2.7.7 Additional Information
+### **2.7.1 Responsibilities**  
+- Implemented and enhanced backend functionality for search and tagging in the application.
+- Designed and managed the database schema for tag and search related entities, generate mock data for them.
+- Set up CI/CD pipelines for streamlined deployment and ensured reliability in Kubernetes-based environments.
+
+---
+
+### **2.7.2 Main Contributions**  
+- Enabled keyword-based search functionality across exercises, posts, and training programs.
+- Developed a new endpoins to retrieve all available tags for better client-side functionality.
+- Generated mock data for testing and development purposes, ensuring robustness in the application.
+
+---
+
+### **2.7.3 API Contributions**  
+1. **Search Endpoint:**
+   - **`/api/search`**: Allows keyword-based search across multiple entities like exercises, posts, and training programs.
+   - Supports both single and multi-word queries with flexible whitespace handling.
+
+2. **Tags Retrieval Endpoint:**
+   - **`GET /api/tags`**: Provides all tags available in the system for tagging features in exercises, posts, and programs.
+
+---
+
+### **2.7.4 Code-Related Significant Issues**  
+
+- [Issue#255](https://github.com/bounswe/bounswe2024group7/issues/255): Insert Mock Data for Posts and Tags  
+  Generated 50+ fitness-related posts and 150+ unique tags for testing and UI scenarios.
+
+- [Issue#254](https://github.com/bounswe/bounswe2024group7/issues/254): Add Unit and Integration Tests for `/search` Endpoint and Tag Retrieval Service  
+  Developed unit and integration tests to validate `/search` and `GET /api/tags` endpoints, ensuring accurate functionality and robust query handling.
+
+- [Issue#201](https://github.com/bounswe/bounswe2024group7/issues/201): Implement/Enhance Search Functionality  
+  Enhanced search logic to support multi-word queries, whitespace handling, and advanced filtering, improving usability and accuracy.
+
+---
+
+### **2.7.5 Management-Related Significant Issues**  
+
+- [Issue#199](https://github.com/bounswe/bounswe2024group7/issues/199): Set up Kubernetes Cluster in Digital Ocean Droplet  
+  Configured Kubernetes clusters for reliable deployments, integrated with CI/CD pipelines for streamlined operations.
+
+- [Issue#198](https://github.com/bounswe/bounswe2024group7/issues/198): Change Deployment Platform from GCP to Digital Ocean  
+  Migrated deployment from GCP to DigitalOcean to optimize costs and decrease latency.
+
+- [Issue#188](https://github.com/bounswe/bounswe2024group7/issues/188): Migrate Deployment from Digital Ocean to GCP but revert it later since GCP cause latency.
+---
+
+### **2.7.6 Pull Requests**  
+- [PR#224](https://github.com/bounswe/bounswe2024group7/pull/224): Created `GET /api/tags` endpoint for retrieving all tags, Managed mock data generation scripts to streamline local development and testing.
+- [PR#223](https://github.com/bounswe/bounswe2024group7/pull/223): Added `/search` endpoint to `SearchController`, enabling keyword-based search.
+
 
 ## 2.8 Oğuz Hekim
 ### 2.8.1 Responsibilites
