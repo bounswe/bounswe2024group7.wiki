@@ -322,12 +322,29 @@ There were 5 new endpoints I implemented:
 I also edited the Standard part of the report and in backend we worked together in most of the part before deploy. Since some of the features were urgent, I included the unit tests issue in here but didnt merged into the release yet. It will be avaliable in next milestone.
 
 ## 2.3 Deniz Bilge Akkoç
-### 2.3.1 Responsibilites
-### 2.3.2 Main Contibutions
-### 2.3.3 API Contributions
-### 2.3.4 Code-Related Significant Issues
-### 2.3.5 Management-Related Significant Issues
-### 2.3.6 Pull Requests
+#### 2.3.1 Responsibilities
+- Being a part of the web team.
+- Connecting frontend components to the backend.
+#### 2.3.2 Main Contributions
+- Implementing visual components in frontend to improve user experience
+- Attended pair programming sessions and troubleshooting workshops with team members to address architectural and code-related issues.
+
+#### 2.3.3 API Contributions
+- Collaborated on designing endpoints to improve team work.
+
+#### 2.3.4 Code-Related Significant Issues
+- [#215: Adding human body search component for muscle search](h https://github.com/bounswe/bounswe2024group7/issues/215): Developed the frontend component for muscle search search by using human body component.
+- [#237: add search bar in frontend ]( https://github.com/bounswe/bounswe2024group7/issues/237): Adding search bar and connecting to endpoint to get search results and displaying these results.
+- [#242: adding bookmark part ]( https://github.com/bounswe/bounswe2024group7/issues/242): Adding bookmark page to profile page to display bookmarked posts.
+- [#248: add training program modal to postcard]( https://github.com/bounswe/bounswe2024group7/issues/248): Modified postfeedcard to show training programs in a modal.
+#### 2.3.5 Management-Related Significant Issues
+- Added the following lab reports [lab report 5](https://github.com/bounswe/bounswe2024group7/issues/185)
+
+#### 2.3.6 Pull Requests
+- [#238: added search bar and result page]( https://github.com/bounswe/bounswe2024group7/pull/238): Succesfully added searchbar and displayed the results.
+- [#244: added bookmark page](https://github.com/bounswe/bounswe2024group7/pull/244): Added bookmarks page to user profile page
+- [#249: added modal post view]( https://github.com/bounswe/bounswe2024group7/pull/249): Modified post feedcard to make it prettier
+
 ### 2.3.7 Additional Information
 
 ## 2.4 Eren Pakelgil
