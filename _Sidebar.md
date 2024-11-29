@@ -15,6 +15,7 @@
 
   * 📝 Customer Milestone Reports
      * [Customer Milestone Report - 1](https://github.com/bounswe/bounswe2024group7/wiki/CMPE451-Customer-Milestone-Report-%E2%80%90-1)
+     * [Customer Milestone Report - 2](https://github.com/bounswe/bounswe2024group7/wiki/CMPE451-Customer-Milestone-Report-%E2%80%90-2)
 
 
   * ✨ Team Members
