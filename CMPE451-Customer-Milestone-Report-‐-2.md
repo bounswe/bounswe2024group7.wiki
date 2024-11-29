@@ -131,17 +131,32 @@ In the project, four different tools were used, and explained below.
 
 ## 2.6 Mert Cengiz
 ### 2.6.1 Responsibilites
+- Deciding on the Meetings Related to the Entire Group and Organizing Them
+- Dividing the Code-Related or Non-Code-Related Tasks Among Members If Necessary
+- Developing the Mobile Application of the Project
 ### 2.6.2 Main Contibutions
+- Decided on the Meetings Related to the Entire Group and Organized Them
+- Divided Tasks Among Members If Necessary
+- Created Contexes to Connect Server Side and Mobile Application
+- Added Necessary Components to the Mobile Application
 ### 2.6.3 API Contributions
 ### 2.6.4 Code-Related Significant Issues
+- [#186: Similarize the Mobile App with Web](https://github.com/bounswe/bounswe2024group7/issues/186): Our mobile application and the website did not resemble one another, so we have altered the appearance of the mobile application, using the colour palettes of the Web part. This feature enabled to convince customers that these two application belong to the same project.
+- [#193: Add Search Feature to Mobile Application](https://github.com/bounswe/bounswe2024group7/issues/193): This feature enabled to make searches from the visual application and obtain result in the presentation.
+- [#195: Connect the Mobile Application to the Server Side](https://github.com/bounswe/bounswe2024group7/issues/195): This feature enabled to transfer data between client-side and server-side, which disables the dependency of being static.
+- [#206: Create Diet Page](https://github.com/bounswe/bounswe2024group7/issues/206): This feature enabled to reveal a diet page, which is one of the main features of the project, in the mobile application.
+- [#208: Adding Search, Post Creation and Program Creation Endpoints](https://github.com/bounswe/bounswe2024group7/issues/208): This feature enabled to obtain some results after making any search, creating any post or program and see it later in the presentation.
+- [#245: Connecting Feed and Profile with Backend](https://github.com/bounswe/bounswe2024group7/issues/245): This feature enabled to see a feed and profile page with necessary information available in the database in the presentation.
 ### 2.6.5 Management-Related Significant Issues
+- [#185: Adding Fifth Lab Report](https://github.com/bounswe/bounswe2024group7/issues/185): Even though all the management-related issues evolved in a code-related one somewhere, this one did not evolve as discussion and design was done only. Contributed as reviewing and evaluating all progress in that lab, and divided the future tasks, similar to all labs.
 ### 2.6.6 Pull Requests
-- [#194](https://github.com/bounswe/bounswe2024group7/pull/194). There was no confict. Created a search bar component and the component that returns results of that search, as well as the component containing all that results.
+- [#187: Similarizing the Mobile Application With the Web Application](https://github.com/bounswe/bounswe2024group7/pull/187). There was no confict. After this PR, the mobile and Web parts resemble each other.
+- [#194: Added Search Feature to the Mobile Application](https://github.com/bounswe/bounswe2024group7/pull/194). There was no confict. Created a search bar component and the component that returns results of that search, as well as the component containing all that results.
 - [#200: Adding Endpoints, Unit Tests, and Diet/Dietician Page](https://github.com/bounswe/bounswe2024group7/pull/200). There was no confict. Added some unit tests in the mobile application, a dietician page by creating the necessary component, and SearchContext, ProgramContext, PostContext contexes, while initalizing PostContext as the assignee of this PR.
 - [#247: Connecting the Post Feature in the Mobile Application with Backend](https://github.com/bounswe/bounswe2024group7/pull/247). There was a confict in this branch when merging; the reason was that related branch was too behind than the main branch, and using the previous deployed URI.
 - [#250: Bugs in the Mobile Application are Fixed and the Application Updated](https://github.com/bounswe/bounswe2024group7/pull/250). There was no confict. Bugs related with the mobile application in the previous PR were detected, and [Eren](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil) implemented our proposed solution.
 ### 2.6.7 Additional Information
-
+Trying to run Android Studio was too hard as many different problems happened both in building the mobile application and running the Android emulator phases. Too much time was wasted into it, unfortunately. As a consequence, the mobile part experienced a slower progress than the other parts.
 
 ## 2.7 Mustafa Ocak
 ### 2.7.1 Responsibilites
