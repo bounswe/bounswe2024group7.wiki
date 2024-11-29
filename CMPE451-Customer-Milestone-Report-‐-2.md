@@ -47,6 +47,32 @@ Requirements adressed after the First Customer Milestone may be found below. The
 | [Responsivity Assignment Matrix](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM)) | Completed  |
 | [Lab Reports](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Notes) | Completed  |
 ### 1.2.2 UX Design
+#### Overview
+The design of the Fitness Fact application prioritizes usability, ensuring accessibility for users across various platforms. The interface is designed to provide a smooth experience for fitness enthusiasts, trainers, and soon for dieticians. The main design goals are:
+- **Consistency**: Achieving visual and functional harmony between the mobile and web platforms.
+- **Accessibility**: Making the application easy to use for people with different fitness goals and technical proficiency.
+- **Responsiveness**: Ensuring smooth navigation across devices of varying screen sizes, from desktops to smartphones.
+- **Feature Integration**: Seamless access to critical features such as training programs, profile management, and interactive posts.
+
+#### Key Features of the UX Design
+1. **Unified Theme**:
+   - Both the mobile and web versions share a unified colosrs, fonts, and layout structure to ensure a complete user experience.
+
+2. **Interactive Post Creation**:
+   - Users can create posts with rich images using external links. User can use tags to categorize content for easier discovery. Labels such as "Powerlifting" or "Fat Loss" categorize content for easier discovery.
+
+3. **Search Functionality**:
+   - Implemented a powerful search bar on both mobile and web platforms, allowing users to find relevant content by muscle name, exercise type, or posts.
+
+4. **Personal Profiles**:
+   - Each user has a personalized page showcasing their posts, saved programs, progress graphs, and completed exercises.
+
+5. **Responsiveness**:
+   - Mobile-first design principles were utilized, ensuring the application adjusts dynamically to device sizes without compromising user experience.
+
+6. **Progress Visualization**:
+   - The application includes graphical representations of training progress, showing completed exercises.
+
 ### 1.2.3 Description of the Standard Being Utilized
 ### 1.2.4 API Documentation
 API documentation can be accessed [here](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation).
@@ -97,13 +123,44 @@ In the project, four different tools were used, and explained below.
 
 # 2. Individual Contributions
 ## 2.1 Abdulsamet Alan
-### 2.1.1 Responsibilites
-### 2.1.2 Main Contibutions
-### 2.1.3 API Contributions
-### 2.1.4 Code-Related Significant Issues
-### 2.1.5 Management-Related Significant Issues
-### 2.1.6 Pull Requests
-### 2.1.7 Additional Information
+#### 2.1.1 Responsibilities
+- Leading the web team.
+- Coordinating integration between the frontend and backend teams.
+- Leading discussions on architectural decisions to address compatibility issues.
+- Facilitating meetings to resolve blockers during implementation.
+
+#### 2.1.2 Main Contributions
+- Directed efforts to integrate frontend and backend functionalities seamlessly, ensuring seamless communication between components.
+- Conducted pair programming sessions and troubleshooting workshops with team members to address architectural and code-related issues.
+- Played a significant role in aligning the web application's feature set and visual design.
+
+#### 2.1.3 API Contributions
+- Collaborated on designing secure and scalable endpoints for creating, retrieving, and updating user-generated content such as posts, bookmarks, and training programs.
+
+#### 2.1.4 Code-Related Significant Issues
+- [#242: Adding bookmark part](https://github.com/bounswe/bounswe2024group7/issues/242): Developed the backend and frontend functionality for bookmarking posts to personal collections.
+- [#239: Fix api/tags endpoint to unauthorized endpoints](https://github.com/bounswe/bounswe2024group7/issues/239): Adjusted security configurations to resolve unauthorized access issues for the `/api/tags` endpoint.
+- [#237: Add search bar in frontend](https://github.com/bounswe/bounswe2024group7/issues/237): Enhanced the frontend by adding a search bar feature for improved content discoverability. Worked with @DenizBilgeAkkoc
+- [#236: Add completionDate to UserExerciseDetail](https://github.com/bounswe/bounswe2024group7/issues/236): Contributed to an additional attribute in the backend for tracking the completion date of exercises. Worked with @oguzhekim
+- [#235: HOTFIX - Frontend Critical Bug](https://github.com/bounswe/bounswe2024group7/issues/235): Addressed a critical bug in the frontend that impacted deployment and usage.
+- [#233: Trainers should be able to join other programs as normal users](https://github.com/bounswe/bounswe2024group7/issues/233): Adjusted backend logic to allow trainers to register for programs not created by them.
+- [#232: Responsive feed page](https://github.com/bounswe/bounswe2024group7/issues/232): Enhanced the responsiveness of the feed page to improve user experience on various devices.
+- [#231: TrainingProgram DTO shows left users as participants](https://github.com/bounswe/bounswe2024group7/issues/231): Resolved an issue where participants who had left programs were still displayed.
+- [#230: Remove unused functions and elements from PostFeedCard](https://github.com/bounswe/bounswe2024group7/issues/230): Cleaned up redundant elements and functions in the `PostFeedCard` component to optimize performance.
+- [#229: Fix training program creation](https://github.com/bounswe/bounswe2024group7/issues/229): Addressed critical bugs in the training program creation functionality.
+- [#214: Create program with exercises](https://github.com/bounswe/bounswe2024group7/issues/214): Implemented the backend and frontend features to allow users to create training programs with selected exercises.
+- [#212: Add exercise list to app context](https://github.com/bounswe/bounswe2024group7/issues/212): Refactored the frontend to use `AppContext` for managing and accessing exercise lists efficiently.
+- [#198: Change deployment platform from GCP to DigitalOcean and change CI/CD pipeline](https://github.com/bounswe/bounswe2024group7/issues/198): Migrated deployment infrastructure and updated the CI/CD pipeline to align with the new platform. But we reverted from GCP to DigitalOcena. Worked with @m1u1s1
+
+#### 2.1.5 Management-Related Significant Issues
+- Led discussions during team meetings to allocate responsibilities and align development priorities with milestone goals.
+- Regularly monitored project progress, identifying and addressing team concerns promptly.
+
+#### 2.1.6 Pull Requests
+- [#243: Create post, like, and bookmark](https://github.com/bounswe/bounswe2024group7/pull/243): Successfully merged post creation and bookmarking features with minimal conflicts.
+- [#240: Add API/tags to security config permitted endpoints](https://github.com/bounswe/bounswe2024group7/pull/240): Improved API security measures.
+- [#238: Add search bar and result page](https://github.com/bounswe/bounswe2024group7/pull/197): Improved the search bar from CMPE352 with @DenizBilgeAkkoc
+
 
 ## 2.2 Asım Dağ
 ### 2.2.1 Responsibilites
