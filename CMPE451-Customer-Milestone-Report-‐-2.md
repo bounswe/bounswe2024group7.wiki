@@ -95,9 +95,95 @@ Our general test plan consists of two separate parts: Unit testing of Backend, W
 - Secondly, integration among integrable functions and functionalities within Backend, Web, and Mobile are going to be done, again one-by-one, separately, by members of related sub-team.
 - Lastly, integration testing between Backend-Web and Backend-Mobile phase is going to be performed. These tests are going to be written all related members (Backend-Web sub-teams and Backend-Mobile sub-teams)
 ### 1.3.2 Generated Test Results
+### **Generated Test Results**
+
+---
+
+#### **Authentication Service Test Results**
+
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Register - Success**                    | Registered a user with a unique username and email.                                                  | Passed                 | User data was correctly saved, and a valid session token was returned.                                   |
+| **Register - Username Exists**            | Attempted to register with a username that already exists.                                           | Passed                 | Registration failed with an "Username already exists" error message, as expected.                        |
+| **Login - Success**                       | Logged in with valid credentials.                                                                    | Passed                 | Correct session token was generated and returned for the user.                                           |
+| **Login - Invalid Credentials**           | Logged in with incorrect credentials.                                                                | Passed                 | Login failed with an "Invalid credentials" error message, as expected.                                   |
+| **Logout - Success**                      | Logged out a user by invalidating the session token.                                                 | Passed                 | User's session token was correctly invalidated in the database.                                          |
+| **Get Authenticated User - Logged In**    | Retrieved details of the currently authenticated user with a valid session token.                    | Passed                 | User details (username, email, and role) were correctly returned.                                        |
+| **Get Authenticated User - Guest User**   | Attempted to retrieve details when no session token was provided.                                    | Passed                 | Returned `null`, indicating no authenticated user.                                                       |
+| **Get Authenticated User Internal - Valid Token** | Retrieved internal user details with a valid session token.                                           | Passed                 | The correct user object was retrieved and matched the session token.                                     |
+| **Get Authenticated User Internal - No Token**    | Attempted to retrieve internal user details without a session token.                                 | Passed                 | Returned `null`, as expected for unauthenticated users.                                                  |
+
+---
+
+#### **Search Controller Test Results**
+
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Search - Valid Query**                  | Performed a search with a valid query string (e.g., "fitness program").                              | Passed                 | Correct results were returned, including posts, exercises, and training programs.                        |
+| **Search - No Results**                   | Performed a search with a query that matches no records.                                             | Passed                 | Returned empty arrays for posts, exercises, and training programs.                                       |
+| **Search - Invalid Query**                | Performed a search with invalid inputs (e.g., empty query, special characters).                      | Passed                 | Gracefully handled invalid inputs, returning empty results or appropriate error messages.                |
+
 #### 1.3.2.1 Backend
-We used JUnit and Mockito for testing.
-- Implemented unit test for all the functions inside AuthenticationService.
+
+### **1. Objectives**
+The primary goal of this test plan is to validate the functionality, reliability, and correctness of:
+1. The **Authentication Service**:
+   - User registration, login, logout, and session handling.
+   - Retrieval of authenticated user details.
+2. The **Search Controller**:
+   - Proper functioning of the `/search` endpoint, ensuring it retrieves relevant results from posts, exercises, and training programs.
+
+---
+
+### **2. Test Scope**
+The scope includes:
+1. Unit tests for core business logic and methods within `AuthenticationService` and `SearchService`.
+2. Integration tests for endpoints exposed by `SearchController` and interactions with mocked services.
+3. Edge cases, error handling, and expected system behavior for invalid inputs.
+
+---
+
+### **3. Test Cases**
+#### **Authentication Service Tests**
+| **Test Case**                             | **Description**                                                                                      | **Expected Outcome**                                                                                      |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| **Register - Success**                    | Register a user with a unique username and email.                                                    | User is registered, and data is saved in the database.                                                   |
+| **Register - Username Exists**            | Attempt to register with a username that already exists.                                             | Registration fails with an appropriate error message.                                                    |
+| **Login - Success**                       | Log in with valid credentials.                                                                       | A session token is returned, and the user's credentials are authenticated.                               |
+| **Login - Invalid Credentials**           | Log in with incorrect credentials.                                                                   | Login fails with an "Invalid credentials" error.                                                         |
+| **Logout - Success**                      | Log out a user by invalidating the session token.                                                    | User's session token is cleared in the database.                                                         |
+| **Get Authenticated User - Logged In**    | Retrieve details of the currently authenticated user using a valid session token.                    | Returns user details with a valid session.                                                               |
+| **Get Authenticated User - Guest User**   | Retrieve details when no session token is provided.                                                  | Returns `null` or an indication that the user is not logged in.                                           |
+| **Get Authenticated User Internal - Valid Token** | Retrieve internal user details with a valid session token.                                           | Returns the user object matching the token.                                                              |
+| **Get Authenticated User Internal - No Token**    | Attempt to retrieve internal user details without a session token.                                   | Returns `null` indicating no authenticated user.                                                         |
+
+#### **Search Controller Tests**
+| **Test Case**                             | **Description**                                                                                      | **Expected Outcome**                                                                                      |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| **Search - Valid Query**                  | Perform a search with a valid query string (e.g., "fitness program").                                | Returns JSON response with relevant posts, exercises, and training programs.                             |
+| **Search - No Results**                   | Perform a search with a query that matches no records.                                               | Returns an empty array for each entity type (posts, exercises, training programs).                       |
+| **Search - Invalid Query**                | Perform a search with invalid inputs (e.g., empty query, special characters).                        | Returns appropriate error response or empty results, ensuring no crashes or unexpected behavior.         |
+
+---
+
+### **4. Test Data**
+- **Mock Users**:
+  - User with valid credentials.
+  - User with duplicate username or email.
+- **Mock Search Results**:
+  - Mock response for queries matching posts, exercises, and training programs.
+  - Scenarios where no records match the query.
+
+---
+
+### **5. Test Tools and Frameworks**
+- **JUnit** for unit testing.
+- **Mockito** for mocking dependencies like `UserRepository` and `SearchService`.
+- **Spring Boot Test** for integration testing of controllers.
+- **MockMvc** for testing endpoints and validating HTTP responses.
+
+---
+
 #### 1.3.2.2 Mobile
 We used React Native Test Renderer (`npx test`).
 - Implemented unit test for all available components and features within the mobile application.
