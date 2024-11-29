@@ -54,6 +54,9 @@ API documentation can be accessed [here](https://github.com/bounswe/bounswe2024g
 ## 1.3 Testing
 ### 1.3.1 General Test Plan
 ### 1.3.2 Generated Test Results
+#### 1.3.2.1 Backend
+We used JUnit and Mockito for testing.
+- Implemented unit test for all the functions inside AuthenticationService.
 
 ## 1.4 Planning and Team Process
 ### 1.4.1 Changes to Improve the Development Process
@@ -222,7 +225,7 @@ As a member of the backend team, I was responsible for managing the database, de
 - The new exercise structure is used inside the new training program structure. There two response types for training programs. One of them is purely the training program that trainer created. The other one is to track the progress of a specific user that has joined that training program. Here are the main response structures for each one:
   - Exercise: 
 	```json
-	[
+	
 	  {
 	    "id": 0,
 	    "name": "string",
@@ -237,7 +240,7 @@ As a member of the backend team, I was responsible for managing the database, de
 	      "ABDOMINALS"
 	    ]
 	  }
-	]
+	
 	``` 
    - Training Program (without tracking elements): 
 		```json
