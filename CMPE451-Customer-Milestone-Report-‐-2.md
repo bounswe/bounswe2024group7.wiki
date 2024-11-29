@@ -211,12 +211,32 @@ In the project, four different tools were used, and explained below.
 ### 2.6.7 Additional Information
 
 ## 2.5 Hanaa Zaqout
-### 2.5.1 Responsibilites
-### 2.5.2 Main Contibutions
+
+### 2.5.1 Responsibilities
+- Implementing requirements in the frontend part.  
+- Connecting frontend components to the backend.
+
+### 2.5.2 Main Contributions
+- Creating an interactive page for training program exercises.  
+- Developing program progress tracking components, added to the feed and profile pages.  
+- Connecting the progress bar to backend endpoints and calculating the progress in the frontend.
+
 ### 2.5.3 API Contributions
+- [#236: Feature Request: Add completionDate to UserExerciseDetail](https://github.com/bounswe/bounswe2024group7/issues/236)  
+  This feature is required for calculating more detailed user progress over a time period.
+
 ### 2.5.4 Code-Related Significant Issues
+- [#127: Adding Progress Board Component](https://github.com/bounswe/bounswe2024group7/issues/217)  
+- [#192: Implementing Training Program Page with Exercise Steps and Progress Tracking](https://github.com/bounswe/bounswe2024group7/issues/192)  
+- [#210: Connecting Frontend to Deployed Backend](https://github.com/bounswe/bounswe2024group7/issues/210)
+
 ### 2.5.5 Management-Related Significant Issues
+- [Adding 7th Lab Report](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%237)
+
 ### 2.5.6 Pull Requests
+- [#218: Issue 192 Program Page](https://github.com/bounswe/bounswe2024group7/pull/218)  
+  Merged the new components I added to the frontend with the main branch. There was a conflict as my branch was behind the main, due to new features being added to the frontend.
+
 ### 2.5.7 Additional Information
 
 ## 2.6 Mert Cengiz
