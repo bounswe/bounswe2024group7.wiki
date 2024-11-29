@@ -245,7 +245,7 @@ There were 5 new endpoints I implemented:
    - This endpoint should be called when user wants to list their bookmarked posts.
    - There must be a logged in user and its authentication token in headers for this request to response successfully.
    - Returns the list of posts response with status code 200 if user is authenticated. Here is an example response:
-```json
+```
 [
    {
       “id”: 128,
