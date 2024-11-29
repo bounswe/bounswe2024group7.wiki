@@ -90,6 +90,10 @@ API documentation can be accessed [here](https://github.com/bounswe/bounswe2024g
 
 ## 1.3 Testing
 ### 1.3.1 General Test Plan
+Our general test plan consists of two separate parts: Unit testing of Backend, Web, and Mobile functionalities, and integration testing.
+- Firstly, all functions and functionalities in the Backend, Web, and Mobile are going to be tested one-by-one, separately, by members of related sub-team.
+- Secondly, integration among integrable functions and functionalities within Backend, Web, and Mobile are going to be done, again one-by-one, separately, by members of related sub-team.
+- Lastly, integration testing between Backend-Web and Backend-Mobile phase is going to be performed. These tests are going to be written all related members (Backend-Web sub-teams and Backend-Mobile sub-teams)
 ### 1.3.2 Generated Test Results
 #### 1.3.2.1 Backend
 We used JUnit and Mockito for testing.
