@@ -39,6 +39,13 @@ Requirements adressed after the First Customer Milestone may be found below. The
 
 ## 1.2 Deliverables
 ### 1.2.1 List and Status of the Deliverables
+| Deliverable | Progress |
+| :---: | :---: |
+| Milestone Review | Completed |
+| Individual Contributions | Completed |
+| [Pre-release of the Software](https://github.com/bounswe/bounswe2024group7/releases/tag/0.2.0-alpha) | Completed  |
+| [Responsivity Assignment Matrix](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM)) | Completed  |
+| [Lab Reports](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Notes) | Completed  |
 ### 1.2.2 UX Design
 ### 1.2.3 Description of the Standard Being Utilized
 ### 1.2.4 API Documentation
@@ -60,6 +67,7 @@ Any meeting with the customers obviously helps the team realize the strengths an
 #### 1.5.1.1 Customer Reflections and Reactions
 #### 1.5.1.2 Customer Feedback
 ### 1.5.2 Evaluation of the Status of Deliverables
+Compared to the first milestone, we adhered more strictly to the requirement specifications and prioritized the functionalities that identified the characteristic of our application. We tried to increase the similarity of web frontend and mobile frontend especially in the UI aspect which was also expected by the teaching staff. We used more endpoints in frontend apps and avoid using mock components/pages as much as we can. We also updated our deployment by resolving some issues which accelerated the development process of our applications. Corresponding lab reports were prepared encapsulating the work done in the lab and scheduling & distribution of future work which helped us become more organized. Meetings were mostly held within each subgroup rather than the whole group itself therefore we didn't prepare separate meetings notes for these. The intercommunication between subgroups were mostly done in labs. 
 ### 1.5.3 Evaluation of Tools and Processes
 #### 1.5.3.1 Evaluation of Tools
 In the project, four different tools were used, and explained below.
@@ -113,13 +121,34 @@ In the project, four different tools were used, and explained below.
 ### 2.3.7 Additional Information
 
 ## 2.4 Eren Pakelgil
-### 2.4.1 Responsibilites
-### 2.4.2 Main Contibutions
-### 2.4.3 API Contributions
-### 2.4.4 Code-Related Significant Issues
-### 2.4.5 Management-Related Significant Issues
-### 2.4.6 Pull Requests
-### 2.4.7 Additional Information
+### 2.6.1 Responsibilites
+- Implementing requirements in the mobile application
+- Connecting mobile with backend
+
+### 2.6.2 Main Contibutions
+- Created user&post requests and local storage for states
+- Added necessary components/pages to mobile app
+- Tested and debugged code updates in mobile using Android Studio emulator
+
+### 2.6.3 API Contributions
+
+### 2.6.4 Code-Related Significant Issues
+- [#186: Similarize the Mobile App with Web](https://github.com/bounswe/bounswe2024group7/issues/186)
+- [#195: Connect the Mobile Application to the Server Side](https://github.com/bounswe/bounswe2024group7/issues/195)
+- [#206: Create Diet Page](https://github.com/bounswe/bounswe2024group7/issues/206)
+- [#219: Update PostDetail and ProgramDetail components](https://github.com/bounswe/bounswe2024group7/issues/219)
+- [#220: Add ProgressTracker and ProgramProgress Pages To Mobile](https://github.com/bounswe/bounswe2024group7/issues/220)
+- [#245: Connecting Feed and Profile with Backend](https://github.com/bounswe/bounswe2024group7/issues/245)
+### 2.6.5 Management-Related Significant Issues
+### 2.6.6 Pull Requests
+- [#187: Similarizing the Mobile Application With the Web Application](https://github.com/bounswe/bounswe2024group7/pull/187)
+- [#194: Added Search Feature to the Mobile Application](https://github.com/bounswe/bounswe2024group7/pull/194)
+- [#200: Adding Endpoints, Unit Tests, and Diet/Dietician Page](https://github.com/bounswe/bounswe2024group7/pull/200)
+- [#247: Connecting the Post Feature in the Mobile Application with Backend](https://github.com/bounswe/bounswe2024group7/pull/247): There was a confict in this branch when merging; the reason was that related branch was too behind than the main branch, and using the previous deployed URI. Conflicts were resolved manually using GitHub web GUI. PR was merged succesfully.
+- [#250: Bugs in the Mobile Application are Fixed and the Application Updated](https://github.com/bounswe/bounswe2024group7/pull/250): There was no confict. Bugs related with the mobile application in the previous PR were detected and resolved.
+- [#251: Added follow and unfollow functionality that is responsive for user profiles](https://github.com/bounswe/bounswe2024group7/pull/251): There was no confict. Made follow button responsive. Sent request to post follow endpoint when follow button is clicked and delete follow endpoint when followed button is clicked in user profile page. Made use of user following data while determining the state of the follow button when page is initially rendered.
+
+### 2.6.7 Additional Information
 
 ## 2.5 Hanaa Zaqout
 ### 2.5.1 Responsibilites
