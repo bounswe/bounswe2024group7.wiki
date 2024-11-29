@@ -162,4 +162,19 @@ In the project, four different tools were used, and explained below.
 ### 2.8.7 Additional Information
 
 # 3. The Software
-The deployed pre-release including the related `.apk` file is [available](https://github.com/bounswe/bounswe2024group7/releases/tag/0.2.0-alpha) in GitHub with deployment URI http://165.227.166.132:30001/ and API URI http://165.227.166.132:30002/
+
+The deployed pre-release including the related `.apk` file is [available](https://github.com/bounswe/bounswe2024group7/releases/tag/0.2.0-alpha) in GitHub. 
+<details>
+<summary>
+Web Frontend Deploy Link
+</summary>
+
+http://165.227.166.132:30001/
+</details>
+<details>
+<summary>
+Backend Deploy Link
+</summary>
+
+http://165.227.166.132:30002/
+</details>
