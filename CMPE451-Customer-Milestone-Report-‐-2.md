@@ -42,6 +42,7 @@ Requirements adressed after the First Customer Milestone may be found below. The
 ### 1.2.2 UX Design
 ### 1.2.3 Description of the Standard Being Utilized
 ### 1.2.4 API Documentation
+API documentation can be accessed [here](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation).
 
 ## 1.3 Testing
 ### 1.3.1 General Test Plan
