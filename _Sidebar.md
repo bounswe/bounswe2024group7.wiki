@@ -40,9 +40,9 @@
     * [Lab Report Template](./Lab-Report-Template)
 
   * [📆 Meeting Notes](./Meeting-Notes)
-    * [19/11/2024 Meeting Notes #10](./Meeting-Notes-%2310)
-    * [12/11/2024 Meeting Notes #9](./Meeting-Notes-%239)
-    * [05/11/2024 Meeting Notes #8](./Meeting-Notes-%238)
+    * [19/11/2024 Meeting Notes #10](./Meeting-Notes-10)
+    * [12/11/2024 Meeting Notes #9](./Meeting-Notes-9)
+    * [05/11/2024 Meeting Notes #8](./Meeting-Notes-8)
     * [02/11/2024 Meeting Notes #7](./Meeting-Notes-%237)
 
   * 🥼 [Lab Reports](./Lab-Notes)
