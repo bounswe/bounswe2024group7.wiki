@@ -100,7 +100,24 @@ We used React Native Test Renderer (`npx test`).
 
 ## 1.4 Planning and Team Process
 ### 1.4.1 Changes to Improve the Development Process
+To address issues faced in Milestone 2 and improve the development process for the final milestone:
+
+1. **Earlier Integration Testing:**
+   - Begin connecting the backend and frontend at least one week before the deadline to identify and resolve issues earlier.
+
+2. **Improved Time Management:**
+   - Discuss in every lab the next week deliverables, and follow up on any issues related to last week deliverables.
+   - Allocate time for polishing features and debugging after achieving core functionality.
+   - Avoid introducing new changes in the last few days to prevent unexpected failures.
+
+3. **Simulated Demo Preparation:**
+   - Conduct a mock demo 2–3 days before the final presentation to catch small issues and improve delivery.
 ### 1.4.2 Plan to Complete the Project
+1. **Focus on Core Functionality:**
+   - Prioritize completing and testing key features such as: trainee progress maps after joining different training and diet programs, leaderboards, and optimized recommendations for posts and training and diet programs.
+   - Ensure that mobile and frontend have same functionalities. 
+2. **Mitigating Risks:**
+   - Regular checkpoints to ensure synchronization between backend, frontend, and mobile teams.
 ### 1.4.3 The Project Plan
 The Project Plan is available on our [Wiki page](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan).
 
