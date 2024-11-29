@@ -124,15 +124,66 @@ With an archery background, I love discovering new places with my friends, and a
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
   | Initailized the Mobile Part of The Project | High | 2.00 Hours | 3.00 Hours | [#136]() |
-  | Writing the Meeting Notes of This Week | Low | 0.30 Hours | 0.30 Hours | - |
+  | Wrote the Meeting Notes of This Week | Low | 0.30 Hours | 0.30 Hours | - |
 </details>
 <details>
 <summary>Week 4</summary>
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
-  | Creating the Pages in the Website | High | 2.00 Hours | 3.30 Hours | [#149]() |
-  | Dockerizing the Mobile Application and Creating Mock Data on It | Medium | 1.00 Hours | 0.30 Hours | [#164]() |
-  | Initializing and Filling Necessary Parts in the Customer Milestone Report - 1 | Medium | 1.00 Hours | 2.30 Hours | - |
-  | Preparing or Contributing Three PRs For the Application, [139](https://github.com/bounswe/bounswe2024group7/pull/139), [151](https://github.com/bounswe/bounswe2024group7/pull/151), and [181](https://github.com/bounswe/bounswe2024group7/pull/181) | High | 3.30 Hours | 6.00 Hours | [#147](), [#149](), [#164]() |
+  | Created the Pages in the Website | High | 2.00 Hours | 3.30 Hours | [#149]() |
+  | Dockerized the Mobile Application and Creating Mock Data on It | Medium | 1.00 Hours | 0.30 Hours | [#164]() |
+  | Initialized and Filling Necessary Parts in the Customer Milestone Report - 1 | Medium | 1.00 Hours | 2.30 Hours | - |
+  | Prepared or Contributed Three PRs For the Application, [139](https://github.com/bounswe/bounswe2024group7/pull/139), [151](https://github.com/bounswe/bounswe2024group7/pull/151), and [181](https://github.com/bounswe/bounswe2024group7/pull/181) | High | 3.30 Hours | 6.00 Hours | [#147](), [#149](), [#164]() |
+</details>
+<details>
+<summary>Week 5</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Continued to Prepare or Contribute Three PRs For the Application, [139](https://github.com/bounswe/bounswe2024group7/pull/139), [151](https://github.com/bounswe/bounswe2024group7/pull/151), and [181](https://github.com/bounswe/bounswe2024group7/pull/181) | High | 3.30 Hours | 6.00 Hours | [#147](), [#149](), [#164]() |
+  | Was the Note-Taker the First Customer Milestone Presentation | Low | 0.15 Hours | 0.15 Hours | - |
+</details>
+<details>
+<summary>Week 6</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Tried to Run Android Studio Successfully for Mobile Development | High | 5.00 Hours | 20.00 Hours | - |
+</details>
+<details>
+<summary>Week 7</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Contributed and Reviewed the Progress in the Fifth Lab | Medium | 0.30 Hours | 0.40 Hours | [#185]() |
+  | Similarized the Mobile Application to the Website | High | 2.00 Hours | 1.30 Hours | [#186]() |
+  | Wrote the Meeting Notes of This Week | Low | 0.30 Hours | 0.20 Hours | - |
+</details>
+<details>
+<summary>Week 8</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Added Search Feature to Mobile Application | High | 2.00 Hours | 4.00 Hours | [#193]() |
+  | Connected the Mobile Application to the Server Side | High | 2.00 Hours | 2.00 Hours | [#195]() |
+  | Wrote the Lab Report of This Week | Low | 0.30 Hours | 0.30 Hours | - |
+</details>
+<details>
+<summary>Week 9</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Added Unit Tests for Mobile Functionalities | High | 0.30 Hours | 2.00 Hours | [#205]() |
+  | Created Mock Diet Page for Demonstration | Medium | 0.30 Hours | 1.00 Hours | [#206]() |
+  | Added Search, Post Creation and Program Creation Endpoints | High | 1.30 Hours | 3.00 Hours | [#208]() |
+</details>
+<details>
+<summary>Week 10</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Connected Feed and Profile of the Mobile Application with Backend | High | 3.00 Hours | 5.00 Hours | [#245]() |
+  | Presented the Second Customer Milestone Presentation | Medium | 0.15 Hours | 0.15 Hours | - |
+  | Initialized and Contributed the Second Customer Milestone Report | Low | 2.00 Hours | 4.00 Hours | - |
 </details>
