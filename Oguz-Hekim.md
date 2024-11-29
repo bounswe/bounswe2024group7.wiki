@@ -83,6 +83,7 @@ I love skiing, watching football, playing video games and reading novels.
   | Adding optional image url field to posts | Low | 30 minutes | 30 minutes | [PR#222](https://github.com/bounswe/bounswe2024group7/pull/222) |
   | Implementing unit test for authentication service | Medium | 1 hour | 1.5 hour | [Issue#226](https://github.com/bounswe/bounswe2024group7/issues/226), [PR#227](https://github.com/bounswe/bounswe2024group7/pull/227) |
   | Refactoring training program endpoints to check ongoing program based on request from frontend | Medium | 1 hour | 1 hour | [PR#228](https://github.com/bounswe/bounswe2024group7/pull/228) |
+  | Creating API documentation | Medium | 1 hour | 1.30 hour | [Issue#252](https://github.com/bounswe/bounswe2024group7/issues/252), [API Documentation](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation) |
 
 
 </details>
