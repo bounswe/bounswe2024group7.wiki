@@ -40,17 +40,16 @@
     * [Lab Report Template](./Lab-Report-Template)
 
   * [📆 Meeting Notes](./Meeting-Notes)
+    * [19/11/2024 Meeting Notes #10](./Meeting-Notes-%2310)
+    * [12/11/2024 Meeting Notes #9](./Meeting-Notes-%239)
+    * [05/11/2024 Meeting Notes #8](./Meeting-Notes-%238)
     * [02/11/2024 Meeting Notes #7](./Meeting-Notes-%237)
-    * [18/10/2024 Meeting Notes #6](./Meeting-Notes-%236)
-    * [15/10/2024 Meeting Notes #5](./Meeting-Notes-%235)
-    * [08/10/2024 Meeting Notes #4](./Meeting-Notes-%234)
 
   * 🥼 [Lab Reports](./Lab-Notes)
     * [19/11/2024 Lab Report #7](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%237)
     * [12/11/2024 Lab Report #6](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%236)
     * [05/11/2024 Lab Report #5](https://github.com/bounswe/bounswe2024group7/wiki/05-11-2024-Lab-Report-%235)
     * [15/10/2024 Lab Report #4](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%234)
-    * [08/10/2024 Lab Report #3](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%233)
 
 
 <details>
