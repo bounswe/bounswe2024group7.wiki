@@ -1,76 +1,165 @@
 
 # Introduction
-This is the second milestone report of the Group 7 of bounswe2024. This group of CMPE451 Project Development in Software Engineering Course intends to build a software called Fitness Fact which brings people wishing to dive into the fitness world with professional trainers and dieticians. The contributed members of this project are: 
-- [Abdulsamet Alan](./Abdulsamet-Alan)
-- [Asım Dağ](./Asım-Dağ)
-- [Deniz Bilge Akkoç](./Deniz-Bilge-Akkoc)
-- [Eren Pakelgil](./Eren-Pakelgil)
-- [Hanaa Zaqout](./Hanaa-Zaqout)
-- [Mert Cengiz](./Mert-Cengiz)
-- [Mustafa Ocak](./Mustafa-Ocak)
-- [Oğuz Hekim](./Oguz-Hekim)
+This is the second customer milestone report of the Group 7 of bounswe2024. This group of CMPE451 Project Development in Software Engineering Course intends to build a software called Fitness Fact which brings people wishing to dive into the fitness world with professional trainers and dieticians. The contributed members of this project are: 
+- [Abdulsamet Alan](https://github.com/bounswe/bounswe2024group7/wiki/Abdulsamet-Alan)
+- [Asım Dağ](https://github.com/bounswe/bounswe2024group7/wiki/As%C4%B1m-Da%C4%9F)
+- [Deniz Bilge Akkoç](https://github.com/bounswe/bounswe2024group7/wiki/Deniz-Bilge-Akkoc)
+- [Eren Pakelgil](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil)
+- [Hanaa Zaqout](https://github.com/bounswe/bounswe2024group7/wiki/Hanaa-Zaqout)
+- [Mert Cengiz](https://github.com/bounswe/bounswe2024group7/wiki/Mert-Cengiz)
+- [Mustafa Ocak](https://github.com/bounswe/bounswe2024group7/wiki/Mustafa-Ocak)
+- [Oğuz Hekim](https://github.com/bounswe/bounswe2024group7/wiki/Oguz-Hekim)
 
-# 1. Requirements Addressed in this Customer Milestone
-# 2. Deliverables
-## 2.1) The status of deliverables
-| Deliverable | Progress | Link |
-| :---: | :---: | :---: | 
+# 1. Milestone Review
+## 1.1 Requirements Addressed in This Customer Milestone
+Requirements adressed after the First Customer Milestone may be found below. The ones that were addressed in the previous Customer Milestone may be found in the [previous report](https://github.com/bounswe/bounswe2024group7/wiki/CMPE451-Customer-Milestone-Report-%E2%80%90-1).
+- 1.1.3.1.1 User shall be able to create new posts containing visual, textual, video, and external link with a title.
+- 1.1.3.1.1.1 User shall be able to post their own material with its text, photo, video, or URL. Users shall be able to add labels optionally (in 1.2.3).
+- 1.1.3.1.2 Users shall be able to view user posts they saved earlier in their own personal pages.
+- 1.1.3.1.3 Users shall be able to create collection of bookmarks for saving the user posts.
+- 1.1.5.3 User shall be able to comment on posts.
+- 1.1.5.5 Users shall be able to save user posts to their personal profiles.
+- 1.1.5.6 Users shall be able to view the diet and training programs they have joined on their personal profiles.
+- 1.1.5.7 Users shall be able to submit their daily progress within the program they have registered in by providing a checklist of completed items and the time spent on the exercises.
+- 1.1.6.1 Users shall have a personal page that shows their posts, comments they have made on other posts.
+- 1.1.6.2 Trainees shall be able to select specific muscle(s) to work on.
+- 1.1.6.3 Trainees shall be able to see their previous exercises on a graph.
+- 1.1.6.4 Training programs shall be displayed in the profile page of the trainer who created them.
+- 1.1.6.5 Diet programs shall be displayed in the profile page of the dietician who created them.
+- 1.1.8.2.1 Each program shall include diet type categorization, such as low-calorie, low-fat and high-protein.
+- 1.1.8.2.2 Each program shall include daily meal plans.
+- 1.2.1.1 System shall send notifications to users when someone comments on or likes their posts.
+- 1.2.1.2 System shall send notifications to users when a user starts to follow them.
+- 1.2.2.1 System shall allow users to search for material related to fitness.
+- 1.2.2.1.3 System shall allow searching by name of the muscle. System shall display the list of the visual and/or textual information related to that muscle as a result of this search.
+- 1.2.4.1 Post labels such as cardio, powerlifting, and fat loss shall be provided by the system.
+- 1.2.4.4 Transformation, form check and PR sub-forums shall be available for all types of registered users.
+- 2.2.1 The system shall be available as a website via any web browser.
+- 2.2.2 The system shall be a mobile application on Android platforms
 
-## 2.2) UX Design
+## 1.2 Deliverables
+### 1.2.1 List and Status of the Deliverables
+### 1.2.2 UX Design
+### 1.2.3 Description of the Standard Being Utilized
+### 1.2.4 API Documentation
 
-## 2.3) Description of the Standard
+## 1.3 Testing
+### 1.3.1 General Test Plan
+### 1.3.2 Generated Test Results
 
-## 2.4) API Documentation
+## 1.4 Planning and Team Process
+### 1.4.1 Changes to Improve the Development Process
+### 1.4.2 Plan to Complete the Project
+### 1.4.3 The Project Plan
+The Project Plan is available on our [Wiki page](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan).
 
-# 3. Testing
-## 3.1) The General Test Plan
+## 1.5 Evaluation
+### 1.5.1 Summary of Customer Feedback and Reflections
+Any meeting with the customers obviously helps the team realize the strengths and weaknesses of both the team itself and the application developed by the feedback the customers give and the reflections and reactions they expressed. Their reflections, reactions, and their feedback could be listed as:
+#### 1.5.1.1 Customer Reflections and Reactions
+#### 1.5.1.2 Customer Feedback
+### 1.5.2 Evaluation of the Status of Deliverables
+### 1.5.3 Evaluation of Tools and Processes
+#### 1.5.3.1 Evaluation of Tools
+In the project, four different tools were used, and explained below.
+##### 1.5.3.1.1 GitHub
+- GitHub is the platform that where every information regarding to our group and the project. All plans, researches, personal pages, templates, and the meeting notes are put on GitHub.
+- We have created issues for almost everything we do about the project and class. Issues and PR's mostly created with our predefined templates.
+- Code-related progress was tracked and that type of communication was held on GitHub mainly via commenting on related issues and Pull Requests (PRs). 
 
-## 3.2) Unit Test Reports
+##### 1.5.3.1.2 WhatsApp
+- We have discussed and communicated through WhatsApp as our main platform for code-unrelated jobs, such as determining the meeting date and time if necessary. Before the ban of Discord in Türkiye, such communication was held there, but we had to switch to WhatsApp as it is available in all members without any VPN requirements.
 
-# 4. Planning and Team Process
-## 4.1) Current and Planned Changes
+##### 1.5.3.1.3 Discord/Google Meet
+- We have used the Discord/Google Meet for the pair programming sessions, solving bugs, reviewing code, etc. Since we are doing the most of the planning on the labs, we didn't use Discord/Google Meet that much for planning purposes.
+- We preferred Google Meet instead of Discord for the pair programming sessions, solving bugs, reviewing code, etc. after the unfortunate ban on Discord in Türkiye.
+- Screen sharing availability in Google Meet enabled to reveal the individual progress among the group in any type of meeting. Different members evaluated that progress easily and faster progress was obtained instead of trying to find specific members physically, or waiting the Labs.
 
-## 4.2) Plan for Completing the Project
+##### 1.5.3.1.4 Phone Call
+- In urgent conditions, members called each other for immediate progress. Especially in limited time, it increased the efficiency as immediate actions could taken, when compared with written communication channels, such as but not limited to WhatsApp.
 
-## 4.3) Project Plan
+#### 1.5.3.2 Evaluation of Processes
+- Team meetings in the labs were really efficient. We have made our decisions about the project faster than before because our full focus was on the project. We created Lab Reports as well as Meeting Notes in this time as required.
+- Division of tasks were generally done on the weekly meetings, in lab hours. 
+- We didn't require any other meeting with the help of labs before the previous Customer Milestone; however, such online meetings became necessary after a while as pair programming, solving some strange bugs, and reviewing code together became a necessity at a point, so the number of online meetings has risen sharply.
 
-# 5. Evaluation
-## 5.1) Summary of Customer Feedback and Reflections
+# 2. Individual Contributions
+## 2.1 Abdulsamet Alan
+### 2.1.1 Responsibilites
+### 2.1.2 Main Contibutions
+### 2.1.3 API Contributions
+### 2.1.4 Code-Related Significant Issues
+### 2.1.5 Management-Related Significant Issues
+### 2.1.6 Pull Requests
+### 2.1.7 Additional Information
 
-## 5.2) Evaluation of the Status of the Deliverables
+## 2.2 Asım Dağ
+### 2.2.1 Responsibilites
+### 2.2.2 Main Contibutions
+### 2.2.3 API Contributions
+### 2.2.4 Code-Related Significant Issues
+### 2.2.5 Management-Related Significant Issues
+### 2.2.6 Pull Requests
+### 2.2.7 Additional Information
 
-## 5.3) Evaluation of Tools and Processes
+## 2.3 Deniz Bilge Akkoç
+### 2.3.1 Responsibilites
+### 2.3.2 Main Contibutions
+### 2.3.3 API Contributions
+### 2.3.4 Code-Related Significant Issues
+### 2.3.5 Management-Related Significant Issues
+### 2.3.6 Pull Requests
+### 2.3.7 Additional Information
+
+## 2.4 Eren Pakelgil
+### 2.4.1 Responsibilites
+### 2.4.2 Main Contibutions
+### 2.4.3 API Contributions
+### 2.4.4 Code-Related Significant Issues
+### 2.4.5 Management-Related Significant Issues
+### 2.4.6 Pull Requests
+### 2.4.7 Additional Information
+
+## 2.5 Hanaa Zaqout
+### 2.5.1 Responsibilites
+### 2.5.2 Main Contibutions
+### 2.5.3 API Contributions
+### 2.5.4 Code-Related Significant Issues
+### 2.5.5 Management-Related Significant Issues
+### 2.5.6 Pull Requests
+### 2.5.7 Additional Information
+
+## 2.6 Mert Cengiz
+### 2.6.1 Responsibilites
+### 2.6.2 Main Contibutions
+### 2.6.3 API Contributions
+### 2.6.4 Code-Related Significant Issues
+### 2.6.5 Management-Related Significant Issues
+### 2.6.6 Pull Requests
+- [#194](https://github.com/bounswe/bounswe2024group7/pull/194). There was no confict. Created a search bar component and the component that returns results of that search, as well as the component containing all that results.
+- [#200: Adding Endpoints, Unit Tests, and Diet/Dietician Page](https://github.com/bounswe/bounswe2024group7/pull/200). There was no confict. Added some unit tests in the mobile application, a dietician page by creating the necessary component, and SearchContext, ProgramContext, PostContext contexes, while initalizing PostContext as the assignee of this PR.
+- [#247: Connecting the Post Feature in the Mobile Application with Backend](https://github.com/bounswe/bounswe2024group7/pull/247). There was a confict in this branch when merging; the reason was that related branch was too behind than the main branch, and using the previous deployed URI.
+- [#250: Bugs in the Mobile Application are Fixed and the Application Updated](https://github.com/bounswe/bounswe2024group7/pull/250). There was no confict. Bugs related with the mobile application in the previous PR were detected, and [Eren](https://github.com/bounswe/bounswe2024group7/wiki/Eren-Pakelgil) implemented our proposed solution.
+### 2.6.7 Additional Information
 
 
-# 6. Individual Contributions
-| # | Person | Responsibilities | Main Contributions | API Contributions | Code Related Significant Issues | Management Related Significant Issues | PRs | Additional Information |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | 
-| 1 | Abdulsamet Alan |||||||
-| 2 | Asım Dağ |||||||
-| 3 | Deniz Bilge Akkoç |||||||
-| 4 | Eren Pakelgil |||||||
-| 5 | Hanaa Zaqout |||||||
-| 6 | Mert Cengiz |||||||
-| 7 | Mustafa Ocak |||||||
-| 8 | Oğuz Hekim |||||||
+## 2.7 Mustafa Ocak
+### 2.7.1 Responsibilites
+### 2.7.2 Main Contibutions
+### 2.7.3 API Contributions
+### 2.7.4 Code-Related Significant Issues
+### 2.7.5 Management-Related Significant Issues
+### 2.7.6 Pull Requests
+### 2.7.7 Additional Information
 
+## 2.8 Oğuz Hekim
+### 2.8.1 Responsibilites
+### 2.8.2 Main Contibutions
+### 2.8.3 API Contributions
+### 2.8.4 Code-Related Significant Issues
+### 2.8.5 Management-Related Significant Issues
+### 2.8.6 Pull Requests
+### 2.8.7 Additional Information
 
-
-# 7. The Software
-The deployed pre-release including the related `.apk` file is [available](https://github.com/bounswe/bounswe2024group7/releases/tag/0.2.0-alpha) in GitHub. 
-<details>
-<summary>
-Web Frontend Deploy Link
-</summary>
-
-http://165.227.166.132:30001/
-</details>
-<details>
-<summary>
-Backend Deploy Link
-</summary>
-
-http://165.227.166.132:30002/
-</details>
-
-
+# 3. The Software
+The deployed pre-release including the related `.apk` file is [available](https://github.com/bounswe/bounswe2024group7/releases/tag/0.2.0-alpha) in GitHub with deployment URI http://165.227.166.132:30001/ and API URI http://165.227.166.132:30002/
