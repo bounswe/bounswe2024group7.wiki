@@ -74,6 +74,17 @@ The design of the Fitness Fact application prioritizes usability, ensuring acces
    - The application includes graphical representations of training progress, showing completed exercises.
 
 ### 1.2.3 Description of the Standard Being Utilized
+In our project, we decided to use JSON-LD as our projects standard. JSON-LD is mainly aiming on linked data and in our project, we will be implementing a forum application which users will search topics related to gym exercises. Since the project highly depends on semantic search and our endpoints include many context that is linked with each other, we wanted to find a standard that supports semantic search. We had other options like activity streams, activitypub, wacg but we decided to choose JSON-LD.
+As the team, we decided to use JSON-LD but couldn’t completely integrated our software with the standard in practice, yet we plan to completely make it compatible until next milestone.
+
+#### 1.2.3.1 Purpose of the standard:
+JSON-LD is a method of encoding linked data using JSON. One goal of the standard that made us choose is the adaptability of transforming existing JSON to JSON-LD. JSON-LD allows data to be serialized in a way that is similar to traditional JSON and our team transfers data mainly using JSON. 
+JSON-LD, by their words in their [official page](https://json-ld.org), is developed for developers to help JSON data interoperate at Web-scale and it is an ideal data format for REST Web services. It is a lightweight linked data format that structures data in a way softwares can understand semantically, That’s why we decided to use this standard.
+#### 1.2.3.2 Benefits
+- Better Searchability: With JSON-LD, search engines and external systems can better recognize and index content on fitness topics like we use in our application: exercises, diet programs and user interactions.
+- Interoperability: JSON-LD makes our forum’s data easy to link and reuse by other apps, which could make future integration with other fitness platforms and search tools smoother.
+- Improved User Experience: JSON-LD should make search results more accurate for users, especially when they look up specific programs, exercises etc.
+
 ### 1.2.4 API Documentation
 API documentation can be accessed [here](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation).
 
@@ -164,12 +175,126 @@ In the project, four different tools were used, and explained below.
 
 ## 2.2 Asım Dağ
 ### 2.2.1 Responsibilites
+I was a part of backend team and mainly worked in the backend of the project. But sometimes I was responsible from the applications integration with frontend into backend too. Mainly, in this milestone my responsibilities were implementing the Like and Bookmark features for posts and storing bookmarked posts in the profile. I also helped other backend related issues when needed like deploying etc. 
 ### 2.2.2 Main Contibutions
+In the Fitness Fact, we wanted to implement a like feature in posts for users. For example, when a signed in user likes a post, we wanted to add a way to show this like to other users. So I implemented a like endpoint, added a post-user relation for likes and added a count that shows the total number of likes made by other users. Detailed information about this can be found in API Contributions part.
+
+Another feature I implemented was bookmark. Similar to like, each post has a bookmark button that helps user to save the post for later use and make it easier to access. Also I had to make sure the post model and profile responses were still functioning correctly after implementing this bookmark feature because adding new relation and fields could break existing database structure. After completing the bookmark button, I also added an endpoint to show the bookmarked posts of the logged in user.
+
 ### 2.2.3 API Contributions
+There were 5 new endpoints I implemented:
+
+1. **Like**:
+   - POST /api/posts/{post_id}/like
+   - This endpoint should be called when user tries to like a post.
+   - There must be a logged in user and its authentication token in headers for this request to response successfully.
+   - Adds a Post-User relation in likes table.
+   - Returns OK response with status code 200 if user is authenticated and post with given id exists. 
+   - if user is not authenticated (guest user), this error returns with status code 401 Unauthorized:
+```json
+{
+    "message": "You must be logged in to perform this action",
+    "timestamp": "2024-11-25T04:54:49.8285567"
+}
+```
+
+2. **Unlike**:
+   - DELETE /api/posts/{post_id}/like
+   - This endpoint should be called when user tries to take their like back from a post, delete the like in other words.
+   - There must be a logged in user and its authentication token in headers for this request to response successfully.
+   - Removes the Post-User relation in likes table if exists.
+   - Returns OK response with status code 200 if user is authenticated and post with given id exists. 
+   - if user is not authenticated (guest user), this error returns with status code 401 Unauthorized:
+```json
+{
+    "message": "You must be logged in to perform this action",
+    "timestamp": "2024-11-25T04:54:49.8285567"
+}
+```
+
+3. **Bookmark**:
+   - POST /api/posts/{post_id}/bookmark
+   - This endpoint should be called when user tries to add the post into their bookmarked posts.
+   - There must be a logged in user and its authentication token in headers for this request to response successfully.
+   - Adds the Post-User relation in bookmarks table.
+   - Returns OK response with status code 200 if user is authenticated and post with given id exists. 
+   - if user is not authenticated (guest user), this error returns with status code 401 Unauthorized:
+```json
+{
+    "message": "You must be logged in to perform this action",
+    "timestamp": "2024-11-25T04:54:49.8285567"
+}
+```
+
+4. **Remove the Bookmark**:
+   - DELETE /api/posts/{post_id}/bookmark
+   - This endpoint should be called when user tries to remove their bookmark of the post, delete the bookmark in other words.
+   - There must be a logged in user and its authentication token in headers for this request to response successfully.
+   - Removes the Post-User relation in bookmarks table if exists.
+   - Returns OK response with status code 200 if user is authenticated and post with given id exists. 
+   - if user is not authenticated (guest user), this error returns with status code 401 Unauthorized:
+```json
+{
+    "message": "You must be logged in to perform this action",
+    "timestamp": "2024-11-25T04:54:49.8285567"
+}
+```
+
+5. **Get all bookmarked posts of the authenticated user**:
+   - GET /api/posts/bookmarked
+   - This endpoint should be called when user wants to list their bookmarked posts.
+   - There must be a logged in user and its authentication token in headers for this request to response successfully.
+   - Returns the list of posts response with status code 200 if user is authenticated. Here is an example response:
+```json
+[
+   {
+      “id”: 128,
+      “content”: “How to recover faster after intense workouts.”,
+      “tags”: [“fitness”],
+      “createdAt”: “2024-11-26T11:57:34.565932”,
+      “username”: “oguzasim”,
+      “trainingProgram”: null,
+      “likeCount”: 1,
+      “imageUrl”: null,
+      “liked”: true,
+      “bookmarked”: true
+   },
+   {
+      “id”: 129,
+      “content”: “Mindfulness and meditation for better focus.”,
+      “tags”: [“Mindfullness”],
+      “createdAt”: “2024-11-26T11:57:34.568765”,
+      “username”: “oguzasim”,
+      “trainingProgram”: null,
+      “likeCount”: 0,
+      “imageUrl”: null,
+      “liked”: false,
+      “bookmarked”: true
+   }
+]
+```
+
+   - if user is not authenticated (guest user), this error returns with status code 401 Unauthorized:
+```json
+{
+    "message": "You must be logged in to perform this action",
+    "timestamp": "2024-11-25T04:54:49.8285567"
+}
+```
+
 ### 2.2.4 Code-Related Significant Issues
+  - [Issue#201](https://github.com/bounswe/bounswe2024group7/issues/201): Enhance Search Functionality for Exercises and Forum Posts. I simply reviewed after Mustafa Ocak implemented it. 
+  - [Issue#202](https://github.com/bounswe/bounswe2024group7/issues/202): Implement Bookmark and Like Features for Posts. 
+  - [Issue#203](https://github.com/bounswe/bounswe2024group7/issues/203): Feature to share training programs in posts. Discussed with Oguz and Mustafa about how to implement it.
+  - [Issue#204](https://github.com/bounswe/bounswe2024group7/issues/204): Tracking mechanism for training programs. Discussed about how the functionality of tracking should be like. 
+  - [Issue#253](https://github.com/bounswe/bounswe2024group7/issues/253): Unit tests for the Post service.
+
 ### 2.2.5 Management-Related Significant Issues
 ### 2.2.6 Pull Requests
+  - [PR#207](https://github.com/bounswe/bounswe2024group7/pull/207): Feature to share training programs in posts. Reviewed it.
+  - [PR#225](https://github.com/bounswe/bounswe2024group7/pull/225): Implemented bookmark and like feature for posts. 
 ### 2.2.7 Additional Information
+I also edited the Standard part of the report and in backend we worked together in most of the part before deploy. Since some of the features were urgent, I included the unit tests issue in here but didnt merged into the release yet. It will be avaliable in next milestone.
 
 ## 2.3 Deniz Bilge Akkoç
 ### 2.3.1 Responsibilites
