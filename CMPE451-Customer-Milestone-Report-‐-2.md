@@ -199,12 +199,136 @@ Trying to run Android Studio was too hard as many different problems happened bo
 
 ## 2.8 Oğuz Hekim
 ### 2.8.1 Responsibilites
-### 2.8.2 Main Contibutions
+As a member of the backend team, I was responsible for managing the database, developing and documenting the API, and handling requests from the frontend teams by providing the necessary endpoints.
+### 2.8.2 Main Contributions
+
+  - Getting exercises from an external API and modifying the model structures according to the new data. [Issue#190](https://github.com/bounswe/bounswe2024group7/issues/190), [PR#191](https://github.com/bounswe/bounswe2024group7/pull/191)
+  - Creating user stories during the lab session. [Issue#189](https://github.com/bounswe/bounswe2024group7/issues/189), [User Stories](https://github.com/bounswe/bounswe2024group7/wiki/User-Stories)
+  - Implementing a feature to share training programs in posts. [Issue#203](https://github.com/bounswe/bounswe2024group7/issues/203), [PR#207](https://github.com/bounswe/bounswe2024group7/pull/207)
+  - Implementing a tracking mechanism for training programs. [Issue#204](https://github.com/bounswe/bounswe2024group7/issues/204), [PR#211](https://github.com/bounswe/bounswe2024group7/pull/211)
+  - Refactoring training program endpoints to add response body to POST requests. [PR#221](https://github.com/bounswe/bounswe2024group7/pull/221)
+  - Adding an optional image URL field for Posts. [PR#222](https://github.com/bounswe/bounswe2024group7/pull/222)
+  - Implementing unit tests for the authentication service. [Issue#226](https://github.com/bounswe/bounswe2024group7/issues/226), [PR#227](https://github.com/bounswe/bounswe2024group7/pull/227)
+  - Refactoring training program endpoints to check ongoing programs. [PR#228](https://github.com/bounswe/bounswe2024group7/pull/228)
+  - Creating API documentation for the project. [Issue#252](https://github.com/bounswe/bounswe2024group7/issues/252), [API Documentation](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation)
+
 ### 2.8.3 API Contributions
+- I developed `/api/exercises` to use the data I have acquired from an external API. 
+- I implemented these new endpoints.
+  -  `/api/training-programs/{trainingProgramId}/exercises/{exerciseId}/complete`
+  - `/api/training-programs/{trainingProgramId}/exercises/{exerciseId}/uncomplete`
+  - `/api/training-programs/{trainingProgramId}/complete` 
+ - In addition to new ones, I modified every endpoint in the Training Program Controller/Service because I changed the structure of the training programs to incorparate new exercise structure and tracking mechanism.
+- The new exercise structure is used inside the new training program structure. There two response types for training programs. One of them is purely the training program that trainer created. The other one is to track the progress of a specific user that has joined that training program. Here are the main response structures for each one:
+  - Exercise: 
+	```json
+	[
+	  {
+	    "id": 0,
+	    "name": "string",
+	    "gifUrl": "string",
+	    "bodyPart": "BACK",
+	    "targetMuscle": "ABDOMINALS",
+	    "equipment": "ASSISTED",
+	    "instructions": [
+	      "string"
+	    ],
+	    "secondaryMuscles": [
+	      "ABDOMINALS"
+	    ]
+	  }
+	]
+	``` 
+   - Training Program (without tracking elements): 
+		```json
+		{
+		    "id": 0,
+		    "title": "string",
+		    "exercises": [
+		      {
+		        "id": 0,
+		        "exercise": {
+		          "id": 0,
+		          "name": "string",
+		          "gifUrl": "string",
+		          "bodyPart": "BACK",
+		          "targetMuscle": "ABDOMINALS",
+		          "equipment": "ASSISTED",
+		          "instructions": [
+		            "string"
+		          ],
+		          "secondaryMuscles": [
+		            "ABDOMINALS"
+		          ]
+		        },
+		        "repetitions": 0,
+		        "sets": 0
+		      }
+		    ],
+		    "description": "string",
+		    "trainerUsername": "string",
+		    "participants": [
+		      "string"
+		    ],
+		    "createdAt": "2024-11-29T12:45:57.388Z"
+		  }
+		```
+    - Training Program (with tracking elements): 
+		```json
+		{
+		  "id": 0,
+		  "title": "string",
+		  "exercises": [
+		    {
+		      "id": 0,
+		      "exercise": {
+		        "id": 0,
+		        "name": "string",
+		        "gifUrl": "string",
+		        "bodyPart": "BACK",
+		        "targetMuscle": "ABDOMINALS",
+		        "equipment": "ASSISTED",
+		        "instructions": [
+		          "string"
+		        ],
+		        "secondaryMuscles": [
+		          "ABDOMINALS"
+		        ]
+		      },
+		      "repetitions": 0,
+		      "sets": 0,
+		      "completed": true
+		    }
+		  ],
+		  "description": "string",
+		  "trainerUsername": "string",
+		  "participants": [
+		    "string"
+		  ],
+		  "status": "ONGOING",
+		  "joinedAt": "2024-11-29T12:47:19.112Z",
+		  "completedAt": "2024-11-29T12:47:19.112Z"
+		}
+		```
+
 ### 2.8.4 Code-Related Significant Issues
+ - [Issue#190](https://github.com/bounswe/bounswe2024group7/issues/190): Pulling exercises with script to enter them to database and creating new exercise structure in the code. 
+  - [Issue#203](https://github.com/bounswe/bounswe2024group7/issues/203): Feature to share training programs in posts.
+  - [Issue#204](https://github.com/bounswe/bounswe2024group7/issues/204): Tracking mechanism for training programs.
+  - [Issue#226](https://github.com/bounswe/bounswe2024group7/issues/226): Unit tests for the authentication service.
 ### 2.8.5 Management-Related Significant Issues
+- [Issue#252](https://github.com/bounswe/bounswe2024group7/issues/252): API documentation for the project.
+- [Issue#189](https://github.com/bounswe/bounswe2024group7/issues/189): User stories.
+
 ### 2.8.6 Pull Requests
-### 2.8.7 Additional Information
+  - [PR#191](https://github.com/bounswe/bounswe2024group7/pull/191): New exercise structure.
+  - [PR#207](https://github.com/bounswe/bounswe2024group7/pull/207): Feature to share training programs in posts.
+  - [PR#211](https://github.com/bounswe/bounswe2024group7/pull/211): Tracking mechanism for training programs.
+  - [PR#221](https://github.com/bounswe/bounswe2024group7/pull/221): Add response body to POST requests for training program endpoints. 
+  - [PR#222](https://github.com/bounswe/bounswe2024group7/pull/222): Optional imageUrl field for Posts. 
+  - [PR#227](https://github.com/bounswe/bounswe2024group7/pull/227): Unit tests for the authentication service.
+  - [PR#228](https://github.com/bounswe/bounswe2024group7/pull/228): Refactoring training program endpoints to check ongoing programs. 
+
 
 # 3. The Software
 
