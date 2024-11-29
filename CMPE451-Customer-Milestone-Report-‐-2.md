@@ -187,6 +187,9 @@ The scope includes:
 #### 1.3.2.2 Mobile
 We used React Native Test Renderer (`npx test`).
 - Implemented unit test for all available components and features within the mobile application.
+---
+#### 1.3.2.3 Frontend
+- Implemented unit test for progressToday component that shows the progress circular bar in React. 
 
 ## 1.4 Planning and Team Process
 ### 1.4.1 Changes to Improve the Development Process
