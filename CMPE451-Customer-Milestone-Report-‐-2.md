@@ -94,6 +94,9 @@ API documentation can be accessed [here](https://github.com/bounswe/bounswe2024g
 #### 1.3.2.1 Backend
 We used JUnit and Mockito for testing.
 - Implemented unit test for all the functions inside AuthenticationService.
+#### 1.3.2.2 Mobile
+We used React Native Test Renderer (`npx test`).
+- Implemented unit test for all available components and features within the mobile application.
 
 ## 1.4 Planning and Team Process
 ### 1.4.1 Changes to Improve the Development Process
@@ -105,7 +108,12 @@ The Project Plan is available on our [Wiki page](https://github.com/bounswe/boun
 ### 1.5.1 Summary of Customer Feedback and Reflections
 Any meeting with the customers obviously helps the team realize the strengths and weaknesses of both the team itself and the application developed by the feedback the customers give and the reflections and reactions they expressed. Their reflections, reactions, and their feedback could be listed as:
 #### 1.5.1.1 Customer Reflections and Reactions
+- Customers were unsatisfied as posting an image was not error-free. Their expectations include at least being able to make any post with all available content successfully. This situation shadowed the success of creating any post without an image.
+- Customers were surprised as it was not possible to delete an exercise after adding it, which could be appreciated as people expect such a basic  operation could be reversible as it does not control vital parts of the application. 
+- Customers were expecting a better scenario in the presentation, which could be possible but due to unexpected problems in the project, some parts that are going to be shown were delayed to the next presentation. 
 #### 1.5.1.2 Customer Feedback
+- Customers suggested that the application shall include a questionaire in the registration process. They probabably believe that one of the main purposes of the forum would be the tracking mechanism. The suggestion of the team was creating a highly inclusive questionaire that going to be added to the register part of the application.
+- Customers recommended that the number of posts could be seen within a page shall be restricted as infinite number of posts are not user-friendly.  This recommendation was evaluated by the team and decided to define some restrictions of the maximum number of posts and programs within a page to the forum.
 ### 1.5.2 Evaluation of the Status of Deliverables
 Compared to the first milestone, we adhered more strictly to the requirement specifications and prioritized the functionalities that identified the characteristic of our application. We tried to increase the similarity of web frontend and mobile frontend especially in the UI aspect which was also expected by the teaching staff. We used more endpoints in frontend apps and avoid using mock components/pages as much as we can. We also updated our deployment by resolving some issues which accelerated the development process of our applications. Corresponding lab reports were prepared encapsulating the work done in the lab and scheduling & distribution of future work which helped us become more organized. Meetings were mostly held within each subgroup rather than the whole group itself therefore we didn't prepare separate meetings notes for these. The intercommunication between subgroups were mostly done in labs. 
 ### 1.5.3 Evaluation of Tools and Processes
@@ -375,6 +383,29 @@ I also edited the Standard part of the report and in backend we worked together 
 - Created Contexes to Connect Server Side and Mobile Application
 - Added Necessary Components to the Mobile Application
 ### 2.6.3 API Contributions
+As worked as a mobile developer, no API endpoints have developed, but instead used some of them in the mobile application.
+- 1) Receiving the Information of a Post From the Database
+```
+const [postState, setPostState] = useState({
+    title: null, 
+    description: null,
+    owner: null,
+    date: null,
+    likeCount: null,
+    commentCount: null
+  });
+```
+The information coming from the database alters these fields from `null`, and displays it by using its related component.
+- 2) Receiving the Information of a Program From the Database
+```
+const [programState, setProgramState] = useState({
+    title: null, 
+    description: null,
+    labels: null,
+    exercises: null
+  });
+```
+Similar to the previous case, the information coming from the database alters these fields from `null`, and displays it by using its related component.
 ### 2.6.4 Code-Related Significant Issues
 - [#186: Similarize the Mobile App with Web](https://github.com/bounswe/bounswe2024group7/issues/186): Our mobile application and the website did not resemble one another, so we have altered the appearance of the mobile application, using the colour palettes of the Web part. This feature enabled to convince customers that these two application belong to the same project.
 - [#193: Add Search Feature to Mobile Application](https://github.com/bounswe/bounswe2024group7/issues/193): This feature enabled to make searches from the visual application and obtain result in the presentation.
