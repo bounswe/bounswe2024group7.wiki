@@ -76,6 +76,8 @@
     * [Elicitation Questions](https://github.com/bounswe/bounswe2024group7/wiki/Elicitation-Questions)
     * [Scenarios](https://github.com/bounswe/bounswe2024group7/wiki/Scenarios)
     * [Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Mock%E2%80%90up-pages-for-scenarios)
+    * [Mock-ups2](https://github.com/bounswe/bounswe2024group7/wiki/Mockups)
+
 
   * [📆 Meeting Notes](./Meeting-Notes)
     * [09/05/2024 Meeting Notes #13](./Meeting-Notes-%2313)
