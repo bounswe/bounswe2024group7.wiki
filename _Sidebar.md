@@ -40,10 +40,10 @@
     * [Lab Report Template](./Lab-Report-Template)
 
   * [📆 Meeting Notes](./Meeting-Notes)
+    * [10/12/2024 Meeting Notes #12](./Meeting-Notes-12)
     * [19/11/2024 Meeting Notes #10](./Meeting-Notes-10)
     * [12/11/2024 Meeting Notes #9](./Meeting-Notes-9)
     * [05/11/2024 Meeting Notes #8](./Meeting-Notes-8)
-    * [02/11/2024 Meeting Notes #7](./Meeting-Notes-%237)
 
   * 🥼 [Lab Reports](./Lab-Notes)
     * [3/12/2024 Lab Report #8](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%238)
