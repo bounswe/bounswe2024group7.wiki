@@ -23,6 +23,7 @@ Three main different activities happened in the 9th Lab. They may be summarized 
 * Program guide
 
 ### Mobile Frontend
+* Log in
 * Complete workout
 * Exercise feedback creation
 
