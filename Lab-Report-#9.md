@@ -42,10 +42,12 @@ Trainer is logged in to his/her account. He/she creates a program. It's beginner
  * Unjoining programs (Check)
  * Joining program (Check) - No programs with same type
  * Program guide
-**Deniz:**
+
+ **Deniz:**
  * Optimize search posts
  * Feedback
-**Hanaa:**
+
+ **Hanaa:**
  * Graphs
  * Training Program Structure
  * Program guide
