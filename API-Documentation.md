@@ -1,4 +1,4 @@
-This the API documentation for FitnessFact. There are general information about endpoints in this wikipage. In order to see example request and response formats for each endpoint open the [OpenAPI specification file](https://github.com/bounswe/bounswe2024group7/blob/5900f79b4c6628a9bdd943b756a0eccee109e7b1/backend/fitnessfact.yaml) in [Swagger Editor](https://editor.swagger.io).
+This the API documentation for FitnessFact. There are general information about endpoints in this wikipage. In order to see example request and response formats for each endpoint open the [OpenAPI specification file](https://github.com/bounswe/bounswe2024group7/blob/main/backend/fitnessfact.yaml) in [Swagger Editor](https://editor.swagger.io).
 
 ## Authorization Overview
 
