@@ -85,6 +85,31 @@ I love skiing, watching football, playing video games and reading novels.
   | Refactoring training program endpoints to check ongoing programs | Medium | 1 hour | 1 hour | [PR#228](https://github.com/bounswe/bounswe2024group7/pull/228) |
   | Creating API documentation | Medium | 1 hour | 1.30 hour | [Issue#252](https://github.com/bounswe/bounswe2024group7/issues/252), [API Documentation](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation) |
 
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Change training program model and existing endpoints. | High | 2 hours | 3 hours | [Issue#261](https://github.com/bounswe/bounswe2024group7/issues/261), [PR#271](https://github.com/bounswe/bounswe2024group7/pull/271) |
+  | Major changes to tracking mechanisms in training programs. | High | 2 hours | 3.5 hours | [PR#272](https://github.com/bounswe/bounswe2024group7/pull/272) |
+  | Adding complete endpoint for exercise of a workout. | High | 1 hour | 1.5 hour | [Issue#268](https://github.com/bounswe/bounswe2024group7/issues/268), [PR#273](https://github.com/bounswe/bounswe2024group7/pull/273) |
+  | Creating endpoint for exercise based progress over time | Medium | 45 minutes | 45 minutes |[Issue#276](https://github.com/bounswe/bounswe2024group7/issues/276), [PR#277](https://github.com/bounswe/bounswe2024group7/pull/277) |
+  | Adding last completed workout date to training program response. | Medium | 30 minutes | 30 minutes | [Issue#301](https://github.com/bounswe/bounswe2024group7/issues/301), [PR#302](https://github.com/bounswe/bounswe2024group7/pull/302) |
+  | Create new endpoints for Training Programs. | Medium | 1 hour | 1 hour | [Issue#327](https://github.com/bounswe/bounswe2024group7/issues/327), [PR#329](https://github.com/bounswe/bounswe2024group7/pull/329) |
+  | Adding completion percentage to training program response. | Medium | 1 hour | 1 hour | [Issue#339](https://github.com/bounswe/bounswe2024group7/issues/339), [PR#340](https://github.com/bounswe/bounswe2024group7/pull/340) |
+  | Changed muscle groups for feedback. | Low | 15 minutes | 15 minutes | [PR#362](https://github.com/bounswe/bounswe2024group7/pull/362) |
+
+</details>
+
+<details>
+  <summary>Week 13</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Links |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+  | Implementing unit test for exercise service | Medium | 1 hour | 1 hour | [Issue#378](https://github.com/bounswe/bounswe2024group7/issues/378), [PR#379](https://github.com/bounswe/bounswe2024group7/pull/379) |
+  | Update API documentations and organize Postman Collection | High | 1.5 hours | 2 hours | [Issue#389](https://github.com/bounswe/bounswe2024group7/issues/389), [API Documentation](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation), [Postman Collections](https://www.postman.com/science-cosmologist-43761281/group7-workspace/overview) |
 
 </details>
 
