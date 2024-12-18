@@ -54,6 +54,8 @@ x-session-token: <session_token>
 | DELETE     | `/api/posts/{postId}/bookmark`   | Remove bookmark from a specific post.                    | Yes                 |
 | GET        | `/api/posts/bookmarked`          | Retrieve bookmarked posts of the authenticated user.      | Yes                 |
 | DELETE     | `/api/posts/{postId}`            | Delete a specific post created by the authenticated user. | Yes                 |
+| GET        | `/api/posts/for-you`            | Fetch posts personalized to the user's fitness goals. Supports pagination with `page` and `size` parameters. | Yes                 |
+| GET     | `/api/posts/explore`            | Fetch posts filtered by tags or explore all. Supports pagination with `page` and `size` parameters. | No |
 
 ---
 
@@ -73,15 +75,19 @@ x-session-token: <session_token>
 | POST       | `/api/training-programs`                             | Create a new training program.                          | Yes                 |
 | GET        | `/api/training-programs/{id}`                        | Retrieve a training program by ID.                      | No                  |
 | DELETE     | `/api/training-programs/{id}`                        | Delete a specific training program by ID.               | Yes                 |
-| POST       | `/api/training-programs/{trainingProgramId}/exercises/{exerciseId}/complete`  | Mark an exercise as completed in a training program.    | Yes                 |
-| POST       | `/api/training-programs/{trainingProgramId}/exercises/{exerciseId}/uncomplete` | Unmark an exercise as incomplete in a training program. | Yes                 |
-| POST       | `/api/training-programs/{trainingProgramId}/complete` | Mark a training program as completed.                   | Yes                 |
+| GET        | `/api/training-programs/{trackingId}/completion-rates` | Get completion rates for exercises in a training program. | Yes              |
+| GET        | `/api/training-programs/{programId}/participants`    | Get a list of usernames of participants in a training program. | No              |
 | POST       | `/api/training-programs/{programId}/join`            | Join a specific training program.                       | Yes                 |
 | DELETE     | `/api/training-programs/{programId}/leave`           | Leave a specific training program.                      | Yes                 |
-| GET        | `/api/training-programs/{programId}/participants`    | Get a list of usernames of participants in a training program. | No              |
+| POST       | `/api/training-programs/{programId}/workout-exercises/{workoutExerciseId}/complete`  | Mark an exercise as completed in a training program.    | Yes                 |
 | GET        | `/api/training-programs/trainer/{username}`          | Get all training programs by a specific trainer.        | No                  |
-| GET        | `/api/training-programs/joined/{username}`           | Get all training programs that a user has joined.       | No                  |
-
+| GET        | `/api/training-programs/joined/{username}`           | Get all training programs that a user has joined.       | Yes                 |
+| GET        | `/api/training-programs/tracking/{trackingId}`       | Get training program with tracking information.         | Yes                 |
+| GET        | `/api/training-programs/recommended`                 | Get recommended training programs with pagination.      | Yes                 |
+| GET        | `/api/training-programs/ongoing/{trainingProgramId}` | Get ongoing training program with tracking details.     | Yes                 |
+| GET        | `/api/training-programs/explore`                     | Explore available training programs with pagination.    | Yes                 |
+| GET        | `/api/training-programs/{trainingProgramId}/rate`    | Get the user's rating for a training program.           | Yes                 |
+| POST       | `/api/training-programs/{trainingProgramId}/rate`    | Rate a specific training program.                       | Yes                 |
 
 ---
 
@@ -90,6 +96,8 @@ x-session-token: <session_token>
 | **Method** | **Endpoint**                   | **Description**                           | **Authentication** |
 |------------|--------------------------------|-------------------------------------------|---------------------|
 | GET        | `/api/exercises`              | Retrieve all exercises available in the system.           | No                  |
+| GET        | `/api/exercises/{id}`             | Retrieve details of a specific exercise by its ID.           | No                  |
+| GET        | `/api/exercises/{id}/progress`    | Retrieve the authenticated user's historical daily progress for an exercise.  | Yes                 |
 
 ---
 
@@ -98,3 +106,22 @@ x-session-token: <session_token>
 | **Method** | **Endpoint**                      | **Description**                                           | **Authentication** |
 |------------|-----------------------------------|-----------------------------------------------------------|---------------------|
 | GET        | `/api/tags`                      | Retrieve all available tags.                              | No                  |
+
+## Survey Endpoints
+
+| **Method** | **Endpoint**                          | **Description**                                | **Authentication** |
+|------------|---------------------------------------|------------------------------------------------|---------------------|
+| GET        | `/api/surveys/user`                  | Retrieve surveys completed by the authenticated user. | Yes                 |
+| POST       | `/api/surveys`                       | Submit survey.                              | Yes                 |
+| GET        | `/api/surveys/fitness-goals`         | Retrieve the fitness goals of the authenticated user. | Yes             |
+| POST       | `/api/surveys/fitness-goals`         | Add fitness goals for the authenticated user.  | Yes                 |
+| DELETE     | `/api/surveys/fitness-goals`         | Remove fitness goals of the authenticated user. | Yes                |
+
+## Feedback Endpoints
+
+| **Method** | **Endpoint**                                 | **Description**                                        | **Authentication** |
+|------------|----------------------------------------------|--------------------------------------------------------|---------------------|
+| POST       | `/api/feedback`                              | Submit feedback.                                       | Yes                 |
+| GET        | `/api/feedback/user/{username}`              | Retrieve feedback for a specific user by username.     | Yes                 |
+| GET        | `/api/feedback/training-program/{id}`        | Retrieve feedback for a specific training program by ID. | Yes              |
+
