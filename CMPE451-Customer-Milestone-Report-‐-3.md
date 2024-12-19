@@ -115,10 +115,90 @@ Follow these steps to test the API using Postman:
 
 ### 1.3.8 Oğuz Hekim - Group 7 - Backend
 #### 1.3.8.1 Responsibilities
+As a member of the backend team, I was responsible for managing the database, developing and documenting the API, and handling requests from the frontend teams by providing the necessary endpoints.
+
 #### 1.3.8.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+* Implemented new endpoints based on requirements and our discussions.
+* Contributed to requirements, prepared class diagram and created project plan. 
+* Prepared a Postman Collection for team to access endpoints more easily
+* Created OpenAPI documentation and created API Documentation wikipage. 
+
+**Code-Related Significant Issues:**
+- [Issue#378](https://github.com/bounswe/bounswe2024group7/issues/378): Implementing unit tests for exercise service.
+- [Issue#339](https://github.com/bounswe/bounswe2024group7/issues/339): Adding completion percentage to training program response.
+- [Issue#327](https://github.com/bounswe/bounswe2024group7/issues/327): Create new endpoints for Training Programs.
+- [Issue#301](https://github.com/bounswe/bounswe2024group7/issues/301): Adding last completed workout date to training program response.
+- [Issue#276](https://github.com/bounswe/bounswe2024group7/issues/276): Creating endpoint for exercise based progress over time.
+- [Issue#268](https://github.com/bounswe/bounswe2024group7/issues/268): Adding complete endpoint for exercise of a workout.
+- [Issue#261](https://github.com/bounswe/bounswe2024group7/issues/261): Change training program model and existing endpoints.
+- [Issue#226](https://github.com/bounswe/bounswe2024group7/issues/226): Unit tests for the authentication service.
+- [Issue#204](https://github.com/bounswe/bounswe2024group7/issues/204): Tracking mechanism for training programs.
+- [Issue#203](https://github.com/bounswe/bounswe2024group7/issues/203): Feature to share training programs in posts.
+- [Issue#190](https://github.com/bounswe/bounswe2024group7/issues/190): Pulling exercises with script to enter them to database and creating new exercise structure in the code.
+- [Issue#173](https://github.com/bounswe/bounswe2024group7/issues/173): Creating new to get training programs of a user.
+- [Issue#166](https://github.com/bounswe/bounswe2024group7/issues/166): Creating endpoint to return posts of a specific user.
+- [Issue#162](https://github.com/bounswe/bounswe2024group7/issues/162): Creating endpoint to get random posts (for milestone 1).
+- [Issue#153](https://github.com/bounswe/bounswe2024group7/issues/153): Creating user related endpoints (profile, follow/unfollow etc.).
+- [Issue#145](https://github.com/bounswe/bounswe2024group7/issues/145): Creating authorization endpoints.
+
+**Management-Related Significant Issues:**
+- [Issue#389](https://github.com/bounswe/bounswe2024group7/issues/389): Update API documentations and organize Postman Collection.
+- [Issue#252](https://github.com/bounswe/bounswe2024group7/issues/252): API documentation for the project.
+- [Issue#189](https://github.com/bounswe/bounswe2024group7/issues/189): User stories.
+- [Issue#182](https://github.com/bounswe/bounswe2024group7/issues/182): Creating project plan.
+- [Issue#141](https://github.com/bounswe/bounswe2024group7/issues/141): Creating class diagram.
+- [Issue#130](https://github.com/bounswe/bounswe2024group7/issues/130): Updating requirements.
+
 #### 1.3.8.3 Pull Requests
+  - [PR#379](https://github.com/bounswe/bounswe2024group7/pull/379): Implemented unit test for Exercise Service.
+  - [PR#362](https://github.com/bounswe/bounswe2024group7/pull/362): Changed muscle groups for feedback.
+  - [PR#340](https://github.com/bounswe/bounswe2024group7/pull/340): Adding completion percentage to training program response.
+  - [PR#329](https://github.com/bounswe/bounswe2024group7/pull/329): Creating new endpoints for training programs.
+  - [PR#302](https://github.com/bounswe/bounswe2024group7/pull/302): Adding last completed workout date to TrainingProgramWithTrackingResponse.
+  - [PR#277](https://github.com/bounswe/bounswe2024group7/pull/277): Creating endpoint for historical exercise based progress.
+  - [PR#273](https://github.com/bounswe/bounswe2024group7/pull/273): Creating complete exercise endpoint.
+  - [PR#272](https://github.com/bounswe/bounswe2024group7/pull/272): Add new tracking mechanisms to training programs.
+  - [PR#271](https://github.com/bounswe/bounswe2024group7/pull/271): Major changes to Training Program Model.
+  - [PR#228](https://github.com/bounswe/bounswe2024group7/pull/228): Refactoring training program endpoints to check ongoing programs. 
+  - [PR#227](https://github.com/bounswe/bounswe2024group7/pull/227): Unit tests for the authentication service.
+   - [PR#222](https://github.com/bounswe/bounswe2024group7/pull/222): Optional imageUrl field for Posts. 
+  - [PR#221](https://github.com/bounswe/bounswe2024group7/pull/221): Add response body to POST requests for training program endpoints. 
+  - [PR#207](https://github.com/bounswe/bounswe2024group7/pull/207): Feature to share training programs in posts.
+  - [PR#211](https://github.com/bounswe/bounswe2024group7/pull/211): Tracking mechanism for training programs.
+  - [PR#191](https://github.com/bounswe/bounswe2024group7/pull/191): New exercise structure.
+  -  [PR#174](https://github.com/bounswe/bounswe2024group7/pull/174): Create endpoint for getting training program for user.
+  -  [PR#172](https://github.com/bounswe/bounswe2024group7/pull/172): Added validation and authentication for creating and deleting programs.
+  -  [PR#169](https://github.com/bounswe/bounswe2024group7/pull/169): Return posts of specific user.
+  -  [PR#165](https://github.com/bounswe/bounswe2024group7/pull/165): Create endpoint to get random posts.
+  -  [PR#154](https://github.com/bounswe/bounswe2024group7/pull/154): Create user endpoints.
+  -  [PR#146](https://github.com/bounswe/bounswe2024group7/pull/146): Create authorization endpoints.
 #### 1.3.8.4 Unit Tests
-#### 1.3.8.5 Additional Information
+**Authentication Service Unit Tests ([Issue#226](https://github.com/bounswe/bounswe2024group7/issues/226))**
+
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Register - Success**                    | Registered a user with a unique username and email.                                                  | Passed                 | User data was correctly saved, and a valid session token was returned.                                   |
+| **Register - Username Exists**            | Attempted to register with a username that already exists.                                           | Passed                 | Registration failed with an "Username already exists" error message, as expected.                        |
+| **Login - Success**                       | Logged in with valid credentials.                                                                    | Passed                 | Correct session token was generated and returned for the user.                                           |
+| **Login - Invalid Credentials**           | Logged in with incorrect credentials.                                                                | Passed                 | Login failed with an "Invalid credentials" error message, as expected.                                   |
+| **Logout - Success**                      | Logged out a user by invalidating the session token.                                                 | Passed                 | User's session token was correctly invalidated in the database.                                          |
+| **Get Authenticated User - Logged In**    | Retrieved details of the currently authenticated user with a valid session token.                    | Passed                 | User details (username, email, and role) were correctly returned.                                        |
+| **Get Authenticated User - Guest User**   | Attempted to retrieve details when no session token was provided.                                    | Passed                 | Returned `null`, indicating no authenticated user.                                                       |
+| **Get Authenticated User Internal - Valid Token** | Retrieved internal user details with a valid session token.                                           | Passed                 | The correct user object was retrieved and matched the session token.                                     |
+| **Get Authenticated User Internal - No Token**    | Attempted to retrieve internal user details without a session token.                                 | Passed                 | Returned `null`, as expected for unauthenticated users.                                                  |
+
+**Exercise Service Unit Tests ([Issue#378](https://github.com/bounswe/bounswe2024group7/issues/378))**
+
+| **Test Case**                                      | **Description**                                                                                  | **Result**              | **Remarks**                                                                                               |
+|----------------------------------------------------|--------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Get All Exercises - Success**                    | Retrieved all exercises from the repository.                                                     | Passed                 | List of exercises was returned, and the repository method was called once.                               |
+| **Get Exercise - Valid ID**                        | Retrieved an exercise by a valid ID.                                                              | Passed                 | The exercise with the given ID was found and returned.                                                   |
+| **Get Exercise - Invalid ID**                      | Attempted to retrieve an exercise with an invalid ID.                                             | Passed                 | An `EntityNotFoundException` was thrown with the appropriate message.                                     |
+| **Get User Exercise Progress - Success**           | Retrieved exercise progress for a user with valid data.                                           | Passed                 | The progress response correctly displayed the exercise and progress data.                                 |
+| **Get User Exercise Progress - Exercise Not Found**| Attempted to retrieve progress for an exercise that does not exist.                              | Passed                 | An `EntityNotFoundException` was thrown when the exercise was not found.                                  |
+| **Get User Exercise Progress - No Tracking Data**  | Retrieved exercise progress when no tracking data exists for the user.                           | Passed                 | The progress response returned an empty progress list as expected.                                        |
+
+----
 
 # 2. Project Artifacts
 ## 2.1 User Manual
