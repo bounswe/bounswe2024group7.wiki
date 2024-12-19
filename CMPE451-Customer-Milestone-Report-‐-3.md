@@ -180,10 +180,75 @@ Follow these steps to test the API using Postman:
 
 ### 1.3.6 Mert Cengiz - Group 7 - Android
 #### 1.3.6.1 Responsibilities
+* Deciding on the Meetings Related to the Entire Group and Organizing Them
+* Dividing the Code-Related or Non-Code-Related Tasks Among Members If Necessary
+* Developing the Mobile Application of the Project
 #### 1.3.6.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+* Implemented new pages on the mobile application and connected to the backend with the endpoints.
+* Contributed to class and use-case diagrams and especially requirements.
+* As the Communicator, communicated with the Instructor or the Assistants if necessary.
+
+**Code-Related Significant Issues:**
+- [Issue#330](https://github.com/bounswe/bounswe2024group7/issues/330): Added program rating mechanism to the mobile application.
+- [Issue#324](https://github.com/bounswe/bounswe2024group7/issues/324): Updated the search mechanism to the mechanism used in the Web application.
+- [Issue#321](https://github.com/bounswe/bounswe2024group7/issues/321): Added feedback page to the mobile application.
+- [Issue#320](https://github.com/bounswe/bounswe2024group7/issues/320): Fixed the endpoints of the survey page as their endpoints had changed.
+- [Issue#294](https://github.com/bounswe/bounswe2024group7/issues/294): Updated the program creation mechanism in the mobile application.
+- [Issue#292](https://github.com/bounswe/bounswe2024group7/issues/292): Added progress graph for progress tracking mechanism.
+- [Issue#283](https://github.com/bounswe/bounswe2024group7/issues/283): Added a survey page to the mobile application.
+- [Issue#245](https://github.com/bounswe/bounswe2024group7/issues/245): Connected feed and profile to the backend.
+- [Issue#208](https://github.com/bounswe/bounswe2024group7/issues/208): Connected search, post and program creation endpoints.
+- [Issue#206](https://github.com/bounswe/bounswe2024group7/issues/206): Added mock data for the demonstration session.
+- [Issue#205](https://github.com/bounswe/bounswe2024group7/issues/205): Added unit tests in the mobile application.
+- [Issue#195](https://github.com/bounswe/bounswe2024group7/issues/195): Connected the mobile application to the server side for the first time.
+- [Issue#193](https://github.com/bounswe/bounswe2024group7/issues/193): Added search component to the mobile application.
+- [Issue#186](https://github.com/bounswe/bounswe2024group7/issues/186): Resembling the mobile application to the Web page.
+- [Issue#164](https://github.com/bounswe/bounswe2024group7/issues/164): Adding components (pages) to the mobile application.
+- [Issue#149](https://github.com/bounswe/bounswe2024group7/issues/149): Connecting Web frontend with the server side.
+- [Issue#147](https://github.com/bounswe/bounswe2024group7/issues/147): Ensuring the mobile application is running.
+- [Issue#136](https://github.com/bounswe/bounswe2024group7/issues/136): Initializing the mobile application with basic pages.
+
+**Managemant-Related Significant Issues:**
+- [Issue#185](https://github.com/bounswe/bounswe2024group7/issues/185): Contributed to the Fifth Lab Report.
+- [Issue#141](https://github.com/bounswe/bounswe2024group7/issues/141): Reviewing the class diagram.
+- [Issue#130](https://github.com/bounswe/bounswe2024group7/issues/130): Updating requirements with new features.
+- [Issue#129](https://github.com/bounswe/bounswe2024group7/issues/129): Initializing the requirements page with initial requirements.
+
 #### 1.3.6.3 Pull Requests
+  -  [PR#346](https://github.com/bounswe/bounswe2024group7/pull/346): Adding more unit tests.
+  -  [PR#328](https://github.com/bounswe/bounswe2024group7/pull/328): Creating and connecting the search page on the mobile application.
+  -  [PR#323](https://github.com/bounswe/bounswe2024group7/pull/323): Adding feedback mechanism and altering survey page in mobile application.
+  -  [PR#317](https://github.com/bounswe/bounswe2024group7/pull/317): Enabling post deletion and connecting progress.
+  -  [PR#296](https://github.com/bounswe/bounswe2024group7/pull/296): Training programs added to the mobile application.
+  -  [PR#293](https://github.com/bounswe/bounswe2024group7/pull/293): Progress graph added to the mobile application.
+  -  [PR#286](https://github.com/bounswe/bounswe2024group7/pull/286): Survey page added to the mobile application.
+  -  [PR#250](https://github.com/bounswe/bounswe2024group7/pull/250): Some bug fixes and updates were made.
+  -  [PR#247](https://github.com/bounswe/bounswe2024group7/pull/247): Connecting post creating feature to the server side.
+  -  [PR#209](https://github.com/bounswe/bounswe2024group7/pull/209): Unit Tests, Mock Diet Page, and Post, Program, Search Endpoints Added.
+  -  [PR#200](https://github.com/bounswe/bounswe2024group7/pull/200): Connecting login and register features to the server side.
+  -  [PR#194](https://github.com/bounswe/bounswe2024group7/pull/194): Adding the searching ability to the mobile application statically.
+  -  [PR#181](https://github.com/bounswe/bounswe2024group7/pull/181): Bug fixes and initial pages added in the mobile application.
+  -  [PR#151](https://github.com/bounswe/bounswe2024group7/pull/151): Creating the home page, login page, and register pages instead of a single static page.
+  -  [PR#139](https://github.com/bounswe/bounswe2024group7/pull/139): Creating the initial version of the mobile application.
 #### 1.3.6.4 Unit Tests
-#### 1.3.6.5 Additional Information
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Render Home Page**  | Rendered the home page  | Passed  | The home page rendered correctly  |
+| **Render Login Page**  | Rendered the login page  | Passed | Rendered the login page correctly |
+| **Render Register Page**  | Rendered the register page | Passed | Rendered the register page correctly. |
+| **Render Search Page** | Rendered the search page | Passed | Rendered the search page correctly.  |
+| **Render Post Creation** | Rendered the post creation page | Passed | Rendered the post creation page correctly |
+| **Render Progam Creation** | Rendered the program creation page | Passed | Rendered the program cration page correctly. |
+| **Render Create Feedback Page** | Rendered the feedback creation page | Passed | Rendered the feedback creation page correctly. |
+| **Render Survey Page** | Rendered the survey page | Passed | Rendered the survey page correctly. |
+| **Log In** | Attempted to login with a `username` and `password` | Passed | Returned `200`, as expected for the response status. |
+| **Register**| Attempted to register with a `username`, `password`, valid `role` and `email`| Passed | Returned `201`, as expected for the response status. |
+| **Get Exercises**| Attempted to fetch all exercises available | Passed | Didn't returned `null`, as expected to obtain some data. |
+| **Create Feedback** | Attempted to create a feedback with a `program`, `body part`, `feedback text`, `week` and `exercise number` | Passed | Returned `201`, as expected for the status. |
+| **Make a Survey** | Attempted to make a survey with a valid `level` and `goals`| Passed | Returned `201`, as expected for the status. |
+| **Submit Progress in a Joined Program** | Attempted to submit progress with a `programId`, `exerciseId`, `newInputs` and a `token`| Passed | Returned `200`, as expected for the status. |
+| **Random Posts In Feed** | Attempted to fetch posts randomly | Passed | Didn't returned `null`, as expected to obtain some data. |
+
 
 ### 1.3.7 Mustafa Ocak - Group 7 - Backend
 #### 1.3.7.1 Responsibilities
