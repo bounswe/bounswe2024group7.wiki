@@ -19,16 +19,49 @@ This is the third customer milestone report of the Group 7 of bounswe2024. This 
 ### 1.1.6 What Could Have Been Done Differently at the Start of The Project
 ## 1.2 Progress Based on Teamwork
 ### 1.2.1 Status Of Requirements
-### 1.2.2 The API Documentation
-The API documentation is available on its [related Wiki page](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation).
-### 1.2.3 Link to The API
-### 1.2.4 Example API Call Corresponding to Core Functionality With Instructions to Access Them - 1
-### 1.2.5 Example API Call Corresponding to Core Functionality With Instructions to Access Them - 2
-### 1.2.6 Example API Call Corresponding to Core Functionality With Instructions to Access Them - 3
-### 1.2.7 Links to The Code in the Project Repository For Each User Interface Design
-### 1.2.8 Screenshots of All Implemented Web and Mobile Interfaces
-### 1.2.9 The Work Completed Towards Applying W3C Standards
-### 1.2.10 Scenario Encompassing All Core Functionalities of The Project
+### 1.2.2 API Endpoints
+The updated API Documentation Wikipage can be accesed [here](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation). This page contains descriptions of each endpoint. For more detailed info such as request and responses, you can open [OpenAPI specification file](https://github.com/bounswe/bounswe2024group7/blob/main/backend/fitnessfact.yaml) in [Swagger Editor](https://editor.swagger.io).
+
+We also have a Postman Workspace to use the enpoints. You can use [this workspace](https://www.postman.com/science-cosmologist-43761281/group7-workspace/request/jjzd1p9/create-training-program) to send requests to the API. In order to make calls with Postman, first select the environment as `prod` in the top right corner. This will send the requests to our deployed API at `http://165.227.166.132:30002/`. 
+
+Follow these steps to test the API using Postman:
+
+#### 1. Register a User
+
+- Select `register` under the **Authentication** collection.
+- In the **Body** tab, you will see an example request body. Change the details here but keep the role as `TRAINEE`.
+- Send the request. 
+- **Response:** You will receive a token in the response. Save this token for authentication in further requests.
+
+#### 2. Join a Training Program
+
+- Select `join training program` under the **Training Program** collection.
+- Go to the **Header** tab and set the value of `x-session-token` to the token obtained from the `register` response.
+- Keep the URL as `{{base_url}}/api/training-programs/11/join`.
+- Send the request.
+- **Response:** You will receive a response object with tracking details, such as `completedAt` and `completionPercentage`.
+
+#### 3. Complete an Exercise
+
+- Select `complete exercise` under the **Training Program** collection.
+- Go to the **Header** tab and set the value of `x-session-token` to the token obtained from the `register` response.
+- Keep the URL as `{{base_url}}/api/training-programs/11/workout-exercises/26/complete`.
+- In the **Body** tab, you can enter the number of reps you did for each set. You can modify the values in the array or leave them as is.
+- Send the request.
+- **Response:** You will receive a similar response as the previous step, but some of the tracking elements, such as `completionPercentage` and `completedAt`, for the first exercise will be updated.
+
+#### 4. Get Exercise Progress
+
+- Select `get exercise progress` under the **Exercise** collection.
+- Go to the **Header** tab and set the value of `x-session-token` to the token obtained from the `register` response.
+- Keep the URL as `{{base_url}}/api/exercises/651/progress`.
+- Send the request.
+- **Response:** In the `progress` field of the response, you will see an array of `completedDate` and `completedCount` pairs. The `completedCount` should equal the sum of the reps you did in each set in the previous step.
+
+### 1.2.3 Links to The Code in the Project Repository For Each User Interface Design
+### 1.2.4 Screenshots of All Implemented Web and Mobile Interfaces
+### 1.2.5 The Work Completed Towards Applying W3C Standards
+### 1.2.6 Scenario Encompassing All Core Functionalities of The Project
 
 ## 1.3 Individual Documentation
 ### 1.3.1 Abdülsamet Alan - Group 7 - Frontend
