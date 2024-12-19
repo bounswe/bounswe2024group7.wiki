@@ -29,9 +29,69 @@ This is the third customer milestone report of the Group 7 of bounswe2024. This 
 ### 1.1.3 Final Release Notes
 ### 1.1.4 Changes Made or Planned Based on Previous Milestones
 ### 1.1.5 Reflections Related to Final Milestone Demo and Lessons Learned 
-### 1.1.6 What Could Have Been Done Differently at the Start of The Project
+### 1.1.6 What Could Have Been Done Differently at the Beginning of The Project
+Obviously our choices throughout the semester has determined our progress and the quality of our final product. Although all of our members put their best effort throughout the semester, there were three essential points that determine the final product, which could be listed as:
+1. **Frequency of Meetings:** We have chosen to have only one meeting per week as we first though it is sufficient. In fact it was not a problem in requirement specification and design phases. On the other hand, in the implementation phase, more meetings were needed, and finding a suitable time slot for everyone was difficult as all members have filled their time with their other jobs.
+2. **More Meetings With The Customer:** One of the major problems that our team has encountered was the late demands of the customer. Customer demanded many features that was not mentioned in the [Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project) as their thoughts were different from ours. The miscommunication was detected and solved too late, with a burden of extremely increased additional work to the team.
+3. **Determining the Subteams:** At the very beginning, our team was not strictly divided into three subteams, but instead, a more flexible approach was preferred, which is that every member should be able to perform what is necessary. Though this approach seems more efficient in theory, it did not work due to not only technical problems encountered especially in Android Studio and the prior knowledge of some group members, but also the return of increased learning curve which is impossible to handle within a short amount of time.
+
 ## 1.2 Progress Based on Teamwork
 ### 1.2.1 Status Of Requirements
+| Requirement Number | Progress| 
+| :---: | :---: |
+| 1.1.1.1.1 | In Progress | 
+| 1.1.1.1.2 | In Progress | 
+| 1.1.1.2 | Completed | 
+| 1.1.1.3 | Completed | 
+| 1.1.1.4 | Not Started | 
+| 1.1.2.1 | Completed | 
+| 1.1.2.2 | Completed | 
+| 1.1.3.1.1 | Completed |
+| 1.1.3.1.1.1 | Completed |
+| 1.1.3.1.1.2 | In Progress |
+| 1.1.3.1.1.3 | In Progress |
+| 1.1.3.1.2 | Completed |
+| 1.1.3.1.3 | Completed |
+| 1.1.3.2.1 | Completed |
+| 1.1.3.2.2 | Completed |
+| 1.1.3.2.3 | Completed |
+| 1.1.3.2.4 | Completed |
+| 1.1.3.3.1 | Completed |
+| 1.1.3.4.1 | Not Started |
+| 1.1.4 | Not Started |
+| 1.1.5.1 | Completed |
+| 1.1.5.2 | Not Started |
+| 1.1.5.3 | In Progress |
+| 1.1.5.4 | Not Started |
+| 1.1.5.5 | In Progress |
+| 1.1.5.6 | Completed |
+| 1.1.5.7 | Completed |
+| 1.1.6.1 | Completed |
+| 1.1.6.2 | Completed |
+| 1.1.6.3 | Completed |
+| 1.1.6.4 | Completed |
+| 1.1.6.5 | Not Started|
+| 1.1.7 | In Progress |
+| 1.1.8.1 | Completed |
+| 1.1.8.2 | Not Started |
+| 1.1.9.1 | Completed |
+| 1.1.9.2 | In Progress |
+| 1.1.9.3 | In Progress |
+| 1.2.1 | Completed |
+| 1.2.2.1.1 | In Progress |
+| 1.2.2.1.2 | In Progress |
+| 1.2.2.1.3 | Completed |
+| 1.2.2.2.1 | In Progress |
+| 1.2.3 | Completed |
+| 1.2.4.1 | Completed |
+| 1.2.4.2 | Completed |
+| 1.2.4.3 | In Progress |
+| 1.2.4.4 | Completed |
+| 2.1 | Completed |
+| 2.2 | Completed |
+| 2.3 | Not Started |
+| 2.4 | Completed |
+
 ### 1.2.2 API Endpoints
 The updated API Documentation Wikipage can be accesed [here](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation). This page contains descriptions of each endpoint. For more detailed info such as request and responses, you can open [OpenAPI specification file](https://github.com/bounswe/bounswe2024group7/blob/main/backend/fitnessfact.yaml) in [Swagger Editor](https://editor.swagger.io).
 
