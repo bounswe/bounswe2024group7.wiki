@@ -13,6 +13,19 @@ This is the third customer milestone report of the Group 7 of bounswe2024. This 
 ## 1.1 Executive Summary
 ### 1.1.1 Summary of The Project Status
 ### 1.1.2 Status of Deliverables
+| Deliverable | Progress | Link |
+| :---: | :---: | :---: | 
+| Communication Plan | Delivered and Completed | [Communication Plan](https://github.com/bounswe/bounswe2024group7/wiki/Communication-Plan) |
+| Project Plan | Delivered and Completed  | [Project Plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan) |
+| UML Diagrams | Delivered and Completed  | [UML Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/UML-Sequence-Diagrams) |
+| Requirements | Delivered and Completed  | [Requirements](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project) |
+| Mock-ups and Scenarios | Delivered and Completed  | [Scenarios with Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios) |
+| Meeting Notes | Delivered and Completed  | [Meeting Notes](https://github.com/bounswe/bounswe2024group7/wiki/Meeting-Notes) |
+| Lab Reports | Delivered and Completed  | [Lab Reports](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Notes) |
+| Milestone Report | Delivered and Completed  | [Milestone Report](https://github.com/bounswe/bounswe2024group7/wiki/CMPE451-Customer-Milestone-Report-%E2%80%90-3) |
+| Responsibility Assignment Matrix (RAM) | Delivered and Completed  | [RAM](https://github.com/bounswe/bounswe2024group7/wiki/Responsivity-Assignment-Matrix-(RAM)) |
+| User Stories | Delivered and Completed  | [User Stories](https://github.com/bounswe/bounswe2024group7/wiki/User-Stories) |
+| API Documentation | Delivered and Completed  | [API Documentation](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation) |
 ### 1.1.3 Final Release Notes
 ### 1.1.4 Changes Made or Planned Based on Previous Milestones
 ### 1.1.5 Reflections Related to Final Milestone Demo and Lessons Learned 
