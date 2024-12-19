@@ -139,6 +139,8 @@ Follow these steps to test the API using Postman:
 
 ### 1.2.3 Links to The Code in the Project Repository For Each User Interface Design
 ### 1.2.4 Screenshots of All Implemented Web and Mobile Interfaces
+
+You can access the screenshots of all implemented web and mobile interfaces [here](https://github.com/bounswe/bounswe2024group7/wiki/Screenshots-of-All-Implemented-Web-and-Mobile-Interfaces).
 ### 1.2.5 The Work Completed Towards Applying W3C Standards
 ### 1.2.6 Scenario Encompassing All Core Functionalities of The Project
 
@@ -371,4 +373,10 @@ Backend Deploy Link
 </summary>
 
 http://165.227.166.132:30002/
+</details>
+<details>
+<summary>
+Apk Drive Link
+</summary>
+https://drive.google.com/file/d/1C-YGDgR_8HFFwCerrPJ3Lkl5kQrZ8MvG/view?usp=sharing
 </details>
