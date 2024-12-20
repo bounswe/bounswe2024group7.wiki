@@ -251,8 +251,18 @@ You can access the screenshots of all implemented web and mobile interfaces [her
 
 ### 1.3.3 Deniz Bilge Akkoç - Group 7 - Frontend
 #### 1.3.3.1 Responsibilities
+* Developing necessary components/features for the web application.  
+* Connecting web features to the backend.  
+* Debugging and testing the web application.  
+
 #### 1.3.3.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+- [Issue#335](https://github.com/bounswe/bounswe2024group7/issues/335): Improving search
+- [Issue#370](https://github.com/bounswe/bounswe2024group7/issues/370): Implementing giving feedback and displaying page
+- [Issue#248](https://github.com/bounswe/bounswe2024group7/issues/248): Implementing show program page (not used in the latest version because two people implemented the same page)
 #### 1.3.3.3 Pull Requests
+- [PR#303](https://github.com/bounswe/bounswe2024group7/pull/303) : implemented modal page
+- [PR#374](https://github.com/bounswe/bounswe2024group7/pull/374) : fixed a bug in search page
+- [PR#371](https://github.com/bounswe/bounswe2024group7/pull/371) : added feedback pages
 #### 1.3.3.4 Unit Tests
 #### 1.3.3.5 Additional Information
 
