@@ -26,9 +26,37 @@
 ### Web 
 #### Gust User Interface
 ![guest user](https://github.com/user-attachments/assets/35fa163a-ac7b-428a-8f08-c7e9533992d4)
+#### Gust User Explore Posts Section
 ![guest explore](https://github.com/user-attachments/assets/92c15776-aa7d-4714-be3c-9bd56b67f220)
+#### Gust User View Training Program Description
+("Visit Training Page" should navigate to Training program page, but when you are not signed up, it takes a long time to load that page!)
 ![guest view training description](https://github.com/user-attachments/assets/e95b3a32-d1e2-4b46-a7a9-6cb05de68c8c)
 
+#### Sign Up 
+![register](https://github.com/user-attachments/assets/b16a5cbc-55d9-4afc-befe-9b06aaf847a1)
+#### Sign Up Example
+![signup details](https://github.com/user-attachments/assets/f69284be-a7b6-4787-a784-211580f41d83)
+#### First Page After Signing Up, "For you" posts' section
+![after signing up](https://github.com/user-attachments/assets/346a0941-b26e-43a6-a911-4c9f3a8dc693)
+
+#### Signed up user "Explore" posts' section
+![Explore](https://github.com/user-attachments/assets/64bc081e-15cf-4e05-9b7c-ade0aa022dea)
+
+#### Post like and save
+(Bug: you need to refresh the page to see updates in like and save actions.)
+![post like and save (with refresh)](https://github.com/user-attachments/assets/2dcf8885-1822-4a53-aff0-e5e9f681f926)
+#### Follow another User
+![Follow](https://github.com/user-attachments/assets/bda529c9-aca9-47f5-89d5-dc6a74cb61d3)
+#### Join Training Program
+![Join Program](https://github.com/user-attachments/assets/ac210b40-1b89-4b07-8a5d-3416dfcb206b)
+#### Profile
+![profile](https://github.com/user-attachments/assets/6bcecfe5-496b-4ad8-acdf-97e696cde9a4)
+#### Bookmarked posts in profile
+![saved posts](https://github.com/user-attachments/assets/3e53b67f-fbca-4fcf-895b-9adf0416edf8)
+#### Joined programs in profile
+![joined programs](https://github.com/user-attachments/assets/4367726e-cfdb-49aa-b2f7-bcaedee424ba)
+#### Progress in profile
+![no progress yet](https://github.com/user-attachments/assets/78774ea3-390d-421c-b55e-ee746469736f)
 
 ***
 
