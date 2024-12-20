@@ -92,15 +92,16 @@ This is the third customer milestone report of the Group 7 of bounswe2024. This 
 
 ---
 
-#### 1.1.4.5 Recommended Posts in Feed
+#### 1.1.4.5 Recommended Posts and Training Programs in Feed
 
 **Previous Design:**  
-- No optimized algorithm for post recommendations on the feed page.
+- No optimized algorithm for post and training programs recommendations on the feed page.
 
 **Current Design and Implementation:**
 - The sign-up form includes fields for Level and Interest Area, which are added to the user's profile.
 - Posts in the "For You" section are suggested based on the user's chosen preferences.
 - An "Explore" section is added, where the user can view posts from any interest area.
+- The training programs' recommendation section is ordered based on the number of users who have joined each program, with the program that has the most users displayed at the top of the recommendations.
 
 **Proposed Improvements:**
 - The user should be able to change their level and topic of interest after signing up.
