@@ -467,15 +467,23 @@ You can access the screenshots of all implemented web and mobile interfaces [her
 #### 1.3.7.3 Pull Requests
 **PRs:**
 
-- [PR#380](https://github.com/bounswe/bounswe2024group7/pull/379): *Add Unit test for Survey Service*
+
+- [PR#380](https://github.com/bounswe/bounswe2024group7/pull/380): *Add Unit test for Survey Service*  
 - [PR#352](https://github.com/bounswe/bounswe2024group7/pull/352): *Change rating mechanism and query parameters of rating endpoint*  
-- [PR#319](https://github.com/bounswe/bounswe2024group7/pull/319): *Split feed section to seperate pages fav list and explore*  
-- [PR#310](https://github.com/bounswe/bounswe2024group7/pull/310): *Fix feedback and survey endpoint authenticaiton*  
-- [PR#289](https://github.com/bounswe/bounswe2024group7/pull/289): *Change Survey Identifier to username.*  
-- [PR#287](https://github.com/bounswe/bounswe2024group7/pull/287): *Add training program rating mechanism.*  
+- [PR#319](https://github.com/bounswe/bounswe2024group7/pull/319): *Update Feed endpoint, split feed section to separate pages fav list and explore*  
+- [PR#310](https://github.com/bounswe/bounswe2024group7/pull/310): *Fix feedback API and survey API endpoints authentication*  
+- [PR#289](https://github.com/bounswe/bounswe2024group7/pull/289): *Change Survey API endpoint identifier to username.*  
+- [PR#287](https://github.com/bounswe/bounswe2024group7/pull/287): *Add training program endpoint and new rating mechanism.*  
 - [PR#282](https://github.com/bounswe/bounswe2024group7/pull/282): *Merge Weekly Completion Endpoint.*  
-- [PR#279](https://github.com/bounswe/bounswe2024group7/pull/279): *Survey Service Update.*  
-- [PR#274](https://github.com/bounswe/bounswe2024group7/pull/274): *Add Feedback Service.*  
+- [PR#279](https://github.com/bounswe/bounswe2024group7/pull/279): *Survey (Service) Endpoint Update.*  
+- [PR#274](https://github.com/bounswe/bounswe2024group7/pull/274): *Add Feedback (Service) Endpoint.*  
+- [PR#224](https://github.com/bounswe/bounswe2024group7/pull/224): *Add Tag Endpoint*  
+- [PR#223](https://github.com/bounswe/bounswe2024group7/pull/223): *Add Search Endpoint*  
+- [PR#175](https://github.com/bounswe/bounswe2024group7/pull/175): *Implement Join Training Program Endpoint*  
+- [PR#170](https://github.com/bounswe/bounswe2024group7/pull/170): *Create Training Program Endpoint*  
+- [PR#159](https://github.com/bounswe/bounswe2024group7/pull/159): *Implement Exercise (Service) Endpoint and Repository*  
+- [PR#152](https://github.com/bounswe/bounswe2024group7/pull/152): *Add Exercise Model and Migration, DB schema change*  
+
 
 #### 1.3.7.4 Unit Tests
 
