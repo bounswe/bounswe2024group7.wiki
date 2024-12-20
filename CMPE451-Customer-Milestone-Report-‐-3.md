@@ -167,7 +167,7 @@ Obviously our choices throughout the semester has determined our progress and th
 | 1.2.2.1.2 | In Progress |
 | 1.2.2.1.3 | Completed |
 | 1.2.2.2.1 | In Progress |
-| 1.2.3 | Completed |
+| 1.2.3 | Started|
 | 1.2.4.1 | Completed |
 | 1.2.4.2 | Completed |
 | 1.2.4.3 | In Progress |
@@ -217,6 +217,16 @@ Follow these steps to test the API using Postman:
 - **Response:** In the `progress` field of the response, you will see an array of `completedDate` and `completedCount` pairs. The `completedCount` should equal the sum of the reps you did in each set in the previous step.
 
 ### 1.2.3 Links to The Code in the Project Repository For Each User Interface Design
+#### 1.2.3.1 Web
+* [Profile Page](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/profilePage.component.jsx)
+* [Reminder Card of Active Workouts' Exercises Component in Feed Page](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/UserJoinedProgramsCard.component.jsx)
+* [Training Program Page](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/Training.component.jsx)
+* [Progress Graphs Component in Profile Page](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/ProgressGraphs.component.jsx)
+* [Exercise Details Modal](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/Detailed_Ex_Modal.component.jsx)
+* [Workout Details Modal](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/Detailed_Workout_Modal.component.jsx)
+* [Training Program Details Modal](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/Detailed_Training_Modal.component.jsx)
+#### 1.2.3.2 Mobile
+
 ### 1.2.4 Screenshots of All Implemented Web and Mobile Interfaces
 
 You can access the screenshots of all implemented web and mobile interfaces [here](https://github.com/bounswe/bounswe2024group7/wiki/Screenshots-of-All-Implemented-Web-and-Mobile-Interfaces).
