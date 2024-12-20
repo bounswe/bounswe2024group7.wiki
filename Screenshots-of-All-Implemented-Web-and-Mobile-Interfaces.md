@@ -8,7 +8,7 @@
   - [Post like and save](#post-like-and-save)  
   - [Follow another User](#follow-another-user)  
   - [Join Training Program](#join-training-program)  
-  - [Profile](#profile)  
+  - [Trainee Profile](#trainee-profile)  
   - [Training Program Page](#training-program-page)  
   - [View Workout Description](#view-workout-description)  
   - [Start Session!](#start-session)  
@@ -75,8 +75,8 @@ Signed up user "Explore" posts' section
 ![Follow](https://github.com/user-attachments/assets/bda529c9-aca9-47f5-89d5-dc6a74cb61d3)
 #### Join Training Program
 ![Join Program](https://github.com/user-attachments/assets/ac210b40-1b89-4b07-8a5d-3416dfcb206b)
-#### Profile
-![profile](https://github.com/user-attachments/assets/6bcecfe5-496b-4ad8-acdf-97e696cde9a4)
+#### Trainee Profile
+![Trainee profile](https://github.com/user-attachments/assets/6bcecfe5-496b-4ad8-acdf-97e696cde9a4)
 #### Bookmarked posts in profile
 ![saved posts](https://github.com/user-attachments/assets/3e53b67f-fbca-4fcf-895b-9adf0416edf8)
 #### Joined programs in profile
