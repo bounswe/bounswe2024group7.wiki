@@ -227,9 +227,41 @@ You can access the screenshots of all implemented web and mobile interfaces [her
 
 ### 1.3.5 Hanaa Zaqout - Group 7 - Frontend
 #### 1.3.5.1 Responsibilities
+* Developing necessary components/features for the web application.  
+* Connecting web features to the backend.  
+* Debugging and testing the web application.  
+
 #### 1.3.5.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+* Joined customer feedback meetings and took notes.  
+* Contributed to mockup creation.  
+* Implemented a new training program page for the web.  
+* Implemented reminder cards to notify users of their current active exercises.  
+* Implemented modals that show details about training programs, workouts, and exercises.  
+* Implemented progress graphs for each trained target muscle on the profile page.  
+
+**Code-Related Significant Issues:**  
+- [Issue#259](https://github.com/bounswe/bounswe2024group7/issues/259): Feature request for a new detailed training program from the backend team based on updated mockups.  
+- [Issue#260](https://github.com/bounswe/bounswe2024group7/issues/260): Implement detailed training program considering the updated mockups.  
+- [Issue#318](https://github.com/bounswe/bounswe2024group7/issues/318): Requested help in debugging: progress data not reflected on frontend after a successful POST request.  
+- [Issue#382](https://github.com/bounswe/bounswe2024group7/issues/382): Added progress graphs for each trained target muscle on the profile page.  
+- [Issue#384](https://github.com/bounswe/bounswe2024group7/issues/384): Added a reminder card on the feed page for current active exercises.  
+- [Issue#386](https://github.com/bounswe/bounswe2024group7/issues/386): Added a detailed training modal where users can display all exercises of specific training program.
+- [Issue#387](https://github.com/bounswe/bounswe2024group7/issues/387): Added a detailed workout modal where users can display the details of all exercises in a specific workout. 
+- [Issue#388](https://github.com/bounswe/bounswe2024group7/issues/388): Added a detailed exercise modal where users can display exercise details and submit their progress.  
+
+**Management-Related Significant Issues:**  
+- [Issue#258](https://github.com/bounswe/bounswe2024group7/issues/258): Created mockups with Asim based on customer feedback.  
+
 #### 1.3.5.3 Pull Requests
-#### 1.3.5.4 Unit Tests
+- [PR#322](https://github.com/bounswe/bounswe2024group7/pull/322): Training program updated.  
+- [PR#344](https://github.com/bounswe/bounswe2024group7/pull/344): Add supporting features to the training program.  
+- [PR#363](https://github.com/bounswe/bounswe2024group7/pull/363): Progress graphs for target muscles.  
+
+#### 1.3.5.4 Tests
+| **User Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Progress Graph for Each Target Muscle**  | [Issue#383](https://github.com/bounswe/bounswe2024group7/issues/383)  | Passed  |   |  
+| **Test Active Program Reminder for Full Body Strength Program**  | [Issue#385](https://github.com/bounswe/bounswe2024group7/issues/385)  | Passed  |   |  
 #### 1.3.5.5 Additional Information
 
 ### 1.3.6 Mert Cengiz - Group 7 - Android
