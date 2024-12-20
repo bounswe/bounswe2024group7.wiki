@@ -134,13 +134,13 @@ Loing with a trainer account
 ![under recommended](https://github.com/user-attachments/assets/1c901f62-4330-4509-a202-5af81efad538)
 
 ![new posts](https://github.com/user-attachments/assets/1df0560b-6c0c-49bb-a4ae-e13d9b513287)
+my posts under profile page.
 ![under my posts](https://github.com/user-attachments/assets/6dec0624-e1a4-44df-b41e-c34653ebd480)
-![under my posts](https://github.com/user-attachments/assets/c05c2de2-24bb-4662-8a0c-eb7737b4e98d)
 
 #### Search By Muscle
+**Search icon at top right of the page.**
 ![search by muscle](https://github.com/user-attachments/assets/44176824-be26-4337-96b8-8329bab74ec6)
 #### Search By keyword
-![Opera Snapshot_2024-12-20_175512_165 227 166 132](https://github.com/user-attachments/assets/eeda44e9-d34c-41f9-be85-eb9cfbb7fb94)
 ![cardio](https://github.com/user-attachments/assets/6861a07f-eb50-4ab5-98bb-d9389938738a)
 ![posts res](https://github.com/user-attachments/assets/f17eb2e6-7bf8-4616-b6ba-ffdb6fbc8af5)
 ![res2](https://github.com/user-attachments/assets/be7feb97-1825-4e6b-9fd8-45ec3c386dbc)
