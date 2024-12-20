@@ -244,10 +244,138 @@ You can access the screenshots of all implemented web and mobile interfaces [her
 
 ### 1.3.2 Asım Dağ - Group 7 - Backend
 #### 1.3.2.1 Responsibilities
+As a backend team's member, I was responsible from implementing post and recommendation related features, checking the compatibility of endpoints with requests from frontend and mobile, and other backend related issues like database and security management etc.
+Before milestone 3, I both worked for mobile and backend. The details can be found in other milestone reports.
 #### 1.3.2.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+- I worked for the recommendation system mainly.
+- I implemented user's preferences based post and training program recommendation system.
+- For posts, I added the endpoints about liking a post and bookmarking a post.
+- I also implemented the logic to add the favorite tags of a user into the database.
+- In report, I filled the User Manual and System Manual for Backend.
+- These are for the issues between milestone 2 and milestone 3. The other responsibilities of mine can be found in second milestone report.
+
+**Code-Related Significant Issues:**
+- [Issue#337](https://github.com/bounswe/bounswe2024group7/issues/337): Implement ordering for posts pages.
+- [Issue#334](https://github.com/bounswe/bounswe2024group7/issues/334): Implement Recommendation System for Training Programs in Backend.
+- [Issue#315](https://github.com/bounswe/bounswe2024group7/issues/315): Removing username from Survey request and response to apply authentication.
+- [Issue#313](https://github.com/bounswe/bounswe2024group7/issues/313): Bug Fix: some enum values require local encodings in backend.
+- [Issue#276](https://github.com/bounswe/bounswe2024group7/issues/276): Create endpoint for exercise based progress over time.
+- [Issue#275](https://github.com/bounswe/bounswe2024group7/issues/275): Add Survey for Registration.
+- [Issue#270](https://github.com/bounswe/bounswe2024group7/issues/270): Add weekly completion endpoint (tracking mechanism).
+- [Issue#269](https://github.com/bounswe/bounswe2024group7/issues/269): Add workout based progress (tracking mechanism).
+- [Issue#268](https://github.com/bounswe/bounswe2024group7/issues/268): Add finish endpoint for exercise of workout.
+- [Issue#265](https://github.com/bounswe/bounswe2024group7/issues/265): Add week based progress (tracking mechanism).
+- [Issue#264](https://github.com/bounswe/bounswe2024group7/issues/264): Add Total Progress Percent for joined Training Program(tracking mechanism).
+- [Issue#263](https://github.com/bounswe/bounswe2024group7/issues/263): Add Rating (evaluation mechanism) for Training Program.
+- [Issue#261](https://github.com/bounswe/bounswe2024group7/issues/261): Change Training Program Model.
+- [Issue#253](https://github.com/bounswe/bounswe2024group7/issues/253): Merge the Unit Tests for PostService and PostController in backend written in local.
+- [Issue#204](https://github.com/bounswe/bounswe2024group7/issues/204): Implement Tracking Mechanism for Training Programs.
+- [Issue#203](https://github.com/bounswe/bounswe2024group7/issues/203): Implement Feature to Share Training Program in Posts.
+- [Issue#202](https://github.com/bounswe/bounswe2024group7/issues/202): Implement Bookmark and Like Features for Posts.
+- [Issue#201](https://github.com/bounswe/bounswe2024group7/issues/201): Implement / enhance Search functionality.
+- [Issue#164](https://github.com/bounswe/bounswe2024group7/issues/164): Add Components To Mobile.
+- [Issue#147](https://github.com/bounswe/bounswe2024group7/issues/147): Run Mobile Application.
+- [Issue#136](https://github.com/bounswe/bounswe2024group7/issues/136): Initialize Mobile Application.
+
+**Management-Related Significant Issues:**
+- [Issue#258](https://github.com/bounswe/bounswe2024group7/issues/258): Create Mockups.
+- [Issue#184](https://github.com/bounswe/bounswe2024group7/issues/184): Commit the report of milestone 1.
+- [Issue#157](https://github.com/bounswe/bounswe2024group7/issues/157): Mock Data for Presentation.
+- [Issue#142](https://github.com/bounswe/bounswe2024group7/issues/142): Create Use Case Diagrams.
+- [Issue#131](https://github.com/bounswe/bounswe2024group7/issues/131): Contribute and Update Use Case Scenarios.
 #### 1.3.2.3 Pull Requests
+  - [PR#381](https://github.com/bounswe/bounswe2024group7/pull/381): Added 9 tests for Post endpoints and 9 passes.
+  - [PR#345](https://github.com/bounswe/bounswe2024group7/pull/345): Implemented recommendation to trainingPrograms.
+  - [PR#338](https://github.com/bounswe/bounswe2024group7/pull/338): Implemented order by likes in descending order.
+  -  [PR#319](https://github.com/bounswe/bounswe2024group7/pull/319): Seperate feed section to seperate pages fav list and explore.
+  -  [PR#316](https://github.com/bounswe/bounswe2024group7/pull/316): removed redundant username field from Survey related requests.
+  -  [PR#314](https://github.com/bounswe/bounswe2024group7/pull/314): added Locale English to the uppercase function.
+  -  [PR#256](https://github.com/bounswe/bounswe2024group7/pull/256): Lab 8 PR.
+  -  [PR#225](https://github.com/bounswe/bounswe2024group7/pull/225): Implemented bookmark and like feature for posts.
+  -  [PR#181](https://github.com/bounswe/bounswe2024group7/pull/181): Mobile branch.
 #### 1.3.2.4 Unit Tests
+**Post Controller Unit Tests ([PR#381](https://github.com/bounswe/bounswe2024group7/pull/381))**
+
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Create Post - Success** | Tests creating a new post with content and tags | Passed | Verified that the service correctly processes the request and returns the created post with expected fields |
+| **Fetch Posts - With Tags** | Tests retrieving posts filtered by specific tags | Passed | Successfully returns filtered posts when tags are provided in the request |
+| **Fetch Posts - Without Tags** | Tests retrieving all posts when no tags are specified | Passed | Correctly falls back to returning all posts when no filtering is requested |
+| **Delete Post - Success** | Tests successful deletion of a post by its ID | Passed | Confirms proper authorization and successful deletion with appropriate success message |
+| **Delete Post - Unauthorized** | Tests deletion attempt without proper authorization | Passed | Correctly returns forbidden status when user lacks permission to delete |
+| **Get Random Posts - Success** | Tests retrieving a specified number of random posts | Passed | Successfully returns the requested number of random posts from the available pool |
+| **Like Post - Success** | Tests the post liking functionality | Passed | Confirms that a post can be liked by an authorized user |
+| **Unlike Post - Success** | Tests the post unliking functionality | Passed | Verifies that a previously liked post can be unliked |
+| **Get Bookmarked Posts - Success** | Tests retrieving all posts bookmarked by the user | Passed | Successfully returns the list of posts that the user has bookmarked |
+
+
 #### 1.3.2.5 Additional Information
+
+### 1.3.3 Deniz Bilge Akkoç - Group 7 - Frontend
+#### 1.3.3.1 Responsibilities
+#### 1.3.3.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+#### 1.3.3.3 Pull Requests
+#### 1.3.3.4 Unit Tests
+#### 1.3.3.5 Additional Information
+
+### 1.3.4 Eren Pakelgil - Group 7 - Android
+#### 1.3.4.1 Responsibilities
+* Developing necessary components/features for mobile application
+* Connecting mobile features with backend
+* Debugging & Testing Mobile App
+#### 1.3.4.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+* Implementing new program design structure to mobile
+* Implementing features related to recently created endpoints
+* Testing and debugging code changes using Android Studio emulator
+
+**Code-Related Significant Issues:**
+- [Issue#280](https://github.com/bounswe/bounswe2024group7/issues/280): Issue for adding new components that reflect the updated design for nested training program structure for mobile
+- [Issue#285](https://github.com/bounswe/bounswe2024group7/issues/285): Issue for adding exercise detail component for mobile
+- [Issue#290](https://github.com/bounswe/bounswe2024group7/issues/290): Issue for implementing program join/leave feature for mobile
+- [Issue#292](https://github.com/bounswe/bounswe2024group7/issues/292): Issue for adding progress graph to progress tracker component for mobile
+- [Issue#294](https://github.com/bounswe/bounswe2024group7/issues/294): Issue for updating program creation page and request for mobile
+- [Issue#320](https://github.com/bounswe/bounswe2024group7/issues/320): Issue for updating survey page according to updated endpoint response for mobile
+- [Issue#324](https://github.com/bounswe/bounswe2024group7/issues/324): Issue for updating the search mechanism for mobile 
+- [Issue#325](https://github.com/bounswe/bounswe2024group7/issues/325): Issue for connecting workout&week pages to backend for mobile
+- [Issue#325](https://github.com/bounswe/bounswe2024group7/issues/325): Issue for connecting workout&week pages to backend for mobile
+- [Issue#330](https://github.com/bounswe/bounswe2024group7/issues/330): Issue for adding rate program feature for mobile
+
+**Managemant-Related Significant Issues:**
+
+#### 1.3.4.3 Pull Requests
+- [PR#284](https://github.com/bounswe/bounswe2024group7/pull/284): Add exercise detail
+- [PR#286](https://github.com/bounswe/bounswe2024group7/pull/286): Issue 283 - Add Survey To Register Page
+- [PR#291](https://github.com/bounswe/bounswe2024group7/pull/291): Connect join/leave program
+- [PR#293](https://github.com/bounswe/bounswe2024group7/pull/293): Progress Graph Added
+- [PR#295](https://github.com/bounswe/bounswe2024group7/pull/295): Update create program
+- [PR#296](https://github.com/bounswe/bounswe2024group7/pull/296): Program added to Post
+- [PR#317](https://github.com/bounswe/bounswe2024group7/pull/317): Delete post and create progress
+- [PR#323](https://github.com/bounswe/bounswe2024group7/pull/323): Survey Altered, Feedback Added
+- [PR#326](https://github.com/bounswe/bounswe2024group7/pull/326): Connect workout and week progress
+- [PR#328](https://github.com/bounswe/bounswe2024group7/pull/328): Issue#324 - Add Search Mechanism Mobile
+- [PR#346](https://github.com/bounswe/bounswe2024group7/pull/346): Added More Mobile Unit Tests
+- [PR#364](https://github.com/bounswe/bounswe2024group7/pull/364): Add rating for mobile
+- [PR#377](https://github.com/bounswe/bounswe2024group7/pull/377): Bugs fixed
+
+
+#### 1.3.4.4 Unit Tests
+
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Join Program**  | Join program with specific `id` correctly  | Passed  | Returned status code is `200`  |
+| **Leave Program**  | Leave joined program with specific `id` correctly  | Passed  | Returned status code is `200`  |
+| **Delete Post**  | Deleted previously created post with specific `id` | Passed | Returned status code is `200` |
+| **Get Training Program**  | Get the correct program inside the post | Passed | Returned program is not null |
+| **Search Query** | Search for a query correctly | Passed | Returned status code is `200` |
+| **Render Search Bar** | Render the search bar component | Passed | Render the search bar component correctly |
+| **Render Search Results** | Render the search results page | Passed | Rendered the search results page correctly |
+| **Render Diet Card Component** | Render the diet card component | Passed | Rendered the diet card component correctly |
+| **Render Diet Detail Component** | Render the diet detail component | Passed | Rendered the diet detail component correctly |
+| **Rate Program** | Rate a program with specific `id` with `rating` between 0 and 5 correctly | Passed | Returned status code is `200` |
+| **Follow User**| Follow user with a specific `username` correctly | Passed | Returned status code is `200` |
+| **Unfollow User**| Unfollow already followed user with a specific `username` correctly | Passed | Returned status code is `200` |
+
+#### 1.3.4.5 Additional Information
 
 ### 1.3.3 Deniz Bilge Akkoç - Group 7 - Frontend
 #### 1.3.3.1 Responsibilities
@@ -598,7 +726,199 @@ As a member of the backend team, I was responsible for managing the database, de
 
 # 2. Project Artifacts
 ## 2.1 User Manual
+
+### 2.1.1 Introduction
+FitnessFact is a comprehensive fitness tracking and social platform available on web and mobile platforms. This manual will guide you through the main features and functionalities of the application.
+
+### 2.1.2 Getting Started
+
+#### 2.1.2.1 Registration
+1. Visit the web application or download the mobile app
+2. Click on "Register"
+3. Fill in the required information:
+   - Username
+   - Email
+   - Password
+   - Role (Trainee or Trainer)
+4. Complete the initial survey:
+   - Select your fitness level
+   - Choose your areas of interest from tags
+5. Click "Register" to create your account
+
+#### 2.1.2.2 Login
+1. Navigate to the login page by clicking to the sign in button
+2. Enter your username and password
+3. Click "Login"
+
+### 2.1.3 Main Features
+
+#### 2.1.3.1 Feed Page
+- **For You Section**: View posts tailored to your interests
+- **Explore Section**: Discover posts from all interest areas
+- **Active Workout Reminders**: View cards showing exercises in your current active workout (Web only)
+- **Create Post**: Share your fitness journey
+  - Add text content
+  - Include images (optional)
+  - Tag relevant topics
+  - Share training programs
+
+#### 2.1.3.2 Training Programs
+
+##### Viewing Programs
+1. Navigate to the Training Programs section
+2. Browse recommended programs (sorted by popularity)
+3. Click on a program to view details:
+   - Program description
+   - Weekly structure
+   - Exercise details
+   - Current user ratings
+
+##### Joining a Program
+1. Select a training program
+2. Click "Join Program"
+3. Confirm your selection
+4. Begin with Week 1
+
+##### Completing Exercises
+1. Open your active program
+2. Select the current workout
+3. For each exercise:
+   - View exercise details and instructions
+   - Input completed repetitions for each set
+   - Submit your progress
+4. Complete all exercises to finish the workout
+
+#### 2.1.3.3 Progress Tracking
+
+##### Web Version
+- View progress graphs for each trained muscle on your profile page
+- Track completion percentage for each program
+- Monitor weekly and workout-based progress
+
+##### Mobile Version
+- View daily commitment percentage for active programs
+- Track overall program progress
+
+#### 2.1.3.4 Feedback System
+1. Navigate to the feedback section
+2. Select the training program
+3. Choose affected muscles from the body diagram
+4. Add detailed comments
+5. Submit feedback
+
+#### 2.1.3.5 Social Features
+- Follow other users
+- Like posts
+- Bookmark posts for later reference
+- View user profiles and their progress
+
+### 2.1.4 Tips and Guidelines
+1. **Program Participation**:
+   - You cannot join multiple programs of the same type simultaneously
+   - Follow recommended rest periods between workouts. If you still want to workout before the suggested time, approve the terms and proceed.
+   - Complete all exercises in a workout before moving to the next
+
+2. **Progress Tracking**:
+   - Submit your progress immediately after completing exercises
+   - Progress submissions cannot be edited once submitted
+   - Regular tracking helps in maintaining accurate progress graphs
+
+3. **Feed Interaction**:
+   - Use relevant tags when creating posts
+   - Check the "For You" section for personalized content
+   - Use the "Explore" section to discover new content
+
+### 2.1.5 Troubleshooting
+If you encounter any issues:
+1. Verify your internet connection
+2. Ensure you're using the latest version of the application
+3. Try logging out and logging back in
+4. Clear your browser cache (for web version)
+5. Contact support if issues persist
+
+### 2.1.6 Privacy and Security
+- Your personal information is securely stored
+- Progress data is private to you and your trainers
+- You can control who follows you
+- Feedback submissions are visible only to trainers
+
+### 2.1.7 System Requirements
+#### Web Application
+- Modern web browser (Chrome, Firefox, Safari, Edge)
+- Stable internet connection
+- JavaScript enabled
+
+#### Mobile Application
+- Android device
+- Android version 6.0 or higher
+- Minimum 2GB RAM
+- 100MB free storage
+- Stable internet connection
+
 ## 2.2 System Manual
+### 2.2.1 Backend Manual
+
+#### 2.2.1.1 Spring Boot + PostgreSQL Dockerized App
+
+This project contains a Spring Boot app and a PostgreSQL database, both running inside Docker containers.
+
+##### Prerequisites
+- Docker: https://www.docker.com/get-started
+- Docker Compose: https://docs.docker.com/compose/install/
+
+#### 2.2.1.2 Setup
+
+##### 1. Clone the Repository
+```bash
+git clone https://github.com/bounswe/bounswe2024group7
+cd <your-repository-directory>/backend
+```
+
+##### 2. Configure Environment Variables
+
+Create a `.env` file in the root directory(demo-group7) and add:
+
+```
+POSTGRES_DB=group7test
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=postgres
+POSTGRES_HOST=postgres-db
+POSTGRES_PORT=5432
+```
+
+Alternatively, export these variables in your shell.
+Also you can give those values whatever you want, the values are just example.
+
+##### 3. Build and Run the Containers
+```bash
+docker-compose up --build
+```
+
+The application will be available at:
+```
+http://localhost:8080
+```
+
+##### 4. Stop Containers
+```bash
+docker-compose down
+```
+
+#### Project Structure
+- **Dockerfile**: Builds the Spring Boot app image.
+- **docker-compose.yml**: Orchestrates PostgreSQL and Spring Boot services.
+
+#### Database Configuration
+- **POSTGRES_DB**: Name of the database.
+- **POSTGRES_USER**: Database user.
+- **POSTGRES_PASSWORD**: User password.
+- **POSTGRES_HOST**: Database host (use `postgres-db` to match service name).
+- **POSTGRES_PORT**: Database port (`5432`).
+
+### 2.2.2 Frontend Manual
+
+### 2.2.3 Mobile Manual
+
 ## 2.3 Other Artifacts
 1. **[Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project)**
 2. **[Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Diagram)**
