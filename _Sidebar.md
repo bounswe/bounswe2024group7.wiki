@@ -14,6 +14,7 @@
     * [User Stories](https://github.com/bounswe/bounswe2024group7/wiki/User-Stories)
     * [API Documentation](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation)
     * [Screenshot of the Interface](https://github.com/bounswe/bounswe2024group7/wiki/Screenshots-of-All-Implemented-Web-and-Mobile-Interfaces)
+    * [Unit Tests](https://github.com/bounswe/bounswe2024group7/wiki/Unit-Tests)
 
   * 📝 Customer Milestone Reports
      * [Customer Milestone Report - 1](https://github.com/bounswe/bounswe2024group7/wiki/CMPE451-Customer-Milestone-Report-%E2%80%90-1)
