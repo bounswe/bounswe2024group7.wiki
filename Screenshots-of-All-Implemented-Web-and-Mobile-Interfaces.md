@@ -24,6 +24,11 @@
 ***
 
 ### Web 
+#### Gust User Interface
+![guest user](https://github.com/user-attachments/assets/35fa163a-ac7b-428a-8f08-c7e9533992d4)
+![guest explore](https://github.com/user-attachments/assets/92c15776-aa7d-4714-be3c-9bd56b67f220)
+![guest view training description](https://github.com/user-attachments/assets/e95b3a32-d1e2-4b46-a7a9-6cb05de68c8c)
+
 
 ***
 
