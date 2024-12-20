@@ -28,6 +28,85 @@ This is the third customer milestone report of the Group 7 of bounswe2024. This 
 | API Documentation | Delivered and Completed  | [API Documentation](https://github.com/bounswe/bounswe2024group7/wiki/API-Documentation) |
 ### 1.1.3 Final Release Notes
 ### 1.1.4 Changes Made or Planned Based on Previous Milestones
+
+#### 1.1.4.1 Feedback Form
+
+**Implemented:**
+- Trainees can provide feedback on the training program they are participating in by selecting muscles from a body diagram and adding comments.
+- Feedback can be provided for multiple muscles in a single submission.
+- Trainers have access to all feedback provided by trainees.
+
+**Improvements that could not be implemented in the given time:**
+- The ability for trainers to follow up with trainees directly via messaging regarding the feedback received could not be implemented within the given time frame.
+
+---
+
+#### 1.1.4.2 Training Program Structure
+
+**Previous Design:**  
+- The program structure featured exercises that could be marked as completed or not, using checkboxes to indicate progress (0% or 100%).
+
+**Current Design and Implementation:**
+- The training program is now divided into weekly segments, each containing a series of workouts. Each workout includes multiple exercises with defined sets and repetitions.
+- Trainees must submit their completion for all exercises within a workout before moving on to the next workout.
+- Similarly, trainees must submit their completion for all exercises in a week before progressing to the following week.
+- Trainees are free to complete exercises within a workout in any order.
+- For each exercise, trainees must input the number of completed repetitions for each set. Once submitted, the information cannot be edited.
+- Trainees can view detailed information for the training program or workout at any time, including progress status.
+- Reminder cards are displayed on the feed page to prompt users about exercises in the current active workout (implemented on web, but not on mobile due to time constraints).
+** Improvements that could not be implemented in the given time:**
+- Allow trainee to edit the submitted completed sets for a given exercise.
+- Allow trainer to edit training program details.
+---
+
+#### 1.1.4.3 Training Guidance
+
+**Current Design and Implementation:**
+- System recommends rest period for x days before continuing workouts. This will help users to recover and maximize performance.
+- System does not allow users to join more than one training program of the same type at the same time.
+
+---
+
+#### 1.1.4.4 Progress Tracking
+
+**Previous Design:**  
+- The program suggested a fixed number of repetitions and sets for each exercise, but trainees could only mark exercises as "completed" or "not completed," which did not reflect actual progress.
+
+**Current Design and Implementation:**
+- Trainees are now required to input the number of repetitions completed for each set, providing a more accurate representation of their progress.
+- The backend logs the date and time when each set is completed, enabling detailed tracking.
+- **Progress Visualization**: Trainees can track their progress through graphs on their profile page:
+  - **Web Version:** Graphs display progress for each muscle trained across various programs.
+  - **Mobile Version:** Displays the daily commitment percentage for all active programs.
+
+**Planned but Not Implemented:**
+
+- **Progress Bar Calculation:**  
+  - Mockups initially showed a detailed progress bar calculation, factoring in the number of exercises, expected repetitions, and actual completed repetitions.  
+  - However, in the current implementation, this detailed calculation is applied only at the exercise level, not at the overall program level.
+  - The system currently assumes that any submitted progress fully satisfies the suggested sets and repetitions, without accounting for the actual number completed.
+
+- Update the system to reflect actual completed sets and repetitions in the overall program progress, rather than assuming full completion upon submission.
+- Exercises should be visually categorized (gray, yellow, orange, green) based on the trainee’s progress relative to the required sets, as indicated in the mockups.
+- Further enhancements could include more detailed progress graphs that are consistent across both the web and mobile platforms.
+
+---
+
+#### 1.1.4.5 Recommended Posts in Feed
+
+**Previous Design:**  
+- No optimized algorithm for post recommendations on the feed page.
+
+**Current Design and Implementation:**
+- The sign-up form includes fields for Level and Interest Area, which are added to the user's profile.
+- Posts in the "For You" section are suggested based on the user's chosen preferences.
+- An "Explore" section is added, where the user can view posts from any interest area.
+
+**Proposed Improvements:**
+- The user should be able to change their level and topic of interest after signing up.
+- Currently, a user can see their own posts in the Explore section, which should not be the case.
+
+---
 ### 1.1.5 Reflections Related to Final Milestone Demo and Lessons Learned 
 Any meeting with the customers obviously helps the team realize the strengths and weaknesses of both the team itself and the application developed by the feedback the customers give and the reflections and reactions they expressed. Their reflections, reactions, and lessons learned from the demo could be listed as:
 #### 1.1.5.1 Customer Reflections To The Fimal Milestone Demo
@@ -64,7 +143,7 @@ Obviously our choices throughout the semester has determined our progress and th
 | 1.1.3.2.4 | Completed |
 | 1.1.3.3.1 | Completed |
 | 1.1.3.4.1 | Not Started |
-| 1.1.4 | Not Started |
+| 1.1.4 | Completed |
 | 1.1.5.1 | Completed |
 | 1.1.5.2 | Not Started |
 | 1.1.5.3 | In Progress |
