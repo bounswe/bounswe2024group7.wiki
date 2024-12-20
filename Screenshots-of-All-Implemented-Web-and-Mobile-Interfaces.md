@@ -1,5 +1,33 @@
 ### Table of Contents
-- [Web](#web)
+### Table of Contents
+- [Web](#web)  
+  - [Guest User Interface](#guest-user-interface)  
+  - [Explore Posts Section](#explore-posts-section)  
+  - [View Training Program Description](#view-training-program-description)  
+  - [Sign Up](#sign-up)  
+  - ["For you" posts](#for-you-posts)  
+  - [Post like and save](#post-like-and-save)  
+  - [Follow another User](#follow-another-user)  
+  - [Join Training Program](#join-training-program)  
+  - [Profile](#profile)  
+  - [Bookmarked posts in profile](#bookmarked-posts-in-profile)  
+  - [Joined programs in profile](#joined-programs-in-profile)  
+  - [Progress in profile](#progress-in-profile)  
+  - [Training Program Page](#training-program-page)  
+  - [View Workout Description](#view-workout-description)  
+  - [Start Session!](#start-session)  
+  - [Reminder Card in Feed Page](#reminder-card-in-feed-page)  
+  - [Rest Period](#rest-period)  
+  - [Progress in Profile Page after exercising](#progress-in-profile-page-after-exercising)  
+  - [Send Feedback to the trainer](#send-feedback-to-the-trainer)  
+  - [Login](#login)  
+  - [Trainer Profile](#trainer-profile)  
+  - [Review Feedback](#review-feedback)  
+  - [Create New Training Program](#create-new-training-program)  
+  - [Create Post](#create-post)  
+  - [Search By Muscle](#search-by-muscle)  
+  - [Search By keyword](#search-by-keyword)  
+
 - [Mobile](#mobile)
   - [Dark Mode](#dark-mode)
   - [Detailed Program Description](#detailed-program-description)
@@ -24,7 +52,7 @@
 ***
 
 ### Web 
-#### Gust User Interface
+#### Guest User Interface
 ![guest user](https://github.com/user-attachments/assets/35fa163a-ac7b-428a-8f08-c7e9533992d4)
 #### Explore Posts Section
 Gust User Explore Posts Section
