@@ -71,10 +71,23 @@
 ![doing another ex](https://github.com/user-attachments/assets/7cb6e035-8f58-4edc-868f-e7e70474a746)
 #### Progress Update after finishing some exercises
 ![progress and opening next part](https://github.com/user-attachments/assets/098eeb11-4a1b-4306-ae24-b591e02bb9a7)
-#### Now, Update Card shows exercise from workout 2
+#### Now, Reminder Card in feed page shows exercise from workout 2
 ![reminder card workout2](https://github.com/user-attachments/assets/571f62ad-cd8c-4c1e-86eb-525d6d118c86)
 #### Rest Period Recommendation when Ghada clicks start practicing
 ![relax](https://github.com/user-attachments/assets/f708516c-b763-44b1-80a3-a1c8031c0077)
+#### Progress in Profile Page after exercising
+![Progress In Profile](https://github.com/user-attachments/assets/098b48e6-79cd-49f5-8e5c-2a18c1378ff2)
+#### Send Feedback to the trainer
+![Give Feedback](https://github.com/user-attachments/assets/595aa9fc-f8b6-416b-9505-3f1ade340923)
+![initial feedback page](https://github.com/user-attachments/assets/03d26298-4b46-45cc-b7c3-2d729ab772f4)
+![feedback filled](https://github.com/user-attachments/assets/a7ecb0bf-00a0-4a12-832c-3115aaacc4fd)
+![feedback filled 2](https://github.com/user-attachments/assets/28f126d6-c4e8-4c76-9b37-6111f16996a4)
+#### Login with a trainer account
+![login](https://github.com/user-attachments/assets/82c39a6b-2240-4c38-a12a-5a971b2a20b3)
+#### Trainer Profile
+![trainer profile](https://github.com/user-attachments/assets/9a286183-38d9-4729-a840-dfa161b42124)
+#### Review Feedback
+![recieved feedback](https://github.com/user-attachments/assets/1d7faa02-1746-4324-a67c-1cf12cfad4f2)
 
 ***
 
