@@ -168,9 +168,61 @@ You can access the screenshots of all implemented web and mobile interfaces [her
 
 ### 1.3.4 Eren Pakelgil - Group 7 - Android
 #### 1.3.4.1 Responsibilities
+* Developing necessary components/features for mobile application
+* Connecting mobile features with backend
+* Debugging & Testing Mobile App
 #### 1.3.4.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+* Implementing new program design structure to mobile
+* Implementing features related to recently created endpoints
+* Testing and debugging code changes using Android Studio emulator
+
+**Code-Related Significant Issues:**
+- [Issue#280](https://github.com/bounswe/bounswe2024group7/issues/280): Issue for adding new components that reflect the updated design for nested training program structure for mobile
+- [Issue#285](https://github.com/bounswe/bounswe2024group7/issues/285): Issue for adding exercise detail component for mobile
+- [Issue#290](https://github.com/bounswe/bounswe2024group7/issues/290): Issue for implementing program join/leave feature for mobile
+- [Issue#292](https://github.com/bounswe/bounswe2024group7/issues/292): Issue for adding progress graph to progress tracker component for mobile
+- [Issue#294](https://github.com/bounswe/bounswe2024group7/issues/294): Issue for updating program creation page and request for mobile
+- [Issue#320](https://github.com/bounswe/bounswe2024group7/issues/320): Issue for updating survey page according to updated endpoint response for mobile
+- [Issue#324](https://github.com/bounswe/bounswe2024group7/issues/324): Issue for updating the search mechanism for mobile 
+- [Issue#325](https://github.com/bounswe/bounswe2024group7/issues/325): Issue for connecting workout&week pages to backend for mobile
+- [Issue#325](https://github.com/bounswe/bounswe2024group7/issues/325): Issue for connecting workout&week pages to backend for mobile
+- [Issue#330](https://github.com/bounswe/bounswe2024group7/issues/330): Issue for adding rate program feature for mobile
+
+**Managemant-Related Significant Issues:**
+
 #### 1.3.4.3 Pull Requests
+- [PR#284](https://github.com/bounswe/bounswe2024group7/pull/284): Add exercise detail
+- [PR#286](https://github.com/bounswe/bounswe2024group7/pull/286): Issue 283 - Add Survey To Register Page
+- [PR#291](https://github.com/bounswe/bounswe2024group7/pull/291): Connect join/leave program
+- [PR#293](https://github.com/bounswe/bounswe2024group7/pull/293): Progress Graph Added
+- [PR#295](https://github.com/bounswe/bounswe2024group7/pull/295): Update create program
+- [PR#296](https://github.com/bounswe/bounswe2024group7/pull/296): Program added to Post
+- [PR#317](https://github.com/bounswe/bounswe2024group7/pull/317): Delete post and create progress
+- [PR#323](https://github.com/bounswe/bounswe2024group7/pull/323): Survey Altered, Feedback Added
+- [PR#326](https://github.com/bounswe/bounswe2024group7/pull/326): Connect workout and week progress
+- [PR#328](https://github.com/bounswe/bounswe2024group7/pull/328): Issue#324 - Add Search Mechanism Mobile
+- [PR#346](https://github.com/bounswe/bounswe2024group7/pull/346): Added More Mobile Unit Tests
+- [PR#364](https://github.com/bounswe/bounswe2024group7/pull/364): Add rating for mobile
+- [PR#377](https://github.com/bounswe/bounswe2024group7/pull/377): Bugs fixed
+
+
 #### 1.3.4.4 Unit Tests
+
+| **Test Case**                             | **Description**                                                                                      | **Result**              | **Remarks**                                                                                               |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Join Program**  | Join program with specific `id` correctly  | Passed  | Returned status code is `200`  |
+| **Leave Program**  | Leave joined program with specific `id` correctly  | Passed  | Returned status code is `200`  |
+| **Delete Post**  | Deleted previously created post with specific `id` | Passed | Returned status code is `200` |
+| **Get Training Program**  | Get the correct program inside the post | Passed | Returned program is not null |
+| **Search Query** | Search for a query correctly | Passed | Returned status code is `200` |
+| **Render Search Bar** | Render the search bar component | Passed | Render the search bar component correctly |
+| **Render Search Results** | Render the search results page | Passed | Rendered the search results page correctly |
+| **Render Diet Card Component** | Render the diet card component | Passed | Rendered the diet card component correctly |
+| **Render Diet Detail Component** | Render the diet detail component | Passed | Rendered the diet detail component correctly |
+| **Rate Program** | Rate a program with specific `id` with `rating` between 0 and 5 correctly | Passed | Returned status code is `200` |
+| **Follow User**| Follow user with a specific `username` correctly | Passed | Returned status code is `200` |
+| **Unfollow User**| Unfollow already followed user with a specific `username` correctly | Passed | Returned status code is `200` |
+
 #### 1.3.4.5 Additional Information
 
 ### 1.3.5 Hanaa Zaqout - Group 7 - Frontend
