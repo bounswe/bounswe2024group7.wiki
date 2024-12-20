@@ -429,8 +429,6 @@ You can access the screenshots of all implemented web and mobile interfaces [her
 ### 1.3.7 Mustafa Ocak - Group 7 - Backend
 #### 1.3.7.1 Responsibilities
 #### 1.3.7.2 Main Contributions (Code-Related / Management-Related Significant Issues)
-Here is the filled template with the provided issue numbers:
-
 
 **Code-Related Significant Issues:**
 
@@ -463,6 +461,10 @@ Here is the filled template with the provided issue numbers:
 - [Issue#255](https://github.com/bounswe/bounswe2024group7/issues/255): *Insert Mock Data for Posts and Tags*  
 
 
+
+
+
+#### 1.3.7.3 Pull Requests
 **PRs:**
 
 - [PR#380](https://github.com/bounswe/bounswe2024group7/pull/379): *Add Unit test for Survey Service*
@@ -475,10 +477,18 @@ Here is the filled template with the provided issue numbers:
 - [PR#279](https://github.com/bounswe/bounswe2024group7/pull/279): *Survey Service Update.*  
 - [PR#274](https://github.com/bounswe/bounswe2024group7/pull/274): *Add Feedback Service.*  
 
-
-
-#### 1.3.7.3 Pull Requests
 #### 1.3.7.4 Unit Tests
+
+| **Test Case**                           | **Description**                                                                                  | **Result**  | **Remarks**                                                                                               |
+|-----------------------------------------|--------------------------------------------------------------------------------------------------|-------------|----------------------------------------------------------------------------------------------------------|
+| **Search - Success**                    | Tested the `/api/search` endpoint with a query for fitness programs, returning posts, exercises, and training programs. | Passed      | The endpoint returned arrays for posts, exercises, and training programs as expected.                    |
+| **Add Survey - Success**                | Added a new survey with fitness goals and a fitness level using the `/api/surveys` endpoint.      | Passed      | Survey details (ID, username, fitness goals, and fitness level) were correctly returned in the response. |
+| **Get Survey By User - Success**        | Retrieved the survey of the authenticated user from the `/api/surveys/user` endpoint.             | Passed      | The correct survey data was returned, matching the authenticated user's details.                         |
+| **Get User Fitness Goals - Success**    | Retrieved the fitness goals of the authenticated user using the `/api/surveys/fitness-goals` endpoint. | Passed      | The expected list of fitness goals was returned.                                                         |
+| **Add Fitness Goals - Success**         | Added new fitness goals to the user's survey using the `/api/surveys/fitness-goals` endpoint.     | Passed      | The added fitness goals were returned correctly in the response.                                         |
+| **Remove Fitness Goals - Success**      | Removed specific fitness goals from the user's survey using the `/api/surveys/fitness-goals` endpoint. | Passed      | The endpoint executed successfully, and the specified goals were removed.                                |
+
+
 #### 1.3.7.5 Additional Information
 
 ### 1.3.8 Oğuz Hekim - Group 7 - Backend
