@@ -660,7 +660,18 @@ Before milestone 3, I both worked for mobile and backend. The details can be fou
 
 ### 1.3.7 Mustafa Ocak - Group 7 - Backend
 #### 1.3.7.1 Responsibilities
+
+I handle the backend development, adding features like user interactions, training programs, and progress tracking. I also take care of deployments, including setting up CI/CD, containerizing the app, and managing the Kubernetes cluster. On top of that, I help with project planning, like creating use case scenarios and diagrams.
 #### 1.3.7.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+
+- Developed backend services and endpoints, including user favorite tags, workout progress tracking, and exercise start/finish functionalities.
+- Created endpoints for training program feedback, ratings, and total progress tracking.
+- Designed and implemented survey functionality for user registration.
+- Set up and containerized the database and API backend with Docker.
+- Managed deployment pipelines by initializing CI/CD infrastructure and migrating between DigitalOcean and GCP.
+- Set up and configured a Kubernetes cluster on DigitalOcean.
+- Added mock data for posts and tags to support frontend development.
+- Contributed to project planning by writing use case scenarios and creating use case diagrams.
 
 **Code-Related Significant Issues:**
 
