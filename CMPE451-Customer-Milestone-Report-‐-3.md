@@ -429,6 +429,54 @@ You can access the screenshots of all implemented web and mobile interfaces [her
 ### 1.3.7 Mustafa Ocak - Group 7 - Backend
 #### 1.3.7.1 Responsibilities
 #### 1.3.7.2 Main Contributions (Code-Related / Management-Related Significant Issues)
+Here is the filled template with the provided issue numbers:
+
+
+**Code-Related Significant Issues:**
+
+
+- [Issue#288](https://github.com/bounswe/bounswe2024group7/issues/288): *Split the feed section to different Pages*
+- [Issue#278](https://github.com/bounswe/bounswe2024group7/issues/278): *Implement User Favorite Tags/Goals Endpoint*
+- [Issue#276](https://github.com/bounswe/bounswe2024group7/issues/276): *Add exercise based progress over time for tracking*
+- [Issue#275](https://github.com/bounswe/bounswe2024group7/issues/275): *Add Survey for Registration*
+- [Issue#270](https://github.com/bounswe/bounswe2024group7/issues/270): *Add weekly completion mechanism*
+- [Issue#269](https://github.com/bounswe/bounswe2024group7/issues/269): *Add workout based progress*
+- [Issue#268](https://github.com/bounswe/bounswe2024group7/issues/268): *Add finish endpoint for exercise of workout*
+- [Issue#267](https://github.com/bounswe/bounswe2024group7/issues/267): *Start endpoint for exercises in workout*
+- [Issue#265](https://github.com/bounswe/bounswe2024group7/issues/265): *Add week based progress tracking mechanism.*
+- [Issue#264](https://github.com/bounswe/bounswe2024group7/issues/264): *Add Total Progress Percent for joined Training Program*
+- [Issue#263](https://github.com/bounswe/bounswe2024group7/issues/263): *Add Rating (evaluation mechanism) for Training Program*
+- [Issue#262](https://github.com/bounswe/bounswe2024group7/issues/262): *Add Feedback Option for Training Program*
+- [Issue#261](https://github.com/bounswe/bounswe2024group7/issues/261): *Change Training Program Model*
+
+**Management-Related Significant Issues:**
+
+- [Issue#131](https://github.com/bounswe/bounswe2024group7/issues/131): *Contribute and Update Use Case Scenarios*  
+- [Issue#134](https://github.com/bounswe/bounswe2024group7/issues/134): *Initialize  CI/CD Infrastructure*  
+- [Issue#135](https://github.com/bounswe/bounswe2024group7/issues/135): *Initialize DB using Postgresql*  
+- [Issue#137](https://github.com/bounswe/bounswe2024group7/issues/137): *Containerize DB, create docker image*  
+- [Issue#138](https://github.com/bounswe/bounswe2024group7/issues/138): *Containerize API Backend, create docker image*  
+- [Issue#142](https://github.com/bounswe/bounswe2024group7/issues/142): *Create Use Case Diagrams*  
+- [Issue#188](https://github.com/bounswe/bounswe2024group7/issues/188): *Migrate deployment from Digitial Ocean to GCP*  
+- [Issue#198](https://github.com/bounswe/bounswe2024group7/issues/198): *Change deployment platform from GCP to Digital Ocean and change CI/CD pipeline*  
+- [Issue#199](https://github.com/bounswe/bounswe2024group7/issues/199): *Set up Kubernetes cluster in Digital Ocean droplet*  
+- [Issue#255](https://github.com/bounswe/bounswe2024group7/issues/255): *Insert Mock Data for Posts and Tags*  
+
+
+**PRs:**
+
+- [PR#380](https://github.com/bounswe/bounswe2024group7/pull/379): *Add Unit test for Survey Service*
+- [PR#352](https://github.com/bounswe/bounswe2024group7/pull/352): *Change rating mechanism and query parameters of rating endpoint*  
+- [PR#319](https://github.com/bounswe/bounswe2024group7/pull/319): *Split feed section to seperate pages fav list and explore*  
+- [PR#310](https://github.com/bounswe/bounswe2024group7/pull/310): *Fix feedback and survey endpoint authenticaiton*  
+- [PR#289](https://github.com/bounswe/bounswe2024group7/pull/289): *Change Survey Identifier to username.*  
+- [PR#287](https://github.com/bounswe/bounswe2024group7/pull/287): *Add training program rating mechanism.*  
+- [PR#282](https://github.com/bounswe/bounswe2024group7/pull/282): *Merge Weekly Completion Endpoint.*  
+- [PR#279](https://github.com/bounswe/bounswe2024group7/pull/279): *Survey Service Update.*  
+- [PR#274](https://github.com/bounswe/bounswe2024group7/pull/274): *Add Feedback Service.*  
+
+
+
 #### 1.3.7.3 Pull Requests
 #### 1.3.7.4 Unit Tests
 #### 1.3.7.5 Additional Information
