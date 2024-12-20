@@ -1,5 +1,4 @@
 ### Table of Contents
-### Table of Contents
 - [Web](#web)  
   - [Guest User Interface](#guest-user-interface)  
   - [Explore Posts Section](#explore-posts-section)  
