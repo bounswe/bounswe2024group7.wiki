@@ -228,6 +228,22 @@ Follow these steps to test the API using Postman:
 * [Workout Details Modal](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/Detailed_Workout_Modal.component.jsx)
 * [Training Program Details Modal](https://github.com/bounswe/bounswe2024group7/blob/main/frontend/src/components/Detailed_Training_Modal.component.jsx)
 #### 1.2.3.2 Mobile
+* [Own Profile](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/ProfilePage.js)
+* [Other User Profile](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/UserProfile.js)
+* [Training Program Card](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/ProgramCard.js)
+* [Training Program Detail](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/ProgramDetail.js)
+* [Joined Training Program](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/JoinedProgramDetail.js)
+* [Progress Tracker Component in Profile Page](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/ProgressTracker.js)
+* [Exercise Detail](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/JoinedExercise.js)
+* [Workout Detail](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/JoinedWorkout.js)
+* [Week Detail](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/JoinedWeek.js)
+* [Feed](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/Feed.js)
+* [Post Card](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/PostCard.js)
+* [Post Detail](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/PostDetail.js)
+* [Survey](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/Survey.js)
+* [Search](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/SearchResults.js)
+* [Search by Muscle](https://github.com/bounswe/bounswe2024group7/blob/main/mobile/components/SearchPage.js)
+
 
 ### 1.2.4 Screenshots of All Implemented Web and Mobile Interfaces
 
