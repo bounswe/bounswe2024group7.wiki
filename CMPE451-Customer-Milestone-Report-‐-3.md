@@ -252,12 +252,89 @@ You can access the screenshots of all implemented web and mobile interfaces [her
 ### 1.2.6 Scenario Encompassing All Core Functionalities of The Project
 
 ## 1.3 Individual Documentation
-### 1.3.1 Abdülsamet Alan - Group 7 - Frontend
+### 1.3.1 Abdulsamet Alan
+
 #### 1.3.1.1 Responsibilities
-#### 1.3.1.2 Main Contributions (Code-Related / Management-Related Significant Issues)
-#### 1.3.1.3 Pull Requests
-#### 1.3.1.4 Unit Tests
-#### 1.3.1.5 Additional Information
+- Leading the web team.
+- Coordinating integration between the frontend and backend teams.
+- Leading discussions on architectural decisions to address compatibility issues.
+- Facilitating meetings to resolve blockers during implementation.
+
+#### 1.3.1.2 Main Contributions
+- Directed efforts to integrate frontend and backend functionalities seamlessly, ensuring effective communication between components.
+- Conducted pair programming and troubleshooting sessions to resolve architectural and code-related issues.
+- Played a significant role in aligning the web application's feature set and visual design to project requirements.
+- Managed and resolved critical issues affecting the system's stability and performance.
+
+#### 1.3.1.3 Code-Related Significant Issues
+- [#375](https://github.com/bounswe/bounswe2024group7/issues/375) Add program type to FeedCard
+- [#373](https://github.com/bounswe/bounswe2024group7/issues/373) Fix active programs all workouts show 
+- [#372](https://github.com/bounswe/bounswe2024group7/issues/372) Fix progress bar on the training page 
+- [#368](https://github.com/bounswe/bounswe2024group7/issues/368) Fix programs bug on feed page 
+- [#367](https://github.com/bounswe/bounswe2024group7/issues/367) Add recommended and explore programs 
+- [#365](https://github.com/bounswe/bounswe2024group7/issues/365) Add explore and for you posts
+- [#360](https://github.com/bounswe/bounswe2024group7/issues/360) User cannot join two programs with same area at any time
+- [#357](https://github.com/bounswe/bounswe2024group7/issues/357) Fix 404 on Training page
+- [#355](https://github.com/bounswe/bounswe2024group7/issues/355) Fix training page require reload to show the progress
+- [#353](https://github.com/bounswe/bounswe2024group7/issues/353) Fix feed page user joined programs
+- [#350](https://github.com/bounswe/bounswe2024group7/issues/350) Change create program modal intervals
+- [#348](https://github.com/bounswe/bounswe2024group7/issues/348) Fix join program bug on Training page
+- [#342](https://github.com/bounswe/bounswe2024group7/issues/348) Update styles for mobile responsive 
+- [#341](https://github.com/bounswe/bounswe2024group7/issues/341) Add progress request to profile page 
+- [#332](https://github.com/bounswe/bounswe2024group7/issues/332) Ask user to rest before starting another workout
+- [#311](https://github.com/bounswe/bounswe2024group7/issues/311) Remove Progress Today from feed page 
+- [#308](https://github.com/bounswe/bounswe2024group7/issues/308) Fix Start Practicing on ProgramFeedCard
+- [#304](https://github.com/bounswe/bounswe2024group7/issues/304) Show tags on posts
+- [#299](https://github.com/bounswe/bounswe2024group7/issues/299) Add level and interest areas to user register
+
+
+#### 1.3.1.4 Management-Related Significant Issues
+- Actively monitored team progress to ensure alignment with milestones and timely delivery of tasks.
+- Provided mentorship to team members, enhancing the team's overall productivity and skillset.
+- [Lab 8 Report](https://github.com/bounswe/bounswe2024group7/pull/256) - Contributed to the Lab Report 8
+- [Lab 9 Report](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%239) - Led the last demo session details. Assigned the tasks to the frontend team.
+
+#### 1.3.1.5 Pull Requests
+You can see the PR's related to the above issues.
+- [#369 Fix programs bug on feed page ](https://github.com/bounswe/bounswe2024group7/pull/369)
+- [#366 Add explore and for you posts](https://github.com/bounswe/bounswe2024group7/pull/366)
+- [#359 ask user to rest](https://github.com/bounswe/bounswe2024group7/pull/359)
+- [#358 Fix 404 on Training page](https://github.com/bounswe/bounswe2024group7/pull/358)
+- [#356 fix Training page require reload to progress ](https://github.com/bounswe/bounswe2024group7/pull/369)
+- [#354 fix user profile bug on joined programs](https://github.com/bounswe/bounswe2024group7/pull/356)
+- [#351 Change interval definition the rest days ](https://github.com/bounswe/bounswe2024group7/pull/351)
+- [#349 Add user from context ](https://github.com/bounswe/bounswe2024group7/pull/349)
+- [#347 add progress data to profile page ](https://github.com/bounswe/bounswe2024group7/pull/347)
+- [#344 Add supporting features to training program ](https://github.com/bounswe/bounswe2024group7/pull/344)
+- [#343 Update styles for mobile responsive Feed page](https://github.com/bounswe/bounswe2024group7/pull/343)
+- [#333 transition from start to completed](https://github.com/bounswe/bounswe2024group7/pull/333)
+- [#312 Remove ProgressToday from feed page ](https://github.com/bounswe/bounswe2024group7/pull/312)
+- [#309 fix handleStartPracticing ](https://github.com/bounswe/bounswe2024group7/pull/309)
+- [#307 Update ProgramFeedCard trainerUsername to trainer ](https://github.com/bounswe/bounswe2024group7/pull/307)
+- [#305 Update PostFeedCard.component.jsx](https://github.com/bounswe/bounswe2024group7/pull/305)
+- [#300 Add interest areas and level to user register ](https://github.com/bounswe/bounswe2024group7/pull/300)
+
+#### 1.3.1.6 Unit Tests
+#### Login Page Tests
+
+| **Test Case**                             | **Result**              |                                                                                        
+|-------------------------------------------|-------------------------|
+| **Render the component correctly** | Passed |
+| **Handle username and password input** | Passed |
+| **Call login API and dispatch actions on successful login** | Passed |
+| **Show an error toast on failed login** | Passed |
+
+#### CreatePostModal Tests
+
+| **Test Case**                             | **Result**              |                                                                                        
+|-------------------------------------------|-------------------------|
+| **Renders the modal with all fields** | Passed |
+| **Allows users to fill out the form fields** | Passed |
+| **Displays the training programs in the dropdown** | Passed |
+| **Displays the tags in the dropdown** | Passed |
+| **Shows an error toast if no tags are selected** | Passed |
+| **Shows a success toast on successful post creation** | Passed |
+| **Resets fields and closes the modal when cancel is clicked** | Passed |
 
 ### 1.3.2 Asım Dağ - Group 7 - Backend
 #### 1.3.2.1 Responsibilities
@@ -933,6 +1010,38 @@ docker-compose down
 - **POSTGRES_PORT**: Database port (`5432`).
 
 ### 2.2.2 Frontend Manual
+
+#### 1. Add new environment variables to `.env` file created in the backend manual
+```
+VITE_API_URL="http://localhost:8080"
+VITE_PORT=3000
+SPRING_PORT=8080
+```
+
+#### 2. Local development without Docker
+
+This part is for running the frontend of the application standalone.
+
+##### 2.1 Create `.env` file on the frontend folder
+```
+cd frontend
+mkdir .env
+```
+
+##### 2.2 Add environment variable
+```
+VITE_API_URL="http://localhost:8080" # OR THE DEPLOYMENT URL.
+```
+
+##### 2.3 Install the dependencies
+```
+npm run install
+```
+
+##### 2.4 Run the development script
+```
+npm run dev
+```
 
 ### 2.2.3 Mobile Manual
 
