@@ -57,6 +57,24 @@
 ![joined programs](https://github.com/user-attachments/assets/4367726e-cfdb-49aa-b2f7-bcaedee424ba)
 #### Progress in profile
 ![no progress yet](https://github.com/user-attachments/assets/78774ea3-390d-421c-b55e-ee746469736f)
+#### Training Program Page
+![training program page](https://github.com/user-attachments/assets/69a1853a-e9ba-4622-b95a-67c81ed61854)
+#### View Workout Description
+![View Description of Workout](https://github.com/user-attachments/assets/c26bd005-347d-418d-913b-1a0adb92aa46)
+#### Start Session!
+![excersize](https://github.com/user-attachments/assets/951fd76e-27d9-4afa-8dcd-8fab50b14698)
+#### Warning when closing the session without submitting progress 
+![closing without doing all sets](https://github.com/user-attachments/assets/ebd8ab7a-d880-4964-bf36-1d4928301095)
+#### Completed Exercise Then Submitted Progress
+![completed excersize](https://github.com/user-attachments/assets/db77b386-3fb0-49bf-98f5-7935c7b5800f)
+#### Another Exercise Sample
+![doing another ex](https://github.com/user-attachments/assets/7cb6e035-8f58-4edc-868f-e7e70474a746)
+#### Progress Update after finishing some exercises
+![progress and opening next part](https://github.com/user-attachments/assets/098eeb11-4a1b-4306-ae24-b591e02bb9a7)
+#### Now, Update Card shows exercise from workout 2
+![reminder card workout2](https://github.com/user-attachments/assets/571f62ad-cd8c-4c1e-86eb-525d6d118c86)
+#### Rest Period Recommendation when Ghada clicks start practicing
+![relax](https://github.com/user-attachments/assets/f708516c-b763-44b1-80a3-a1c8031c0077)
 
 ***
 
