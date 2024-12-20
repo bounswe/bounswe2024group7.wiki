@@ -64,6 +64,8 @@ I like playing chess, watching crime fiction and football, listening to rock mus
 
 ## CMPE451 Contributions
 <details>
+  <summary>Milestone 1</summary>
+<details>
   <summary>Week 1</summary>
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
@@ -88,11 +90,89 @@ I like playing chess, watching crime fiction and football, listening to rock mus
 | Initialized mobile app | High | 120 mins | 180 mins | [#136](https://github.com/bounswe/bounswe2024group7/issues/136) |
 | Created sequence diagrams | Medium | 90 mins | 105 mins | [#140](https://github.com/bounswe/bounswe2024group7/issues/140) |
 </details>
-
+<details>
 <summary>Week 4</summary>
 
   | Task              | Effort | Estimated Time | Actual Time | Related Issue |
   | ----------------- | ------ | -------------- | ----------- | ------------- |
 | Run and make the mobile app working on emulator | Medium | 60 mins | 90 mins | [#147](https://github.com/bounswe/bounswe2024group7/issues/136) |
 | Added components to mobile app | High | 240 mins | 300 mins | [#164](https://github.com/bounswe/bounswe2024group7/issues/164) |
+</details>
+<details>
+<summary>Week 5</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+</details>
+ </details>
+<details>
+<summary>Milestone 2</summary>
+
+<details>
+<summary>Week 6</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+</details>
+<details>
+<summary>Week 7</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+</details>
+<details>
+<summary>Week 8</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+</details>
+<details>
+<summary>Week 9</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+</details>
+<details>
+<summary>Week 10</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+</details>
+</details>
+<details>
+<summary>Milestone 3</summary>
+<details>
+<summary>Week 11</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+| Filled & Merged Lab 8 Report | Medium | 60 mins | 60 mins | [#256](https://github.com/bounswe/bounswe2024group7/pull/256) |
+</details>
+<details>
+<summary>Week 12</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+| Filled Lab 9 Report | Medium | 60 mins | 60 mins | [Wikipage](https://github.com/bounswe/bounswe2024group7/wiki/Lab-Report-%239) |
+| Add new Training Program structure to Mobile | High | 240 mins | 250 mins | [#280](https://github.com/bounswe/bounswe2024group7/issues/280) |
+| Add Exercise Detail for Joined Programs to Mobile | Medium | 90 mins | 75 mins | [#285](https://github.com/bounswe/bounswe2024group7/issues/285) |
+| Implement Join/Leave Program Feature in Mobile | High | 90 mins | 105 mins | [#290](https://github.com/bounswe/bounswe2024group7/issues/290) |
+| Add Progress Graph to Progress Tracker Mechanism | Medium | 45 mins | 40 mins | [#292](https://github.com/bounswe/bounswe2024group7/issues/292) |
+| Update Program Creation In Mobile | High | 90 mins | 120 mins | [#294](https://github.com/bounswe/bounswe2024group7/issues/294) |
+| Implement Delete post and connect progress | High | 120 mins | 120 mins | [#317](https://github.com/bounswe/bounswe2024group7/pull/317) |
+
+</details>
+<details>
+<summary>Week 13</summary>
+
+  | Task              | Effort | Estimated Time | Actual Time | Related Issue |
+  | ----------------- | ------ | -------------- | ----------- | ------------- |
+| Fix The Endpoints of Survey Page | Low | 25 mins | 25 mins | [#320](https://github.com/bounswe/bounswe2024group7/issues/320) |
+| Update The Search Mechanism | High | 120 mins | 135 mins | [#324](https://github.com/bounswe/bounswe2024group7/issues/324) |
+| Connect Workout and Week progress | Medium | 75 mins | 75 mins | [#325](https://github.com/bounswe/bounswe2024group7/issues/325) |
+| Add Program Rating to Mobile | Medium | 75 mins | 85 mins | [#330](https://github.com/bounswe/bounswe2024group7/issues/330) |
+| Write Unit Tests for Mobile App | Medium | 60 mins | 60 mins | [#346](https://github.com/bounswe/bounswe2024group7/pull/346) |
+| Generate apk for Mobile | Medium | 30 mins | 90 mins |  |
+
+</details>
 </details>
