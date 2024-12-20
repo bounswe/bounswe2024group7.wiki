@@ -26,20 +26,22 @@
 ### Web 
 #### Gust User Interface
 ![guest user](https://github.com/user-attachments/assets/35fa163a-ac7b-428a-8f08-c7e9533992d4)
-#### Gust User Explore Posts Section
+#### Explore Posts Section
+Gust User Explore Posts Section
 ![guest explore](https://github.com/user-attachments/assets/92c15776-aa7d-4714-be3c-9bd56b67f220)
-#### Gust User View Training Program Description
+#### View Training Program Description
+Gust User View Training Program Description
 ("Visit Training Page" should navigate to Training program page, but when you are not signed up, it takes a long time to load that page!)
 ![guest view training description](https://github.com/user-attachments/assets/e95b3a32-d1e2-4b46-a7a9-6cb05de68c8c)
 
 #### Sign Up 
 ![register](https://github.com/user-attachments/assets/b16a5cbc-55d9-4afc-befe-9b06aaf847a1)
-#### Sign Up Example
+Sign Up Example
 ![signup details](https://github.com/user-attachments/assets/f69284be-a7b6-4787-a784-211580f41d83)
-#### First Page After Signing Up, "For you" posts' section
+#### "For you" posts
+First Page After Signing Up, "For you" posts' section
 ![after signing up](https://github.com/user-attachments/assets/346a0941-b26e-43a6-a911-4c9f3a8dc693)
-
-#### Signed up user "Explore" posts' section
+Signed up user "Explore" posts' section
 ![Explore](https://github.com/user-attachments/assets/64bc081e-15cf-4e05-9b7c-ade0aa022dea)
 
 #### Post like and save
@@ -63,17 +65,19 @@
 ![View Description of Workout](https://github.com/user-attachments/assets/c26bd005-347d-418d-913b-1a0adb92aa46)
 #### Start Session!
 ![excersize](https://github.com/user-attachments/assets/951fd76e-27d9-4afa-8dcd-8fab50b14698)
-#### Warning when closing the session without submitting progress 
+Warning when closing the session without submitting progress 
 ![closing without doing all sets](https://github.com/user-attachments/assets/ebd8ab7a-d880-4964-bf36-1d4928301095)
-#### Completed Exercise Then Submitted Progress
+Completed Exercise Then Submitted Progress
 ![completed excersize](https://github.com/user-attachments/assets/db77b386-3fb0-49bf-98f5-7935c7b5800f)
-#### Another Exercise Sample
+Another Exercise Sample
 ![doing another ex](https://github.com/user-attachments/assets/7cb6e035-8f58-4edc-868f-e7e70474a746)
-#### Progress Update after finishing some exercises
+Progress Update after finishing some exercises
 ![progress and opening next part](https://github.com/user-attachments/assets/098eeb11-4a1b-4306-ae24-b591e02bb9a7)
-#### Now, Reminder Card in feed page shows exercise from workout 2
+#### Reminder Card in Feed Page
+Now, Reminder Card in feed page shows exercise from workout 2
 ![reminder card workout2](https://github.com/user-attachments/assets/571f62ad-cd8c-4c1e-86eb-525d6d118c86)
-#### Rest Period Recommendation when Ghada clicks start practicing
+#### Rest Period
+Rest Period Recommendation when Ghada clicks start practicing
 ![relax](https://github.com/user-attachments/assets/f708516c-b763-44b1-80a3-a1c8031c0077)
 #### Progress in Profile Page after exercising
 ![Progress In Profile](https://github.com/user-attachments/assets/098b48e6-79cd-49f5-8e5c-2a18c1378ff2)
@@ -82,12 +86,36 @@
 ![initial feedback page](https://github.com/user-attachments/assets/03d26298-4b46-45cc-b7c3-2d729ab772f4)
 ![feedback filled](https://github.com/user-attachments/assets/a7ecb0bf-00a0-4a12-832c-3115aaacc4fd)
 ![feedback filled 2](https://github.com/user-attachments/assets/28f126d6-c4e8-4c76-9b37-6111f16996a4)
-#### Login with a trainer account
+#### Login 
+Loing with a trainer account
 ![login](https://github.com/user-attachments/assets/82c39a6b-2240-4c38-a12a-5a971b2a20b3)
 #### Trainer Profile
 ![trainer profile](https://github.com/user-attachments/assets/9a286183-38d9-4729-a840-dfa161b42124)
 #### Review Feedback
 ![recieved feedback](https://github.com/user-attachments/assets/1d7faa02-1746-4324-a67c-1cf12cfad4f2)
+#### Create New Training Program
+
+![create program details](https://github.com/user-attachments/assets/89848126-84b0-482a-869b-e3f52b893a9f)
+![more detailss](https://github.com/user-attachments/assets/d87e553d-f9c5-4934-9bb3-2c4e66a28659)
+![enter program detailllllls](https://github.com/user-attachments/assets/1fd80141-ef83-4ca5-bf68-2f459b588721)
+![created](https://github.com/user-attachments/assets/cc1989bc-abfe-4cd0-8434-ee41c4c4769a)
+![created programs in profile](https://github.com/user-attachments/assets/a772e654-c0be-4f07-adda-5e89d056932f)
+
+#### Create Post
+![login2](https://github.com/user-attachments/assets/6c6625aa-5463-4069-8dea-868e9653975a)
+![under recommended](https://github.com/user-attachments/assets/1c901f62-4330-4509-a202-5af81efad538)
+
+![new posts](https://github.com/user-attachments/assets/1df0560b-6c0c-49bb-a4ae-e13d9b513287)
+![under my posts](https://github.com/user-attachments/assets/6dec0624-e1a4-44df-b41e-c34653ebd480)
+![under my posts](https://github.com/user-attachments/assets/c05c2de2-24bb-4662-8a0c-eb7737b4e98d)
+
+#### Search By Muscle
+![search by muscle](https://github.com/user-attachments/assets/44176824-be26-4337-96b8-8329bab74ec6)
+#### Search By keyword
+![Opera Snapshot_2024-12-20_175512_165 227 166 132](https://github.com/user-attachments/assets/eeda44e9-d34c-41f9-be85-eb9cfbb7fb94)
+![cardio](https://github.com/user-attachments/assets/6861a07f-eb50-4ab5-98bb-d9389938738a)
+![posts res](https://github.com/user-attachments/assets/f17eb2e6-7bf8-4616-b6ba-ffdb6fbc8af5)
+![res2](https://github.com/user-attachments/assets/be7feb97-1825-4e6b-9fd8-45ec3c386dbc)
 
 ***
 
