@@ -1055,7 +1055,28 @@ npm run dev
 ```
 
 ### 2.2.3 Mobile Manual
+#### 2.2.3.1 Prerequisites
+* **Node.js**
+* **Android Studio** - Environment variable `ANDROID_HOME` should be set correctly. Preferred JDK version is 17. Add jdk bin to path. Environment variable `JAVA_HOME` should be set to the jdk directory path. 
+* **React Native Cli** - Install react-native-cli globally by executing `npm install -g react-native-cli`
 
+#### 2.2.3.2 Setup
+* **Clone the repository** 
+`git clone https://github.com/bounswe/bounswe2024group7.git`
+* **Checkout to main (default branch)**
+`git checkout main`
+* **Change directory to mobile** 
+`cd mobile`
+* **Install dependencies from package.json** 
+`npm install`
+
+#### 2.2.3.3 Run App
+* **Run an Emulator** 
+You can run an emulator in `AVD Manager` window in Android Studio. You can use the preinstalled device or create a new device by installing desired OS image.
+* **Start Metro Bundler**
+`npx react-native start`
+* **Build & Launch App** 
+Press a in the terminal or click the run button on the menu bar.
 ## 2.3 Other Artifacts
 1. **[Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2024group7/wiki/Requirements-of-the-New-Project)**
 2. **[Use-Case Diagram](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Diagram)**
