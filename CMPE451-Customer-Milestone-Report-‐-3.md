@@ -62,7 +62,8 @@ This is the third customer milestone report of the Group 7 of bounswe2024. This 
 #### 1.1.4.3 Training Guidance
 
 **Current Design and Implementation:**
-- System recommends rest period for x days before continuing workouts. This will help users to recover and maximize performance.
+- When the trainer creates the training program, they decide on rest days and recommend a rest period of X days before continuing workouts. This will help trainees to recover and maximize performance.
+- If the trainee tries to do an exercise during the rest period, a warning will appear on the screen reminding the trainee that he/she is in the rest period. It is then up to the trainee to either take this advice or continue with the exercise anyway.
 - System does not allow users to join more than one training program of the same type at the same time.
 
 ---
