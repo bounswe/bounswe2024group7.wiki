@@ -1052,7 +1052,7 @@ npm run dev
 3. **[UML Sequence Diagrams](https://github.com/bounswe/bounswe2024group7/wiki/UML-Sequence-Diagrams)**
 3. **[User Scenarios and Mock-ups](https://github.com/bounswe/bounswe2024group7/wiki/Use-Case-Scenarios)**
 4. **[The Project Plan](https://github.com/bounswe/bounswe2024group7/wiki/Project-Plan)**
-5. **Unit Tests**
+5. **[Unit Tests](https://github.com/bounswe/bounswe2024group7/wiki/Unit-Tests)**
 
 # 3. Software Package
 The deployed pre-release including the related `.apk` file is [available](https://github.com/bounswe/bounswe2024group7/releases/tag/customer-presentation-3) on GitHub.
